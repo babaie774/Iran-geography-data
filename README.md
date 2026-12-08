@@ -12,6 +12,16 @@ This repository contains provinces, cities and neighborhoods of Iran in JSON for
 
 `point` is `{ "latitude": number, "longitude": number }`. Names are in Persian. City ids are unique inside `city.json`.
 
+### Coordinates
+
+Points are taken from [OpenStreetMap](https://www.openstreetmap.org/copyright) and rounded to six decimals:
+
+- **Provinces**: all 31. A province's point is the point of its capital city.
+- **Cities**: 370 of 385, matched by name, province and place type.
+- **Neighborhoods**: 864 of 1084, matched by name inside their city.
+
+The other 15 cities and 220 neighborhoods had no reliable match and keep an older, unverified point. Corrections are welcome.
+
 Neighborhoods are available for eight cities: Tehran (339), Isfahan (200), Shiraz (173), Mashhad (146), Karaj (86), Rasht (59), Tabriz (45) and Qom (36).
 
 ## Features
@@ -81,6 +91,8 @@ Contributions to enhance the data or add new features are welcome! Please follow
 
 ## License
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
+
+Coordinates are © OpenStreetMap contributors and are available under the [Open Database License](https://opendatacommons.org/licenses/odbl/). If you use them, credit OpenStreetMap.
 
 ## Acknowledgments
 Special thanks to contributors who have helped curate and maintain this dataset.

@@ -5,8 +5,8 @@
     "slug": "abarsan",
     "cityId": 5,
     "point": {
-      "latitude": 38.0531,
-      "longitude": 46.2939
+      "latitude": 38.066187,
+      "longitude": 46.323486
     }
   },
   {
@@ -25,8 +25,8 @@
     "slug": "akhuni",
     "cityId": 5,
     "point": {
-      "latitude": 38.082004,
-      "longitude": 46.253924
+      "latitude": 38.086131,
+      "longitude": 46.252052
     }
   },
   {
@@ -35,8 +35,8 @@
     "slug": "aramiyan",
     "cityId": 5,
     "point": {
-      "latitude": 38.067,
-      "longitude": 46.283
+      "latitude": 38.078406,
+      "longitude": 46.286433
     }
   },
   {
@@ -45,8 +45,8 @@
     "slug": "eilgoli",
     "cityId": 5,
     "point": {
-      "latitude": 38.0253222,
-      "longitude": 46.3655972
+      "latitude": 38.020225,
+      "longitude": 46.363893
     }
   },
   {
@@ -65,8 +65,8 @@
     "slug": "armani-donen",
     "cityId": 5,
     "point": {
-      "latitude": 38.07,
-      "longitude": 46.3
+      "latitude": 38.062413,
+      "longitude": 46.305797
     }
   },
   {
@@ -75,8 +75,8 @@
     "slug": "eskalat",
     "cityId": 5,
     "point": {
-      "latitude": 38.0833,
-      "longitude": 46.2833
+      "latitude": 38.075143,
+      "longitude": 46.275303
     }
   },
   {
@@ -85,8 +85,8 @@
     "slug": "amirkhiz",
     "cityId": 5,
     "point": {
-      "latitude": 38.85,
-      "longitude": 47.95
+      "latitude": 38.092091,
+      "longitude": 46.283821
     }
   },
   {
@@ -105,8 +105,8 @@
     "slug": "ahrab",
     "cityId": 5,
     "point": {
-      "latitude": 38.543,
-      "longitude": 47.925
+      "latitude": 38.073187,
+      "longitude": 46.281804
     }
   },
   {
@@ -115,8 +115,8 @@
     "slug": "baranj",
     "cityId": 5,
     "point": {
-      "latitude": 38.07,
-      "longitude": 47.953
+      "latitude": 38.059951,
+      "longitude": 46.376696
     }
   },
   {
@@ -125,8 +125,8 @@
     "slug": "bagh-shamal",
     "cityId": 5,
     "point": {
-      "latitude": 36.85,
-      "longitude": 47.2
+      "latitude": 38.063342,
+      "longitude": 46.302459
     }
   },
   {
@@ -135,8 +135,8 @@
     "slug": "baghmisha",
     "cityId": 5,
     "point": {
-      "latitude": 38.708,
-      "longitude": 48.072
+      "latitude": 38.08059,
+      "longitude": 46.330466
     }
   },
   {
@@ -145,8 +145,8 @@
     "slug": "bilankuh",
     "cityId": 5,
     "point": {
-      "latitude": 37.793,
-      "longitude": 48.491
+      "latitude": 38.075739,
+      "longitude": 46.324791
     }
   },
   {
@@ -165,8 +165,8 @@
     "slug": "hokmabad",
     "cityId": 5,
     "point": {
-      "latitude": 37.371,
-      "longitude": 48.352
+      "latitude": 38.092046,
+      "longitude": 46.252022
     }
   },
   {
@@ -175,8 +175,8 @@
     "slug": "khatib",
     "cityId": 5,
     "point": {
-      "latitude": 38.423,
-      "longitude": 47.444
+      "latitude": 38.069918,
+      "longitude": 46.245333
     }
   },
   {
@@ -205,8 +205,8 @@
     "slug": "damashqiyeh",
     "cityId": 5,
     "point": {
-      "latitude": 37.856,
-      "longitude": 48.539
+      "latitude": 38.075223,
+      "longitude": 46.310934
     }
   },
   {
@@ -235,8 +235,8 @@
     "slug": "silab",
     "cityId": 5,
     "point": {
-      "latitude": 37.829,
-      "longitude": 48.325
+      "latitude": 38.079887,
+      "longitude": 46.316337
     }
   },
   {
@@ -245,8 +245,8 @@
     "slug": "shahabad",
     "cityId": 5,
     "point": {
-      "latitude": 37.625,
-      "longitude": 48.057
+      "latitude": 38.093905,
+      "longitude": 46.297861
     }
   },
   {
@@ -265,8 +265,8 @@
     "slug": "sheshgolan",
     "cityId": 5,
     "point": {
-      "latitude": 39.035,
-      "longitude": 47.997
+      "latitude": 38.080961,
+      "longitude": 46.305484
     }
   },
   {
@@ -275,8 +275,8 @@
     "slug": "shenb-ghazan",
     "cityId": 5,
     "point": {
-      "latitude": 38.077,
-      "longitude": 46.235
+      "latitude": 38.081222,
+      "longitude": 46.237887
     }
   },
   {
@@ -315,8 +315,8 @@
     "slug": "qaramalak",
     "cityId": 5,
     "point": {
-      "latitude": 38.0731,
-      "longitude": 46.2472
+      "latitude": 38.091467,
+      "longitude": 46.219605
     }
   },
   {
@@ -325,8 +325,8 @@
     "slug": "qarah-aghaj",
     "cityId": 5,
     "point": {
-      "latitude": 39.644,
-      "longitude": 47.851
+      "latitude": 38.081915,
+      "longitude": 46.264373
     }
   },
   {
@@ -335,8 +335,8 @@
     "slug": "qarah-aghaj",
     "cityId": 5,
     "point": {
-      "latitude": 39.644,
-      "longitude": 47.851
+      "latitude": 38.081915,
+      "longitude": 46.264373
     }
   },
   {
@@ -355,8 +355,8 @@
     "slug": "karkaj",
     "cityId": 5,
     "point": {
-      "latitude": 37.395,
-      "longitude": 48.457
+      "latitude": 38.036513,
+      "longitude": 46.4317
     }
   },
   {
@@ -415,8 +415,8 @@
     "slug": "gajil",
     "cityId": 5,
     "point": {
-      "latitude": 38.477,
-      "longitude": 47.975
+      "latitude": 38.080645,
+      "longitude": 46.282493
     }
   },
   {
@@ -425,8 +425,8 @@
     "slug": "maralan",
     "cityId": 5,
     "point": {
-      "latitude": 38.995,
-      "longitude": 47.854
+      "latitude": 38.053227,
+      "longitude": 46.314949
     }
   },
   {
@@ -435,8 +435,8 @@
     "slug": "moqsudiyeh",
     "cityId": 5,
     "point": {
-      "latitude": 39.463,
-      "longitude": 47.493
+      "latitude": 38.071209,
+      "longitude": 46.293743
     }
   },
   {
@@ -445,8 +445,8 @@
     "slug": "novbar",
     "cityId": 5,
     "point": {
-      "latitude": 37.533,
-      "longitude": 48.362
+      "latitude": 38.071092,
+      "longitude": 46.294719
     }
   },
   {
@@ -455,8 +455,8 @@
     "slug": "abshar-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.627266,
-      "longitude": 51.709408
+      "latitude": 32.629513,
+      "longitude": 51.702931
     }
   },
   {
@@ -475,8 +475,8 @@
     "slug": "azadan",
     "cityId": 4,
     "point": {
-      "latitude": 32.6564,
-      "longitude": 51.607635
+      "latitude": 32.659954,
+      "longitude": 51.610289
     }
   },
   {
@@ -495,8 +495,8 @@
     "slug": "afaran",
     "cityId": 4,
     "point": {
-      "latitude": 32.67116,
-      "longitude": 51.641376
+      "latitude": 32.672788,
+      "longitude": 51.643957
     }
   },
   {
@@ -505,8 +505,8 @@
     "slug": "aineh-khaneh",
     "cityId": 4,
     "point": {
-      "latitude": 32.64008,
-      "longitude": 51.670006
+      "latitude": 32.638508,
+      "longitude": 51.67032
     }
   },
   {
@@ -515,8 +515,8 @@
     "slug": "abr",
     "cityId": 4,
     "point": {
-      "latitude": 32.662624,
-      "longitude": 51.737373
+      "latitude": 32.660531,
+      "longitude": 51.738279
     }
   },
   {
@@ -535,8 +535,8 @@
     "slug": "ardaji",
     "cityId": 4,
     "point": {
-      "latitude": 32.65582,
-      "longitude": 51.77185
+      "latitude": 32.657568,
+      "longitude": 51.770676
     }
   },
   {
@@ -545,8 +545,8 @@
     "slug": "arghavanieh",
     "cityId": 4,
     "point": {
-      "latitude": 32.635685,
-      "longitude": 51.772026
+      "latitude": 32.642252,
+      "longitude": 51.773851
     }
   },
   {
@@ -555,8 +555,8 @@
     "slug": "eshragh",
     "cityId": 4,
     "point": {
-      "latitude": 32.698208,
-      "longitude": 51.683083
+      "latitude": 32.69314,
+      "longitude": 51.679138
     }
   },
   {
@@ -565,8 +565,8 @@
     "slug": "elyderan",
     "cityId": 4,
     "point": {
-      "latitude": 32.6585,
-      "longitude": 51.648335
+      "latitude": 32.659841,
+      "longitude": 51.647805
     }
   },
   {
@@ -585,8 +585,8 @@
     "slug": "amin-abad",
     "cityId": 4,
     "point": {
-      "latitude": 32.751156,
-      "longitude": 51.56511
+      "latitude": 32.750975,
+      "longitude": 51.564845
     }
   },
   {
@@ -595,8 +595,8 @@
     "slug": "andevan",
     "cityId": 4,
     "point": {
-      "latitude": 32.697056,
-      "longitude": 51.766796
+      "latitude": 32.696389,
+      "longitude": 51.768083
     }
   },
   {
@@ -605,8 +605,8 @@
     "slug": "babukan",
     "cityId": 4,
     "point": {
-      "latitude": 32.706657,
-      "longitude": 51.593384
+      "latitude": 32.708904,
+      "longitude": 51.594658
     }
   },
   {
@@ -615,8 +615,8 @@
     "slug": "batoun",
     "cityId": 4,
     "point": {
-      "latitude": 32.70723,
-      "longitude": 51.710064
+      "latitude": 32.706306,
+      "longitude": 51.709909
     }
   },
   {
@@ -625,8 +625,8 @@
     "slug": "bazzar",
     "cityId": 4,
     "point": {
-      "latitude": 32.662334,
-      "longitude": 51.674507
+      "latitude": 32.660044,
+      "longitude": 51.678981
     }
   },
   {
@@ -635,8 +635,8 @@
     "slug": "bazougah",
     "cityId": 4,
     "point": {
-      "latitude": 32.65967,
-      "longitude": 51.63384
+      "latitude": 32.652725,
+      "longitude": 51.638871
     }
   },
   {
@@ -645,8 +645,8 @@
     "slug": "bagh-daryacheh",
     "cityId": 4,
     "point": {
-      "latitude": 32.632843,
-      "longitude": 51.633183
+      "latitude": 32.632435,
+      "longitude": 51.63328
     }
   },
   {
@@ -655,8 +655,8 @@
     "slug": "bagh-zereshk",
     "cityId": 4,
     "point": {
-      "latitude": 32.64068,
-      "longitude": 51.660667
+      "latitude": 32.638937,
+      "longitude": 51.656257
     }
   },
   {
@@ -665,8 +665,8 @@
     "slug": "bagh-ziar",
     "cityId": 4,
     "point": {
-      "latitude": 32.63152,
-      "longitude": 51.623596
+      "latitude": 32.627876,
+      "longitude": 51.622639
     }
   },
   {
@@ -675,8 +675,8 @@
     "slug": "bagh-ghadir",
     "cityId": 4,
     "point": {
-      "latitude": 32.642883,
-      "longitude": 51.716003
+      "latitude": 32.639319,
+      "longitude": 51.716306
     }
   },
   {
@@ -685,8 +685,8 @@
     "slug": "bagh-fadak",
     "cityId": 4,
     "point": {
-      "latitude": 32.726772,
-      "longitude": 51.69789
+      "latitude": 32.72917,
+      "longitude": 51.69863
     }
   },
   {
@@ -695,8 +695,8 @@
     "slug": "bagh-ferdows-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.631065,
-      "longitude": 51.615574
+      "latitude": 32.625985,
+      "longitude": 51.610997
     }
   },
   {
@@ -705,8 +705,8 @@
     "slug": "bagh-negar",
     "cityId": 4,
     "point": {
-      "latitude": 32.63541,
-      "longitude": 51.678974
+      "latitude": 32.632371,
+      "longitude": 51.683641
     }
   },
   {
@@ -715,8 +715,8 @@
     "slug": "baghoush-khaneh",
     "cityId": 4,
     "point": {
-      "latitude": 32.687237,
-      "longitude": 51.688396
+      "latitude": 32.685227,
+      "longitude": 51.690965
     }
   },
   {
@@ -725,8 +725,8 @@
     "slug": "barazandeh",
     "cityId": 4,
     "point": {
-      "latitude": 32.709187,
-      "longitude": 51.69074
+      "latitude": 32.708326,
+      "longitude": 51.683734
     }
   },
   {
@@ -735,8 +735,8 @@
     "slug": "berelian",
     "cityId": 4,
     "point": {
-      "latitude": 32.729073,
-      "longitude": 51.660534
+      "latitude": 32.728847,
+      "longitude": 51.660908
     }
   },
   {
@@ -745,8 +745,8 @@
     "slug": "bozorgmehr",
     "cityId": 4,
     "point": {
-      "latitude": 32.64911,
-      "longitude": 51.701504
+      "latitude": 32.649873,
+      "longitude": 51.697636
     }
   },
   {
@@ -755,8 +755,8 @@
     "slug": "bahar-azadi",
     "cityId": 4,
     "point": {
-      "latitude": 32.62514,
-      "longitude": 51.6552
+      "latitude": 32.625394,
+      "longitude": 51.659703
     }
   },
   {
@@ -775,8 +775,8 @@
     "slug": "baharestan-esfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.488,
-      "longitude": 51.77356
+      "latitude": 32.485882,
+      "longitude": 51.778505
     }
   },
   {
@@ -785,8 +785,8 @@
     "slug": "bahram-abad",
     "cityId": 4,
     "point": {
-      "latitude": 32.71304,
-      "longitude": 51.63651
+      "latitude": 32.713301,
+      "longitude": 51.635103
     }
   },
   {
@@ -795,8 +795,8 @@
     "slug": "buzan",
     "cityId": 4,
     "point": {
-      "latitude": 32.660748,
-      "longitude": 51.7263
+      "latitude": 32.660941,
+      "longitude": 51.728304
     }
   },
   {
@@ -805,8 +805,8 @@
     "slug": "bidabad",
     "cityId": 4,
     "point": {
-      "latitude": 32.669666,
-      "longitude": 51.66032
+      "latitude": 32.662005,
+      "longitude": 51.656383
     }
   },
   {
@@ -835,8 +835,8 @@
     "slug": "bishe-habib",
     "cityId": 4,
     "point": {
-      "latitude": 32.643517,
-      "longitude": 51.648552
+      "latitude": 32.643506,
+      "longitude": 51.648348
     }
   },
   {
@@ -845,8 +845,8 @@
     "slug": "talar",
     "cityId": 4,
     "point": {
-      "latitude": 32.67056,
-      "longitude": 51.72241
+      "latitude": 32.671107,
+      "longitude": 51.723842
     }
   },
   {
@@ -855,8 +855,8 @@
     "slug": "takht-foulad",
     "cityId": 4,
     "point": {
-      "latitude": 32.626904,
-      "longitude": 51.68391
+      "latitude": 32.627327,
+      "longitude": 51.685891
     }
   },
   {
@@ -865,8 +865,8 @@
     "slug": "tiran",
     "cityId": 4,
     "point": {
-      "latitude": 32.685005,
-      "longitude": 51.66479
+      "latitude": 32.676282,
+      "longitude": 51.664558
     }
   },
   {
@@ -875,8 +875,8 @@
     "slug": "jaber-ansari",
     "cityId": 4,
     "point": {
-      "latitude": 32.706245,
-      "longitude": 51.666843
+      "latitude": 32.704867,
+      "longitude": 51.669484
     }
   },
   {
@@ -905,8 +905,8 @@
     "slug": "jarvakan",
     "cityId": 4,
     "point": {
-      "latitude": 32.657875,
-      "longitude": 51.5822
+      "latitude": 32.652917,
+      "longitude": 51.576913
     }
   },
   {
@@ -915,8 +915,8 @@
     "slug": "jolfa",
     "cityId": 4,
     "point": {
-      "latitude": 32.632324,
-      "longitude": 51.65602
+      "latitude": 32.633082,
+      "longitude": 51.647548
     }
   },
   {
@@ -925,8 +925,8 @@
     "slug": "jelvan",
     "cityId": 4,
     "point": {
-      "latitude": 32.712086,
-      "longitude": 51.75126
+      "latitude": 32.712229,
+      "longitude": 51.751412
     }
   },
   {
@@ -935,8 +935,8 @@
     "slug": "janiran",
     "cityId": 4,
     "point": {
-      "latitude": 32.668335,
-      "longitude": 51.606663
+      "latitude": 32.66326,
+      "longitude": 51.61826
     }
   },
   {
@@ -965,8 +965,8 @@
     "slug": "jey-Shir",
     "cityId": 4,
     "point": {
-      "latitude": 32.63236,
-      "longitude": 51.73528
+      "latitude": 32.631678,
+      "longitude": 51.736655
     }
   },
   {
@@ -995,8 +995,8 @@
     "slug": "khatoonabad",
     "cityId": 4,
     "point": {
-      "latitude": 32.661148,
-      "longitude": 51.788185
+      "latitude": 32.661142,
+      "longitude": 51.78922
     }
   },
   {
@@ -1005,8 +1005,8 @@
     "slug": "khaneesfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.709637,
-      "longitude": 51.636887
+      "latitude": 32.708837,
+      "longitude": 51.634116
     }
   },
   {
@@ -1015,8 +1015,8 @@
     "slug": "khoram",
     "cityId": 4,
     "point": {
-      "latitude": 32.672443,
-      "longitude": 51.64653
+      "latitude": 32.670872,
+      "longitude": 51.650309
     }
   },
   {
@@ -1025,8 +1025,8 @@
     "slug": "khalaja",
     "cityId": 4,
     "point": {
-      "latitude": 32.65572,
-      "longitude": 51.662094
+      "latitude": 32.656213,
+      "longitude": 51.660905
     }
   },
   {
@@ -1035,8 +1035,8 @@
     "slug": "khomeinishahr",
     "cityId": 4,
     "point": {
-      "latitude": 32.688007,
-      "longitude": 51.521484
+      "latitude": 32.69382,
+      "longitude": 51.525489
     }
   },
   {
@@ -1045,8 +1045,8 @@
     "slug": "chaharbaghkhajoo",
     "cityId": 4,
     "point": {
-      "latitude": 32.644165,
-      "longitude": 51.68852
+      "latitude": 32.644011,
+      "longitude": 51.687227
     }
   },
   {
@@ -1055,8 +1055,8 @@
     "slug": "khiadan",
     "cityId": 4,
     "point": {
-      "latitude": 32.645573,
-      "longitude": 51.753452
+      "latitude": 32.646628,
+      "longitude": 51.754613
     }
   },
   {
@@ -1065,8 +1065,8 @@
     "slug": "isfahan-university-of-technology",
     "cityId": 4,
     "point": {
-      "latitude": 32.719048,
-      "longitude": 51.532726
+      "latitude": 32.718684,
+      "longitude": 51.534146
     }
   },
   {
@@ -1085,8 +1085,8 @@
     "slug": "darb-e-sibeh",
     "cityId": 4,
     "point": {
-      "latitude": 32.652706,
-      "longitude": 51.75057
+      "latitude": 32.653078,
+      "longitude": 51.751505
     }
   },
   {
@@ -1095,8 +1095,8 @@
     "slug": "dorcheh",
     "cityId": 4,
     "point": {
-      "latitude": 32.613102,
-      "longitude": 51.55451
+      "latitude": 32.616733,
+      "longitude": 51.555445
     }
   },
   {
@@ -1125,8 +1125,8 @@
     "slug": "dastgerdeh",
     "cityId": 4,
     "point": {
-      "latitude": 32.680862,
-      "longitude": 51.648922
+      "latitude": 32.680318,
+      "longitude": 51.651687
     }
   },
   {
@@ -1135,8 +1135,8 @@
     "slug": "dashtestan",
     "cityId": 4,
     "point": {
-      "latitude": 32.6672,
-      "longitude": 51.70793
+      "latitude": 32.674529,
+      "longitude": 51.707526
     }
   },
   {
@@ -1145,8 +1145,8 @@
     "slug": "denart",
     "cityId": 4,
     "point": {
-      "latitude": 32.612736,
-      "longitude": 51.743862
+      "latitude": 32.612478,
+      "longitude": 51.74423
     }
   },
   {
@@ -1155,8 +1155,8 @@
     "slug": "dehno",
     "cityId": 4,
     "point": {
-      "latitude": 32.73029,
-      "longitude": 51.568546
+      "latitude": 32.730837,
+      "longitude": 51.569269
     }
   },
   {
@@ -1165,8 +1165,8 @@
     "slug": "doteflan",
     "cityId": 4,
     "point": {
-      "latitude": 32.699265,
-      "longitude": 51.704105
+      "latitude": 32.699493,
+      "longitude": 51.705414
     }
   },
   {
@@ -1175,8 +1175,8 @@
     "slug": "dolat-abad-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.79596,
-      "longitude": 51.697052
+      "latitude": 32.803716,
+      "longitude": 51.69628
     }
   },
   {
@@ -1185,8 +1185,8 @@
     "slug": "raran",
     "cityId": 4,
     "point": {
-      "latitude": 32.676914,
-      "longitude": 51.753384
+      "latitude": 32.675553,
+      "longitude": 51.753205
     }
   },
   {
@@ -1205,8 +1205,8 @@
     "slug": "radan",
     "cityId": 4,
     "point": {
-      "latitude": 32.59511,
-      "longitude": 51.753696
+      "latitude": 32.595098,
+      "longitude": 51.75332
     }
   },
   {
@@ -1215,8 +1215,8 @@
     "slug": "razmandegan",
     "cityId": 4,
     "point": {
-      "latitude": 32.699745,
-      "longitude": 51.652676
+      "latitude": 32.700459,
+      "longitude": 51.651797
     }
   },
   {
@@ -1225,8 +1225,8 @@
     "slug": "resalat-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.71811,
-      "longitude": 51.585224
+      "latitude": 32.718576,
+      "longitude": 51.587307
     }
   },
   {
@@ -1235,8 +1235,8 @@
     "slug": "rehnan",
     "cityId": 4,
     "point": {
-      "latitude": 32.68507,
-      "longitude": 51.61041
+      "latitude": 32.685059,
+      "longitude": 51.609113
     }
   },
   {
@@ -1245,8 +1245,8 @@
     "slug": "roshan-dasht",
     "cityId": 4,
     "point": {
-      "latitude": 32.604584,
-      "longitude": 51.763718
+      "latitude": 32.606007,
+      "longitude": 51.76156
     }
   },
   {
@@ -1255,8 +1255,8 @@
     "slug": "roknodowleh",
     "cityId": 4,
     "point": {
-      "latitude": 32.647606,
-      "longitude": 51.70855
+      "latitude": 32.648282,
+      "longitude": 51.705302
     }
   },
   {
@@ -1265,8 +1265,8 @@
     "slug": "zarinshahr",
     "cityId": 4,
     "point": {
-      "latitude": 32.391613,
-      "longitude": 51.38099
+      "latitude": 32.388706,
+      "longitude": 51.373714
     }
   },
   {
@@ -1275,8 +1275,8 @@
     "slug": "zahran",
     "cityId": 4,
     "point": {
-      "latitude": 32.65314,
-      "longitude": 51.63509
+      "latitude": 32.65304,
+      "longitude": 51.631973
     }
   },
   {
@@ -1285,8 +1285,8 @@
     "slug": "zavan",
     "cityId": 4,
     "point": {
-      "latitude": 32.618256,
-      "longitude": 51.75622
+      "latitude": 32.617469,
+      "longitude": 51.75414
     }
   },
   {
@@ -1295,8 +1295,8 @@
     "slug": "zeynabieh",
     "cityId": 4,
     "point": {
-      "latitude": 32.7109,
-      "longitude": 51.73285
+      "latitude": 32.712511,
+      "longitude": 51.727035
     }
   },
   {
@@ -1305,8 +1305,8 @@
     "slug": "sattar",
     "cityId": 4,
     "point": {
-      "latitude": 32.66158,
-      "longitude": 51.756607
+      "latitude": 32.660086,
+      "longitude": 51.754878
     }
   },
   {
@@ -1325,8 +1325,8 @@
     "slug": "saadat-abad-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.61893,
-      "longitude": 51.67166
+      "latitude": 32.626761,
+      "longitude": 51.66781
     }
   },
   {
@@ -1335,8 +1335,8 @@
     "slug": "soltan-abad",
     "cityId": 4,
     "point": {
-      "latitude": 32.654167,
-      "longitude": 51.743286
+      "latitude": 32.65424,
+      "longitude": 51.744106
     }
   },
   {
@@ -1355,8 +1355,8 @@
     "slug": "soodan",
     "cityId": 4,
     "point": {
-      "latitude": 32.67267,
-      "longitude": 51.604652
+      "latitude": 32.673569,
+      "longitude": 51.605134
     }
   },
   {
@@ -1375,8 +1375,8 @@
     "slug": "sepahanshahr",
     "cityId": 4,
     "point": {
-      "latitude": 32.550022,
-      "longitude": 51.67413
+      "latitude": 32.550775,
+      "longitude": 51.674109
     }
   },
   {
@@ -1385,8 +1385,8 @@
     "slug": "sichan",
     "cityId": 4,
     "point": {
-      "latitude": 32.62941,
-      "longitude": 51.661934
+      "latitude": 32.63132,
+      "longitude": 51.660567
     }
   },
   {
@@ -1395,8 +1395,8 @@
     "slug": "shahzyed",
     "cityId": 4,
     "point": {
-      "latitude": 32.65394,
-      "longitude": 51.703144
+      "latitude": 32.651459,
+      "longitude": 51.707783
     }
   },
   {
@@ -1405,8 +1405,8 @@
     "slug": "shafagh",
     "cityId": 4,
     "point": {
-      "latitude": 32.61845,
-      "longitude": 51.57872
+      "latitude": 32.616289,
+      "longitude": 51.583137
     }
   },
   {
@@ -1415,8 +1415,8 @@
     "slug": "shahrestan",
     "cityId": 4,
     "point": {
-      "latitude": 32.630276,
-      "longitude": 51.724434
+      "latitude": 32.62965,
+      "longitude": 51.721425
     }
   },
   {
@@ -1425,8 +1425,8 @@
     "slug": "shahreza",
     "cityId": 4,
     "point": {
-      "latitude": 32.010727,
-      "longitude": 51.865475
+      "latitude": 32.011603,
+      "longitude": 51.865172
     }
   },
   {
@@ -1435,8 +1435,8 @@
     "slug": "shahrak-elahiyeh",
     "cityId": 4,
     "point": {
-      "latitude": 32.631016,
-      "longitude": 51.771587
+      "latitude": 32.630172,
+      "longitude": 51.769843
     }
   },
   {
@@ -1445,8 +1445,8 @@
     "slug": "shahrak-imam-hossein-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.719364,
-      "longitude": 51.736984
+      "latitude": 32.719091,
+      "longitude": 51.739101
     }
   },
   {
@@ -1455,8 +1455,8 @@
     "slug": "shahrak-zayandeh",
     "cityId": 4,
     "point": {
-      "latitude": 32.611744,
-      "longitude": 51.770004
+      "latitude": 32.610847,
+      "longitude": 51.769753
     }
   },
   {
@@ -1465,8 +1465,8 @@
     "slug": "shahrak-shahid-montazeri",
     "cityId": 4,
     "point": {
-      "latitude": 32.77068,
-      "longitude": 51.55477
+      "latitude": 32.770489,
+      "longitude": 51.554134
     }
   },
   {
@@ -1485,8 +1485,8 @@
     "slug": "shahrak-mahdieh",
     "cityId": 4,
     "point": {
-      "latitude": 32.72481,
-      "longitude": 51.595135
+      "latitude": 32.723776,
+      "longitude": 51.594169
     }
   },
   {
@@ -1495,8 +1495,8 @@
     "slug": "shahrak-milad",
     "cityId": 4,
     "point": {
-      "latitude": 32.72833,
-      "longitude": 51.67882
+      "latitude": 32.727716,
+      "longitude": 51.67256
     }
   },
   {
@@ -1505,8 +1505,8 @@
     "slug": "valiasr-town",
     "cityId": 4,
     "point": {
-      "latitude": 32.73936,
-      "longitude": 51.660877
+      "latitude": 32.739333,
+      "longitude": 51.661064
     }
   },
   {
@@ -1515,8 +1515,8 @@
     "slug": "shahrak-valiasr-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.612408,
-      "longitude": 51.62194
+      "latitude": 32.611066,
+      "longitude": 51.622603
     }
   },
   {
@@ -1525,8 +1525,8 @@
     "slug": "shahrak-kaveh",
     "cityId": 4,
     "point": {
-      "latitude": 32.7194,
-      "longitude": 51.68387
+      "latitude": 32.721759,
+      "longitude": 51.684228
     }
   },
   {
@@ -1535,8 +1535,8 @@
     "slug": "shahrak-kowsar",
     "cityId": 4,
     "point": {
-      "latitude": 32.715412,
-      "longitude": 51.60643
+      "latitude": 32.716128,
+      "longitude": 51.605871
     }
   },
   {
@@ -1555,8 +1555,8 @@
     "slug": "shahshahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.66969,
-      "longitude": 51.67901
+      "latitude": 32.669822,
+      "longitude": 51.680935
     }
   },
   {
@@ -1585,8 +1585,8 @@
     "slug": "sheykh-sadough",
     "cityId": 4,
     "point": {
-      "latitude": 32.628864,
-      "longitude": 51.67122
+      "latitude": 32.6221,
+      "longitude": 51.671492
     }
   },
   {
@@ -1595,8 +1595,8 @@
     "slug": "sheykh-yousef",
     "cityId": 4,
     "point": {
-      "latitude": 32.6506,
-      "longitude": 51.68438
+      "latitude": 32.651399,
+      "longitude": 51.684284
     }
   },
   {
@@ -1605,8 +1605,8 @@
     "slug": "sadaf-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.732674,
-      "longitude": 51.653843
+      "latitude": 32.735396,
+      "longitude": 51.651451
     }
   },
   {
@@ -1625,8 +1625,8 @@
     "slug": "tameh",
     "cityId": 4,
     "point": {
-      "latitude": 32.71122,
-      "longitude": 51.66853
+      "latitude": 32.706868,
+      "longitude": 51.667372
     }
   },
   {
@@ -1635,8 +1635,8 @@
     "slug": "toghchi",
     "cityId": 4,
     "point": {
-      "latitude": 32.67838,
-      "longitude": 51.691254
+      "latitude": 32.677052,
+      "longitude": 51.691702
     }
   },
   {
@@ -1645,8 +1645,8 @@
     "slug": "ashegh-abad",
     "cityId": 4,
     "point": {
-      "latitude": 32.725563,
-      "longitude": 51.607838
+      "latitude": 32.726221,
+      "longitude": 51.609204
     }
   },
   {
@@ -1665,8 +1665,8 @@
     "slug": "asgariyeh-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.675632,
-      "longitude": 51.706104
+      "latitude": 32.673988,
+      "longitude": 51.699802
     }
   },
   {
@@ -1675,8 +1675,8 @@
     "slug": "aqiq",
     "cityId": 4,
     "point": {
-      "latitude": 32.72989,
-      "longitude": 51.65182
+      "latitude": 32.72939,
+      "longitude": 51.652168
     }
   },
   {
@@ -1685,8 +1685,8 @@
     "slug": "oman-samani",
     "cityId": 4,
     "point": {
-      "latitude": 32.7032,
-      "longitude": 51.724323
+      "latitude": 32.70295,
+      "longitude": 51.719721
     }
   },
   {
@@ -1705,8 +1705,8 @@
     "slug": "fardovan",
     "cityId": 4,
     "point": {
-      "latitude": 32.686104,
-      "longitude": 51.644897
+      "latitude": 32.685365,
+      "longitude": 51.644159
     }
   },
   {
@@ -1715,8 +1715,8 @@
     "slug": "ferdos",
     "cityId": 4,
     "point": {
-      "latitude": 32.641666,
-      "longitude": 51.71974
+      "latitude": 32.661649,
+      "longitude": 51.70658
     }
   },
   {
@@ -1725,8 +1725,8 @@
     "slug": "farhang-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.626373,
-      "longitude": 51.622013
+      "latitude": 32.625233,
+      "longitude": 51.623264
     }
   },
   {
@@ -1735,8 +1735,8 @@
     "slug": "farhangian-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.641678,
-      "longitude": 51.704487
+      "latitude": 32.643209,
+      "longitude": 51.701832
     }
   },
   {
@@ -1745,8 +1745,8 @@
     "slug": "farvardin",
     "cityId": 4,
     "point": {
-      "latitude": 32.691677,
-      "longitude": 51.695427
+      "latitude": 32.692116,
+      "longitude": 51.697055
     }
   },
   {
@@ -1755,8 +1755,8 @@
     "slug": "fizadan",
     "cityId": 4,
     "point": {
-      "latitude": 32.597942,
-      "longitude": 51.758476
+      "latitude": 32.598595,
+      "longitude": 51.757257
     }
   },
   {
@@ -1765,8 +1765,8 @@
     "slug": "ghaemiyeh",
     "cityId": 4,
     "point": {
-      "latitude": 32.63226,
-      "longitude": 51.591522
+      "latitude": 32.628081,
+      "longitude": 51.595354
     }
   },
   {
@@ -1775,8 +1775,8 @@
     "slug": "ghale-bertianchi",
     "cityId": 4,
     "point": {
-      "latitude": 32.633698,
-      "longitude": 51.75477
+      "latitude": 32.633954,
+      "longitude": 51.754371
     }
   },
   {
@@ -1785,8 +1785,8 @@
     "slug": "ghale-tabre",
     "cityId": 4,
     "point": {
-      "latitude": 32.65661,
-      "longitude": 51.68873
+      "latitude": 32.657819,
+      "longitude": 51.688798
     }
   },
   {
@@ -1795,8 +1795,8 @@
     "slug": "ghale-nou",
     "cityId": 4,
     "point": {
-      "latitude": 32.670288,
-      "longitude": 51.801514
+      "latitude": 32.671135,
+      "longitude": 51.80146
     }
   },
   {
@@ -1805,8 +1805,8 @@
     "slug": "ladan-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.66674,
-      "longitude": 51.621246
+      "latitude": 32.662607,
+      "longitude": 51.616311
     }
   },
   {
@@ -1815,8 +1815,8 @@
     "slug": "lale",
     "cityId": 4,
     "point": {
-      "latitude": 32.69144,
-      "longitude": 51.708546
+      "latitude": 32.693023,
+      "longitude": 51.715058
     }
   },
   {
@@ -1825,8 +1825,8 @@
     "slug": "lemjir",
     "cityId": 4,
     "point": {
-      "latitude": 32.6986,
-      "longitude": 51.614662
+      "latitude": 32.694159,
+      "longitude": 51.606923
     }
   },
   {
@@ -1835,8 +1835,8 @@
     "slug": "lonban",
     "cityId": 4,
     "point": {
-      "latitude": 32.649998,
-      "longitude": 51.648014
+      "latitude": 32.651841,
+      "longitude": 51.647996
     }
   },
   {
@@ -1845,8 +1845,8 @@
     "slug": "marnan",
     "cityId": 4,
     "point": {
-      "latitude": 32.63491,
-      "longitude": 51.64694
+      "latitude": 32.637858,
+      "longitude": 51.642553
     }
   },
   {
@@ -1855,8 +1855,8 @@
     "slug": "marchin",
     "cityId": 4,
     "point": {
-      "latitude": 32.708076,
-      "longitude": 51.616734
+      "latitude": 32.706614,
+      "longitude": 51.618535
     }
   },
   {
@@ -1865,8 +1865,8 @@
     "slug": "mobarake",
     "cityId": 4,
     "point": {
-      "latitude": 32.339195,
-      "longitude": 51.50194
+      "latitude": 32.342413,
+      "longitude": 51.504663
     }
   },
   {
@@ -1875,8 +1875,8 @@
     "slug": "mahaleh-sofla",
     "cityId": 4,
     "point": {
-      "latitude": 32.64694,
-      "longitude": 51.76463
+      "latitude": 32.649492,
+      "longitude": 51.766415
     }
   },
   {
@@ -1885,8 +1885,8 @@
     "slug": "mahale-now",
     "cityId": 4,
     "point": {
-      "latitude": 32.66256,
-      "longitude": 51.656525
+      "latitude": 32.661408,
+      "longitude": 51.657486
     }
   },
   {
@@ -1895,8 +1895,8 @@
     "slug": "mohammad-taher",
     "cityId": 4,
     "point": {
-      "latitude": 32.6977,
-      "longitude": 51.694748
+      "latitude": 32.700557,
+      "longitude": 51.69349
     }
   },
   {
@@ -1935,8 +1935,8 @@
     "slug": "modarres-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.679447,
-      "longitude": 51.678764
+      "latitude": 32.673526,
+      "longitude": 51.673441
     }
   },
   {
@@ -1945,8 +1945,8 @@
     "slug": "mardavich",
     "cityId": 4,
     "point": {
-      "latitude": 32.61128,
-      "longitude": 51.67024
+      "latitude": 32.611386,
+      "longitude": 51.670162
     }
   },
   {
@@ -1955,8 +1955,8 @@
     "slug": "moshtaghsevvom",
     "cityId": 4,
     "point": {
-      "latitude": 32.624786,
-      "longitude": 51.72401
+      "latitude": 32.630277,
+      "longitude": 51.730067
     }
   },
   {
@@ -1965,8 +1965,8 @@
     "slug": "mofatteh",
     "cityId": 4,
     "point": {
-      "latitude": 32.658844,
-      "longitude": 51.708107
+      "latitude": 32.660015,
+      "longitude": 51.708265
     }
   },
   {
@@ -1975,8 +1975,8 @@
     "slug": "malek",
     "cityId": 4,
     "point": {
-      "latitude": 32.65031,
-      "longitude": 51.692417
+      "latitude": 32.650548,
+      "longitude": 51.689876
     }
   },
   {
@@ -1985,8 +1985,8 @@
     "slug": "malekshahr",
     "cityId": 4,
     "point": {
-      "latitude": 32.720787,
-      "longitude": 51.64802
+      "latitude": 32.720551,
+      "longitude": 51.651739
     }
   },
   {
@@ -1995,8 +1995,8 @@
     "slug": "mehr-abad",
     "cityId": 4,
     "point": {
-      "latitude": 32.637157,
-      "longitude": 51.713634
+      "latitude": 32.635864,
+      "longitude": 51.712167
     }
   },
   {
@@ -2005,8 +2005,8 @@
     "slug": "miremad",
     "cityId": 4,
     "point": {
-      "latitude": 32.697987,
-      "longitude": 51.66957
+      "latitude": 32.697571,
+      "longitude": 51.669975
     }
   },
   {
@@ -2025,8 +2025,8 @@
     "slug": "naser-khosro",
     "cityId": 4,
     "point": {
-      "latitude": 32.727238,
-      "longitude": 51.643646
+      "latitude": 32.726359,
+      "longitude": 51.640519
     }
   },
   {
@@ -2035,8 +2035,8 @@
     "slug": "nazhvan",
     "cityId": 4,
     "point": {
-      "latitude": 32.64197,
-      "longitude": 51.625954
+      "latitude": 32.646392,
+      "longitude": 51.639042
     }
   },
   {
@@ -2045,8 +2045,8 @@
     "slug": "nasr-abad-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.648113,
-      "longitude": 51.61121
+      "latitude": 32.650759,
+      "longitude": 51.612949
     }
   },
   {
@@ -2055,8 +2055,8 @@
     "slug": "naqshe-jahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.65523,
-      "longitude": 51.67925
+      "latitude": 32.661331,
+      "longitude": 51.679049
     }
   },
   {
@@ -2065,8 +2065,8 @@
     "slug": "nourbaran",
     "cityId": 4,
     "point": {
-      "latitude": 32.643692,
-      "longitude": 51.698917
+      "latitude": 32.645861,
+      "longitude": 51.70037
     }
   },
   {
@@ -2075,8 +2075,8 @@
     "slug": "negarestan",
     "cityId": 4,
     "point": {
-      "latitude": 32.720028,
-      "longitude": 51.66645
+      "latitude": 32.720547,
+      "longitude": 51.669144
     }
   },
   {
@@ -2085,8 +2085,8 @@
     "slug": "hashtbehesht",
     "cityId": 4,
     "point": {
-      "latitude": 32.65429,
-      "longitude": 51.672318
+      "latitude": 32.653378,
+      "longitude": 51.672221
     }
   },
   {
@@ -2095,8 +2095,8 @@
     "slug": "haftoon",
     "cityId": 4,
     "point": {
-      "latitude": 32.687202,
-      "longitude": 51.72531
+      "latitude": 32.683868,
+      "longitude": 51.73374
     }
   },
   {
@@ -2105,8 +2105,8 @@
     "slug": "hemat-abad",
     "cityId": 4,
     "point": {
-      "latitude": 32.625847,
-      "longitude": 51.700954
+      "latitude": 32.625434,
+      "longitude": 51.703726
     }
   },
   {
@@ -2115,8 +2115,8 @@
     "slug": "hamedaniyan",
     "cityId": 4,
     "point": {
-      "latitude": 32.65426,
-      "longitude": 51.718365
+      "latitude": 32.652857,
+      "longitude": 51.718778
     }
   },
   {
@@ -2125,8 +2125,8 @@
     "slug": "histan",
     "cityId": 4,
     "point": {
-      "latitude": 32.633198,
-      "longitude": 51.747604
+      "latitude": 32.633751,
+      "longitude": 51.748688
     }
   },
   {
@@ -2135,8 +2135,8 @@
     "slug": "vahid-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.62668,
-      "longitude": 51.631683
+      "latitude": 32.626779,
+      "longitude": 51.631868
     }
   },
   {
@@ -2145,8 +2145,8 @@
     "slug": "veldan",
     "cityId": 4,
     "point": {
-      "latitude": 32.677074,
-      "longitude": 51.62384
+      "latitude": 32.674961,
+      "longitude": 51.620634
     }
   },
   {
@@ -2175,8 +2175,8 @@
     "slug": "partman",
     "cityId": 4,
     "point": {
-      "latitude": 32.692513,
-      "longitude": 51.64175
+      "latitude": 32.692961,
+      "longitude": 51.642848
     }
   },
   {
@@ -2185,8 +2185,8 @@
     "slug": "pozveh",
     "cityId": 4,
     "point": {
-      "latitude": 32.646862,
-      "longitude": 51.74393
+      "latitude": 32.645955,
+      "longitude": 51.746867
     }
   },
   {
@@ -2195,8 +2195,8 @@
     "slug": "pinart",
     "cityId": 4,
     "point": {
-      "latitude": 32.611584,
-      "longitude": 51.758957
+      "latitude": 32.610815,
+      "longitude": 51.757947
     }
   },
   {
@@ -2205,8 +2205,8 @@
     "slug": "charkhab",
     "cityId": 4,
     "point": {
-      "latitude": 32.64705,
-      "longitude": 51.67239
+      "latitude": 32.647219,
+      "longitude": 51.670784
     }
   },
   {
@@ -2215,8 +2215,8 @@
     "slug": "monarjonban",
     "cityId": 4,
     "point": {
-      "latitude": 32.652298,
-      "longitude": 51.59549
+      "latitude": 32.659579,
+      "longitude": 51.595597
     }
   },
   {
@@ -2225,8 +2225,8 @@
     "slug": "kerdabad",
     "cityId": 4,
     "point": {
-      "latitude": 32.644497,
-      "longitude": 51.733177
+      "latitude": 32.644904,
+      "longitude": 51.734653
     }
   },
   {
@@ -2235,8 +2235,8 @@
     "slug": "kesare",
     "cityId": 4,
     "point": {
-      "latitude": 32.69141,
-      "longitude": 51.65268
+      "latitude": 32.690344,
+      "longitude": 51.652891
     }
   },
   {
@@ -2245,8 +2245,8 @@
     "slug": "keshavarzi",
     "cityId": 4,
     "point": {
-      "latitude": 32.61958,
-      "longitude": 51.610947
+      "latitude": 32.620309,
+      "longitude": 51.61382
     }
   },
   {
@@ -2255,8 +2255,8 @@
     "slug": "kalman",
     "cityId": 4,
     "point": {
-      "latitude": 32.646385,
-      "longitude": 51.721004
+      "latitude": 32.645881,
+      "longitude": 51.725954
     }
   },
   {
@@ -2265,8 +2265,8 @@
     "slug": "kalmh-khvaran",
     "cityId": 4,
     "point": {
-      "latitude": 32.625935,
-      "longitude": 51.743397
+      "latitude": 32.624609,
+      "longitude": 51.74592
     }
   },
   {
@@ -2275,8 +2275,8 @@
     "slug": "kangaz",
     "cityId": 4,
     "point": {
-      "latitude": 32.66233,
-      "longitude": 51.748352
+      "latitude": 32.661124,
+      "longitude": 51.747743
     }
   },
   {
@@ -2285,8 +2285,8 @@
     "slug": "kojan",
     "cityId": 4,
     "point": {
-      "latitude": 32.69799,
-      "longitude": 51.63338
+      "latitude": 32.69923,
+      "longitude": 51.631631
     }
   },
   {
@@ -2295,8 +2295,8 @@
     "slug": "kouleh-parcheh",
     "cityId": 4,
     "point": {
-      "latitude": 32.631275,
-      "longitude": 51.693745
+      "latitude": 32.631359,
+      "longitude": 51.692856
     }
   },
   {
@@ -2305,8 +2305,8 @@
     "slug": "kuy-emam",
     "cityId": 4,
     "point": {
-      "latitude": 32.600224,
-      "longitude": 51.67098
+      "latitude": 32.595966,
+      "longitude": 51.67129
     }
   },
   {
@@ -2315,8 +2315,8 @@
     "slug": "emam-jafar-sadegh-town",
     "cityId": 4,
     "point": {
-      "latitude": 32.593685,
-      "longitude": 51.664974
+      "latitude": 32.593742,
+      "longitude": 51.664148
     }
   },
   {
@@ -2325,8 +2325,8 @@
     "slug": "sepahan-lane",
     "cityId": 4,
     "point": {
-      "latitude": 32.58641,
-      "longitude": 51.66595
+      "latitude": 32.587092,
+      "longitude": 51.665804
     }
   },
   {
@@ -2335,8 +2335,8 @@
     "slug": "kuy-shahid-keshvari",
     "cityId": 4,
     "point": {
-      "latitude": 32.60216,
-      "longitude": 51.729893
+      "latitude": 32.60718,
+      "longitude": 51.734347
     }
   },
   {
@@ -2345,8 +2345,8 @@
     "slug": "kuy-golzar",
     "cityId": 4,
     "point": {
-      "latitude": 32.61544,
-      "longitude": 51.595005
+      "latitude": 32.616534,
+      "longitude": 51.596242
     }
   },
   {
@@ -2365,8 +2365,8 @@
     "slug": "gabr-abad",
     "cityId": 4,
     "point": {
-      "latitude": 32.634453,
-      "longitude": 51.69275
+      "latitude": 32.63425,
+      "longitude": 51.691373
     }
   },
   {
@@ -2385,8 +2385,8 @@
     "slug": "golmohammadi",
     "cityId": 4,
     "point": {
-      "latitude": 32.707367,
-      "longitude": 51.652863
+      "latitude": 32.707655,
+      "longitude": 51.65812
     }
   },
   {
@@ -2395,8 +2395,8 @@
     "slug": "golbahar-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.66369,
-      "longitude": 51.68208
+      "latitude": 32.678866,
+      "longitude": 51.666754
     }
   },
   {
@@ -2405,8 +2405,8 @@
     "slug": "golzar-isfahan",
     "cityId": 4,
     "point": {
-      "latitude": 32.65826,
-      "longitude": 51.697346
+      "latitude": 32.658602,
+      "longitude": 51.695544
     }
   },
   {
@@ -2425,8 +2425,8 @@
     "slug": "gavart",
     "cityId": 4,
     "point": {
-      "latitude": 32.6565,
-      "longitude": 51.818127
+      "latitude": 32.656559,
+      "longitude": 51.818219
     }
   },
   {
@@ -2435,8 +2435,8 @@
     "slug": "gurtan",
     "cityId": 4,
     "point": {
-      "latitude": 32.6575,
-      "longitude": 51.620213
+      "latitude": 32.655769,
+      "longitude": 51.617923
     }
   },
   {
@@ -2455,8 +2455,8 @@
     "slug": "azadegan",
     "cityId": 2,
     "point": {
-      "latitude": 35.828716,
-      "longitude": 50.999584
+      "latitude": 35.829984,
+      "longitude": 51.006774
     }
   },
   {
@@ -2465,8 +2465,8 @@
     "slug": "aq-tappeh",
     "cityId": 2,
     "point": {
-      "latitude": 35.801163,
-      "longitude": 50.882626
+      "latitude": 35.798856,
+      "longitude": 50.881324
     }
   },
   {
@@ -2475,8 +2475,8 @@
     "slug": "ettehad",
     "cityId": 2,
     "point": {
-      "latitude": 35.840054,
-      "longitude": 50.97603
+      "latitude": 35.850426,
+      "longitude": 50.962467
     }
   },
   {
@@ -2485,8 +2485,8 @@
     "slug": "ahadabad",
     "cityId": 2,
     "point": {
-      "latitude": 35.81637,
-      "longitude": 50.90136
+      "latitude": 35.815931,
+      "longitude": 50.902743
     }
   },
   {
@@ -2515,8 +2515,8 @@
     "slug": "asadabad-karaj",
     "cityId": 2,
     "point": {
-      "latitude": 35.80797,
-      "longitude": 50.894432
+      "latitude": 35.80716,
+      "longitude": 50.893428
     }
   },
   {
@@ -2525,8 +2525,8 @@
     "slug": "eslamabad",
     "cityId": 2,
     "point": {
-      "latitude": 35.82394,
-      "longitude": 51.01109
+      "latitude": 35.823048,
+      "longitude": 51.005477
     }
   },
   {
@@ -2535,8 +2535,8 @@
     "slug": "esfahaniha",
     "cityId": 2,
     "point": {
-      "latitude": 35.8106,
-      "longitude": 50.996662
+      "latitude": 35.808491,
+      "longitude": 50.992561
     }
   },
   {
@@ -2545,8 +2545,8 @@
     "slug": "akbarabad",
     "cityId": 2,
     "point": {
-      "latitude": 35.82679,
-      "longitude": 50.899902
+      "latitude": 35.828166,
+      "longitude": 50.898391
     }
   },
   {
@@ -2555,8 +2555,8 @@
     "slug": "baghestan",
     "cityId": 2,
     "point": {
-      "latitude": 35.876934,
-      "longitude": 50.960846
+      "latitude": 35.877011,
+      "longitude": 50.960385
     }
   },
   {
@@ -2565,8 +2565,8 @@
     "slug": "Baraghan",
     "cityId": 2,
     "point": {
-      "latitude": 35.819798,
-      "longitude": 51.002575
+      "latitude": 35.823885,
+      "longitude": 50.999898
     }
   },
   {
@@ -2575,8 +2575,8 @@
     "slug": "bahar-karaj",
     "cityId": 2,
     "point": {
-      "latitude": 35.821327,
-      "longitude": 50.995758
+      "latitude": 35.821815,
+      "longitude": 50.994694
     }
   },
   {
@@ -2585,8 +2585,8 @@
     "slug": "jahanshahr",
     "cityId": 2,
     "point": {
-      "latitude": 35.83133,
-      "longitude": 50.985382
+      "latitude": 35.832549,
+      "longitude": 50.982529
     }
   },
   {
@@ -2595,8 +2595,8 @@
     "slug": "hosseinabad",
     "cityId": 2,
     "point": {
-      "latitude": 35.821182,
-      "longitude": 50.906315
+      "latitude": 35.821523,
+      "longitude": 50.906983
     }
   },
   {
@@ -2605,8 +2605,8 @@
     "slug": "hesarak",
     "cityId": 2,
     "point": {
-      "latitude": 35.849277,
-      "longitude": 50.92282
+      "latitude": 35.848639,
+      "longitude": 50.930085
     }
   },
   {
@@ -2615,8 +2615,8 @@
     "slug": "hyderabad",
     "cityId": 2,
     "point": {
-      "latitude": 35.838776,
-      "longitude": 50.95357
+      "latitude": 35.839521,
+      "longitude": 50.95149
     }
   },
   {
@@ -2625,8 +2625,8 @@
     "slug": "khorramdasht",
     "cityId": 2,
     "point": {
-      "latitude": 35.84902,
-      "longitude": 50.89169
+      "latitude": 35.848245,
+      "longitude": 50.8925
     }
   },
   {
@@ -2645,8 +2645,8 @@
     "slug": "dehghanvilla",
     "cityId": 2,
     "point": {
-      "latitude": 35.827637,
-      "longitude": 50.956955
+      "latitude": 35.827881,
+      "longitude": 50.958041
     }
   },
   {
@@ -2655,8 +2655,8 @@
     "slug": "dowlatabad-karaj",
     "cityId": 2,
     "point": {
-      "latitude": 35.810726,
-      "longitude": 50.973965
+      "latitude": 35.81094,
+      "longitude": 50.974469
     }
   },
   {
@@ -2665,8 +2665,8 @@
     "slug": "rajababad",
     "cityId": 2,
     "point": {
-      "latitude": 35.81241,
-      "longitude": 50.898277
+      "latitude": 35.813555,
+      "longitude": 50.898293
     }
   },
   {
@@ -2675,8 +2675,8 @@
     "slug": "sassani",
     "cityId": 2,
     "point": {
-      "latitude": 35.795418,
-      "longitude": 50.99311
+      "latitude": 35.791099,
+      "longitude": 50.990528
     }
   },
   {
@@ -2685,8 +2685,8 @@
     "slug": "samandehi",
     "cityId": 2,
     "point": {
-      "latitude": 35.789024,
-      "longitude": 50.864017
+      "latitude": 35.785746,
+      "longitude": 50.865864
     }
   },
   {
@@ -2695,8 +2695,8 @@
     "slug": "shahinvilla",
     "cityId": 2,
     "point": {
-      "latitude": 35.855057,
-      "longitude": 50.948406
+      "latitude": 35.853379,
+      "longitude": 50.954912
     }
   },
   {
@@ -2705,8 +2705,8 @@
     "slug": "shabanabad",
     "cityId": 2,
     "point": {
-      "latitude": 35.81594,
-      "longitude": 50.892147
+      "latitude": 35.816008,
+      "longitude": 50.892134
     }
   },
   {
@@ -2725,8 +2725,8 @@
     "slug": "aseman-town",
     "cityId": 2,
     "point": {
-      "latitude": 35.875977,
-      "longitude": 50.97706
+      "latitude": 35.875205,
+      "longitude": 50.976683
     }
   },
   {
@@ -2745,8 +2745,8 @@
     "slug": "shahrak-ostadan",
     "cityId": 2,
     "point": {
-      "latitude": 35.829407,
-      "longitude": 50.937378
+      "latitude": 35.829624,
+      "longitude": 50.937302
     }
   },
   {
@@ -2765,8 +2765,8 @@
     "slug": "shahrak-imam-reza",
     "cityId": 2,
     "point": {
-      "latitude": 35.851715,
-      "longitude": 51.002663
+      "latitude": 35.84579,
+      "longitude": 51.003133
     }
   },
   {
@@ -2785,8 +2785,8 @@
     "slug": "banafsheh",
     "cityId": 2,
     "point": {
-      "latitude": 35.781105,
-      "longitude": 50.999054
+      "latitude": 35.783668,
+      "longitude": 51.00214
     }
   },
   {
@@ -2795,8 +2795,8 @@
     "slug": "baharestan-industrial-town",
     "cityId": 2,
     "point": {
-      "latitude": 35.883858,
-      "longitude": 50.977005
+      "latitude": 35.883316,
+      "longitude": 50.974932
     }
   },
   {
@@ -2805,8 +2805,8 @@
     "slug": "jahan-nama",
     "cityId": 2,
     "point": {
-      "latitude": 35.785107,
-      "longitude": 51.036808
+      "latitude": 35.789393,
+      "longitude": 51.033731
     }
   },
   {
@@ -2815,8 +2815,8 @@
     "slug": "raazi-town",
     "cityId": 2,
     "point": {
-      "latitude": 35.846558,
-      "longitude": 50.912163
+      "latitude": 35.8465,
+      "longitude": 50.912736
     }
   },
   {
@@ -2825,8 +2825,8 @@
     "slug": "shahrak-sohrabiyeh",
     "cityId": 2,
     "point": {
-      "latitude": 35.818382,
-      "longitude": 50.873096
+      "latitude": 35.818516,
+      "longitude": 50.872681
     }
   },
   {
@@ -2835,8 +2835,8 @@
     "slug": "shahrak-zafar",
     "cityId": 2,
     "point": {
-      "latitude": 35.863945,
-      "longitude": 50.95107
+      "latitude": 35.861623,
+      "longitude": 50.947517
     }
   },
   {
@@ -2845,8 +2845,8 @@
     "slug": "shahrak-ali-ebn-abitaleb",
     "cityId": 2,
     "point": {
-      "latitude": 35.871895,
-      "longitude": 50.98442
+      "latitude": 35.872525,
+      "longitude": 50.983985
     }
   },
   {
@@ -2855,8 +2855,8 @@
     "slug": "shahrake-fahmideh",
     "cityId": 2,
     "point": {
-      "latitude": 35.802643,
-      "longitude": 50.984726
+      "latitude": 35.800037,
+      "longitude": 50.982369
     }
   },
   {
@@ -2865,8 +2865,8 @@
     "slug": "shahrak-nahal-va-bazr",
     "cityId": 2,
     "point": {
-      "latitude": 35.79128,
-      "longitude": 50.94509
+      "latitude": 35.791275,
+      "longitude": 50.945777
     }
   },
   {
@@ -2895,8 +2895,8 @@
     "slug": "shahrak-yas",
     "cityId": 2,
     "point": {
-      "latitude": 35.861343,
-      "longitude": 50.93016
+      "latitude": 35.862336,
+      "longitude": 50.930092
     }
   },
   {
@@ -2915,8 +2915,8 @@
     "slug": "taleqani-karaj",
     "cityId": 2,
     "point": {
-      "latitude": 35.82034,
-      "longitude": 50.990555
+      "latitude": 35.813921,
+      "longitude": 51.000616
     }
   },
   {
@@ -2925,8 +2925,8 @@
     "slug": "azimieh",
     "cityId": 2,
     "point": {
-      "latitude": 35.836227,
-      "longitude": 51.016308
+      "latitude": 35.837509,
+      "longitude": 51.018801
     }
   },
   {
@@ -2945,8 +2945,8 @@
     "slug": "mahmodabad",
     "cityId": 2,
     "point": {
-      "latitude": 35.87932,
-      "longitude": 51.00193
+      "latitude": 35.867951,
+      "longitude": 50.989248
     }
   },
   {
@@ -2965,8 +2965,8 @@
     "slug": "mesbah",
     "cityId": 2,
     "point": {
-      "latitude": 35.80109,
-      "longitude": 50.996807
+      "latitude": 35.801611,
+      "longitude": 50.995274
     }
   },
   {
@@ -2985,8 +2985,8 @@
     "slug": "malekabad-karaj",
     "cityId": 2,
     "point": {
-      "latitude": 35.818695,
-      "longitude": 50.88712
+      "latitude": 35.818894,
+      "longitude": 50.887099
     }
   },
   {
@@ -2995,8 +2995,8 @@
     "slug": "manzarieh",
     "cityId": 2,
     "point": {
-      "latitude": 35.74256,
-      "longitude": 51.01013
+      "latitude": 35.755202,
+      "longitude": 51.009656
     }
   },
   {
@@ -3035,8 +3035,8 @@
     "slug": "mehrshahr",
     "cityId": 2,
     "point": {
-      "latitude": 35.813244,
-      "longitude": 50.937103
+      "latitude": 35.81237,
+      "longitude": 50.938471
     }
   },
   {
@@ -3055,8 +3055,8 @@
     "slug": "mehrvilla",
     "cityId": 2,
     "point": {
-      "latitude": 35.810448,
-      "longitude": 50.96095
+      "latitude": 35.813687,
+      "longitude": 50.963945
     }
   },
   {
@@ -3065,8 +3065,8 @@
     "slug": "haftetir-karaj",
     "cityId": 2,
     "point": {
-      "latitude": 35.81189,
-      "longitude": 50.98891
+      "latitude": 35.820676,
+      "longitude": 50.996909
     }
   },
   {
@@ -3085,8 +3085,8 @@
     "slug": "pishahangi",
     "cityId": 2,
     "point": {
-      "latitude": 35.857872,
-      "longitude": 50.899803
+      "latitude": 35.858959,
+      "longitude": 50.901865
     }
   },
   {
@@ -3095,8 +3095,8 @@
     "slug": "chaman",
     "cityId": 2,
     "point": {
-      "latitude": 35.78689,
-      "longitude": 50.90617
+      "latitude": 35.787839,
+      "longitude": 50.917467
     }
   },
   {
@@ -3105,8 +3105,8 @@
     "slug": "chaharsad-dastgah-karaj",
     "cityId": 2,
     "point": {
-      "latitude": 35.81465,
-      "longitude": 50.982796
+      "latitude": 35.815443,
+      "longitude": 50.983922
     }
   },
   {
@@ -3115,8 +3115,8 @@
     "slug": "karaj-no",
     "cityId": 2,
     "point": {
-      "latitude": 35.830364,
-      "longitude": 50.94423
+      "latitude": 35.830629,
+      "longitude": 50.945167
     }
   },
   {
@@ -3125,8 +3125,8 @@
     "slug": "kalak",
     "cityId": 2,
     "point": {
-      "latitude": 35.793324,
-      "longitude": 51.041317
+      "latitude": 35.794005,
+      "longitude": 51.041046
     }
   },
   {
@@ -3135,8 +3135,8 @@
     "slug": "kalak-no",
     "cityId": 2,
     "point": {
-      "latitude": 35.79203,
-      "longitude": 51.01994
+      "latitude": 35.792738,
+      "longitude": 51.019488
     }
   },
   {
@@ -3145,8 +3145,8 @@
     "slug": "kamalshahr",
     "cityId": 2,
     "point": {
-      "latitude": 35.882202,
-      "longitude": 50.87708
+      "latitude": 35.862484,
+      "longitude": 50.880468
     }
   },
   {
@@ -3175,8 +3175,8 @@
     "slug": "kuy-zanbaq",
     "cityId": 2,
     "point": {
-      "latitude": 35.779606,
-      "longitude": 50.871983
+      "latitude": 35.780106,
+      "longitude": 50.872218
     }
   },
   {
@@ -3185,8 +3185,8 @@
     "slug": "kuy-farhang",
     "cityId": 2,
     "point": {
-      "latitude": 35.820457,
-      "longitude": 50.89592
+      "latitude": 35.821562,
+      "longitude": 50.8983
     }
   },
   {
@@ -3205,8 +3205,8 @@
     "slug": "kuy-modarres-karaj",
     "cityId": 2,
     "point": {
-      "latitude": 35.838158,
-      "longitude": 50.99587
+      "latitude": 35.840164,
+      "longitude": 50.994433
     }
   },
   {
@@ -3215,8 +3215,8 @@
     "slug": "kuy-mehr",
     "cityId": 2,
     "point": {
-      "latitude": 35.789757,
-      "longitude": 50.876778
+      "latitude": 35.789989,
+      "longitude": 50.876025
     }
   },
   {
@@ -3225,8 +3225,8 @@
     "slug": "south-kuy-karmandan",
     "cityId": 2,
     "point": {
-      "latitude": 35.823994,
-      "longitude": 50.970226
+      "latitude": 35.824686,
+      "longitude": 50.96982
     }
   },
   {
@@ -3235,8 +3235,8 @@
     "slug": "north-kuy-karmandan",
     "cityId": 2,
     "point": {
-      "latitude": 35.833504,
-      "longitude": 50.97233
+      "latitude": 35.833411,
+      "longitude": 50.972056
     }
   },
   {
@@ -3245,8 +3245,8 @@
     "slug": "kianmehr",
     "cityId": 2,
     "point": {
-      "latitude": 35.777237,
-      "longitude": 50.85977
+      "latitude": 35.780477,
+      "longitude": 50.858085
     }
   },
   {
@@ -3255,8 +3255,8 @@
     "slug": "goldasht",
     "cityId": 2,
     "point": {
-      "latitude": 35.870514,
-      "longitude": 50.902557
+      "latitude": 35.870195,
+      "longitude": 50.903828
     }
   },
   {
@@ -3265,8 +3265,8 @@
     "slug": "golestan-karaj",
     "cityId": 2,
     "point": {
-      "latitude": 35.778778,
-      "longitude": 50.896282
+      "latitude": 35.782375,
+      "longitude": 50.891922
     }
   },
   {
@@ -3275,8 +3275,8 @@
     "slug": "golshahr",
     "cityId": 2,
     "point": {
-      "latitude": 35.82485,
-      "longitude": 50.927223
+      "latitude": 35.826634,
+      "longitude": 50.926051
     }
   },
   {
@@ -3285,8 +3285,8 @@
     "slug": "golshahrvila",
     "cityId": 2,
     "point": {
-      "latitude": 35.819923,
-      "longitude": 50.952038
+      "latitude": 35.817082,
+      "longitude": 50.950675
     }
   },
   {
@@ -3295,8 +3295,8 @@
     "slug": "gohardasht",
     "cityId": 2,
     "point": {
-      "latitude": 35.855244,
-      "longitude": 50.971992
+      "latitude": 35.851569,
+      "longitude": 50.976208
     }
   },
   {
@@ -3305,8 +3305,8 @@
     "slug": "350-metri",
     "cityId": 2,
     "point": {
-      "latitude": 35.85758,
-      "longitude": 50.9358
+      "latitude": 35.857614,
+      "longitude": 50.93545
     }
   },
   {
@@ -3315,8 +3315,8 @@
     "slug": "abshar",
     "cityId": 1,
     "point": {
-      "latitude": 35.678776,
-      "longitude": 51.44203
+      "latitude": 35.678893,
+      "longitude": 51.441906
     }
   },
   {
@@ -3325,8 +3325,8 @@
     "slug": "abshar-tehran",
     "cityId": 1,
     "point": {
-      "latitude": 35.760254,
-      "longitude": 51.224438
+      "latitude": 35.761356,
+      "longitude": 51.227434
     }
   },
   {
@@ -3335,8 +3335,8 @@
     "slug": "ajoodanieh",
     "cityId": 1,
     "point": {
-      "latitude": 35.806793,
-      "longitude": 51.48422
+      "latitude": 35.8126,
+      "longitude": 51.48685
     }
   },
   {
@@ -3345,8 +3345,8 @@
     "slug": "azarbaijan",
     "cityId": 1,
     "point": {
-      "latitude": 35.69893,
-      "longitude": 51.371666
+      "latitude": 35.691736,
+      "longitude": 51.397942
     }
   },
   {
@@ -3355,8 +3355,8 @@
     "slug": "azari",
     "cityId": 1,
     "point": {
-      "latitude": 35.666626,
-      "longitude": 51.350796
+      "latitude": 35.667104,
+      "longitude": 51.350743
     }
   },
   {
@@ -3365,8 +3365,8 @@
     "slug": "ararat",
     "cityId": 1,
     "point": {
-      "latitude": 35.78125,
-      "longitude": 51.40314
+      "latitude": 35.774005,
+      "longitude": 51.398646
     }
   },
   {
@@ -3385,8 +3385,8 @@
     "slug": "aseman",
     "cityId": 1,
     "point": {
-      "latitude": 35.778248,
-      "longitude": 51.35162
+      "latitude": 35.778136,
+      "longitude": 51.353007
     }
   },
   {
@@ -3395,8 +3395,8 @@
     "slug": "ashtiyani",
     "cityId": 1,
     "point": {
-      "latitude": 35.716106,
-      "longitude": 51.50636
+      "latitude": 35.716375,
+      "longitude": 51.505055
     }
   },
   {
@@ -3405,8 +3405,8 @@
     "slug": "ahang",
     "cityId": 1,
     "point": {
-      "latitude": 35.663185,
-      "longitude": 51.476677
+      "latitude": 35.663437,
+      "longitude": 51.476794
     }
   },
   {
@@ -3415,8 +3415,8 @@
     "slug": "farah-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.680187,
-      "longitude": 51.486183
+      "latitude": 35.680036,
+      "longitude": 51.482633
     }
   },
   {
@@ -3425,8 +3425,8 @@
     "slug": "aboozar",
     "cityId": 1,
     "point": {
-      "latitude": 35.73085,
-      "longitude": 51.33056
+      "latitude": 35.730874,
+      "longitude": 51.330286
     }
   },
   {
@@ -3435,8 +3435,8 @@
     "slug": "ebrahim-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.648724,
-      "longitude": 51.301876
+      "latitude": 35.651688,
+      "longitude": 51.296997
     }
   },
   {
@@ -3445,8 +3445,8 @@
     "slug": "ebn-babevayh",
     "cityId": 1,
     "point": {
-      "latitude": 35.602787,
-      "longitude": 51.441284
+      "latitude": 35.601062,
+      "longitude": 51.440893
     }
   },
   {
@@ -3455,8 +3455,8 @@
     "slug": "abouzar",
     "cityId": 1,
     "point": {
-      "latitude": 35.65072,
-      "longitude": 51.47706
+      "latitude": 35.681143,
+      "longitude": 51.489781
     }
   },
   {
@@ -3465,8 +3465,8 @@
     "slug": "atabak",
     "cityId": 1,
     "point": {
-      "latitude": 35.64931,
-      "longitude": 51.46269
+      "latitude": 35.648056,
+      "longitude": 51.462443
     }
   },
   {
@@ -3485,8 +3485,8 @@
     "slug": "ekhtiyariyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.786255,
-      "longitude": 51.460365
+      "latitude": 35.786346,
+      "longitude": 51.461177
     }
   },
   {
@@ -3495,8 +3495,8 @@
     "slug": "araj",
     "cityId": 1,
     "point": {
-      "latitude": 35.794216,
-      "longitude": 51.48749
+      "latitude": 35.795851,
+      "longitude": 51.488716
     }
   },
   {
@@ -3505,8 +3505,8 @@
     "slug": "aramaneh",
     "cityId": 1,
     "point": {
-      "latitude": 35.720154,
-      "longitude": 51.457672
+      "latitude": 35.720315,
+      "longitude": 51.456667
     }
   },
   {
@@ -3515,8 +3515,8 @@
     "slug": "eram",
     "cityId": 1,
     "point": {
-      "latitude": 35.729046,
-      "longitude": 51.28668
+      "latitude": 35.729082,
+      "longitude": 51.288112
     }
   },
   {
@@ -3525,8 +3525,8 @@
     "slug": "eskandari",
     "cityId": 1,
     "point": {
-      "latitude": 35.688847,
-      "longitude": 51.381798
+      "latitude": 35.688616,
+      "longitude": 51.381345
     }
   },
   {
@@ -3545,8 +3545,8 @@
     "slug": "aghdasieh",
     "cityId": 1,
     "point": {
-      "latitude": 35.804657,
-      "longitude": 51.476944
+      "latitude": 35.794022,
+      "longitude": 51.486785
     }
   },
   {
@@ -3555,8 +3555,8 @@
     "slug": "almahdi",
     "cityId": 1,
     "point": {
-      "latitude": 35.774055,
-      "longitude": 51.328354
+      "latitude": 35.772357,
+      "longitude": 51.325373
     }
   },
   {
@@ -3565,8 +3565,8 @@
     "slug": "elahiyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.790916,
-      "longitude": 51.426933
+      "latitude": 35.789861,
+      "longitude": 51.426202
     }
   },
   {
@@ -3575,8 +3575,8 @@
     "slug": "emam-hossein",
     "cityId": 1,
     "point": {
-      "latitude": 35.701984,
-      "longitude": 51.447834
+      "latitude": 35.702403,
+      "longitude": 51.4458
     }
   },
   {
@@ -3595,8 +3595,8 @@
     "slug": "tehran-emamat",
     "cityId": 1,
     "point": {
-      "latitude": 35.710205,
-      "longitude": 51.489746
+      "latitude": 35.713384,
+      "longitude": 51.491073
     }
   },
   {
@@ -3605,8 +3605,8 @@
     "slug": "imamzadeh-hasan",
     "cityId": 1,
     "point": {
-      "latitude": 35.6654,
-      "longitude": 51.36076
+      "latitude": 35.665796,
+      "longitude": 51.362648
     }
   },
   {
@@ -3615,8 +3615,8 @@
     "slug": "emamzade-ghasem",
     "cityId": 1,
     "point": {
-      "latitude": 35.812515,
-      "longitude": 51.440018
+      "latitude": 35.816966,
+      "longitude": 51.435367
     }
   },
   {
@@ -3625,8 +3625,8 @@
     "slug": "amaniyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.778667,
-      "longitude": 51.419865
+      "latitude": 35.788403,
+      "longitude": 51.415528
     }
   },
   {
@@ -3635,8 +3635,8 @@
     "slug": "amir-bahador",
     "cityId": 1,
     "point": {
-      "latitude": 35.671116,
-      "longitude": 51.40357
+      "latitude": 35.671475,
+      "longitude": 51.403737
     }
   },
   {
@@ -3645,8 +3645,8 @@
     "slug": "amir-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.735477,
-      "longitude": 51.390358
+      "latitude": 35.733363,
+      "longitude": 51.390163
     }
   },
   {
@@ -3655,8 +3655,8 @@
     "slug": "amiriyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.678253,
-      "longitude": 51.400852
+      "latitude": 35.67818,
+      "longitude": 51.400731
     }
   },
   {
@@ -3665,8 +3665,8 @@
     "slug": "aminhozour",
     "cityId": 1,
     "point": {
-      "latitude": 35.679424,
-      "longitude": 51.434395
+      "latitude": 35.681739,
+      "longitude": 51.437635
     }
   },
   {
@@ -3685,8 +3685,8 @@
     "slug": "oghaf",
     "cityId": 1,
     "point": {
-      "latitude": 35.749607,
-      "longitude": 51.51452
+      "latitude": 35.750652,
+      "longitude": 51.513305
     }
   },
   {
@@ -3695,8 +3695,8 @@
     "slug": "evin",
     "cityId": 1,
     "point": {
-      "latitude": 35.798706,
-      "longitude": 51.39322
+      "latitude": 35.800001,
+      "longitude": 51.394276
     }
   },
   {
@@ -3705,8 +3705,8 @@
     "slug": "ekbatan",
     "cityId": 1,
     "point": {
-      "latitude": 35.70816,
-      "longitude": 51.304195
+      "latitude": 35.706966,
+      "longitude": 51.30562
     }
   },
   {
@@ -3715,8 +3715,8 @@
     "slug": "tehran-iran",
     "cityId": 1,
     "point": {
-      "latitude": 35.687664,
-      "longitude": 51.4398
+      "latitude": 35.68772,
+      "longitude": 51.439639
     }
   },
   {
@@ -3725,8 +3725,8 @@
     "slug": "iranshahr",
     "cityId": 1,
     "point": {
-      "latitude": 35.708656,
-      "longitude": 51.42204
+      "latitude": 35.708399,
+      "longitude": 51.422412
     }
   },
   {
@@ -3735,8 +3735,8 @@
     "slug": "eivanak",
     "cityId": 1,
     "point": {
-      "latitude": 35.756733,
-      "longitude": 51.35456
+      "latitude": 35.757201,
+      "longitude": 51.358236
     }
   },
   {
@@ -3745,8 +3745,8 @@
     "slug": "bazaar",
     "cityId": 1,
     "point": {
-      "latitude": 35.672733,
-      "longitude": 51.422565
+      "latitude": 35.672786,
+      "longitude": 51.426332
     }
   },
   {
@@ -3755,8 +3755,8 @@
     "slug": "baq-e-azari",
     "cityId": 1,
     "point": {
-      "latitude": 35.65279,
-      "longitude": 51.423405
+      "latitude": 35.652293,
+      "longitude": 51.422392
     }
   },
   {
@@ -3765,8 +3765,8 @@
     "slug": "bagh-khazaneh",
     "cityId": 1,
     "point": {
-      "latitude": 35.664024,
-      "longitude": 51.370758
+      "latitude": 35.664041,
+      "longitude": 51.370708
     }
   },
   {
@@ -3775,8 +3775,8 @@
     "slug": "baq-e-rezavan",
     "cityId": 1,
     "point": {
-      "latitude": 35.587208,
-      "longitude": 51.393764
+      "latitude": 35.600755,
+      "longitude": 51.397704
     }
   },
   {
@@ -3785,8 +3785,8 @@
     "slug": "bagh-ferdows",
     "cityId": 1,
     "point": {
-      "latitude": 35.803352,
-      "longitude": 51.424007
+      "latitude": 35.802224,
+      "longitude": 51.422944
     }
   },
   {
@@ -3795,8 +3795,8 @@
     "slug": "bagh-feyz",
     "cityId": 1,
     "point": {
-      "latitude": 35.744724,
-      "longitude": 51.322525
+      "latitude": 35.744366,
+      "longitude": 51.322389
     }
   },
   {
@@ -3805,8 +3805,8 @@
     "slug": "beryanak",
     "cityId": 1,
     "point": {
-      "latitude": 35.674942,
-      "longitude": 51.377117
+      "latitude": 35.675202,
+      "longitude": 51.376946
     }
   },
   {
@@ -3815,8 +3815,8 @@
     "slug": "bolvar-e-keshavarz",
     "cityId": 1,
     "point": {
-      "latitude": 35.71367,
-      "longitude": 51.399075
+      "latitude": 35.71053,
+      "longitude": 51.40365
     }
   },
   {
@@ -3825,8 +3825,8 @@
     "slug": "bolursazi",
     "cityId": 1,
     "point": {
-      "latitude": 35.66289,
-      "longitude": 51.37878
+      "latitude": 35.662873,
+      "longitude": 51.3784
     }
   },
   {
@@ -3835,8 +3835,8 @@
     "slug": "bahar",
     "cityId": 1,
     "point": {
-      "latitude": 35.71066,
-      "longitude": 51.43321
+      "latitude": 35.710234,
+      "longitude": 51.433362
     }
   },
   {
@@ -3845,8 +3845,8 @@
     "slug": "baharan",
     "cityId": 1,
     "point": {
-      "latitude": 35.768887,
-      "longitude": 51.271564
+      "latitude": 35.76876,
+      "longitude": 51.272488
     }
   },
   {
@@ -3855,8 +3855,8 @@
     "slug": "baharestan",
     "cityId": 1,
     "point": {
-      "latitude": 35.69453,
-      "longitude": 51.429886
+      "latitude": 35.69407,
+      "longitude": 51.428414
     }
   },
   {
@@ -3865,8 +3865,8 @@
     "slug": "behjat-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.71929,
-      "longitude": 51.412136
+      "latitude": 35.72029,
+      "longitude": 51.41186
     }
   },
   {
@@ -3875,8 +3875,8 @@
     "slug": "behdasht",
     "cityId": 1,
     "point": {
-      "latitude": 35.657097,
-      "longitude": 51.337975
+      "latitude": 35.65694,
+      "longitude": 51.338139
     }
   },
   {
@@ -3895,8 +3895,8 @@
     "slug": "bisim",
     "cityId": 1,
     "point": {
-      "latitude": 35.653625,
-      "longitude": 51.450035
+      "latitude": 35.653234,
+      "longitude": 51.449976
     }
   },
   {
@@ -3905,8 +3905,8 @@
     "slug": "taxirani",
     "cityId": 1,
     "point": {
-      "latitude": 35.671955,
-      "longitude": 51.487354
+      "latitude": 35.672316,
+      "longitude": 51.48279
     }
   },
   {
@@ -3915,8 +3915,8 @@
     "slug": "tajrish",
     "cityId": 1,
     "point": {
-      "latitude": 35.802185,
-      "longitude": 51.431004
+      "latitude": 35.803577,
+      "longitude": 51.428302
     }
   },
   {
@@ -3925,8 +3925,8 @@
     "slug": "taslihat",
     "cityId": 1,
     "point": {
-      "latitude": 35.71927,
-      "longitude": 51.47311
+      "latitude": 35.719527,
+      "longitude": 51.472754
     }
   },
   {
@@ -3935,8 +3935,8 @@
     "slug": "east-tehranpars",
     "cityId": 1,
     "point": {
-      "latitude": 35.74096,
-      "longitude": 51.547
+      "latitude": 35.741104,
+      "longitude": 51.546615
     }
   },
   {
@@ -3945,8 +3945,8 @@
     "slug": "west-tehranpars",
     "cityId": 1,
     "point": {
-      "latitude": 35.735928,
-      "longitude": 51.527725
+      "latitude": 35.742535,
+      "longitude": 51.532288
     }
   },
   {
@@ -3955,8 +3955,8 @@
     "slug": "tehransar",
     "cityId": 1,
     "point": {
-      "latitude": 35.692574,
-      "longitude": 51.254623
+      "latitude": 35.693342,
+      "longitude": 51.254709
     }
   },
   {
@@ -3965,8 +3965,8 @@
     "slug": "tehran-no",
     "cityId": 1,
     "point": {
-      "latitude": 35.710094,
-      "longitude": 51.496353
+      "latitude": 35.709424,
+      "longitude": 51.489291
     }
   },
   {
@@ -3975,8 +3975,8 @@
     "slug": "tehranvila",
     "cityId": 1,
     "point": {
-      "latitude": 35.7226,
-      "longitude": 51.366577
+      "latitude": 35.722739,
+      "longitude": 51.365664
     }
   },
   {
@@ -3995,8 +3995,8 @@
     "slug": "tohid",
     "cityId": 1,
     "point": {
-      "latitude": 35.70471,
-      "longitude": 51.372128
+      "latitude": 35.705724,
+      "longitude": 51.373981
     }
   },
   {
@@ -4005,8 +4005,8 @@
     "slug": "tolid-daroo",
     "cityId": 1,
     "point": {
-      "latitude": 35.663723,
-      "longitude": 51.33797
+      "latitude": 35.663724,
+      "longitude": 51.337835
     }
   },
   {
@@ -4015,8 +4015,8 @@
     "slug": "jaberi",
     "cityId": 1,
     "point": {
-      "latitude": 35.683502,
-      "longitude": 51.45217
+      "latitude": 35.68446,
+      "longitude": 51.453685
     }
   },
   {
@@ -4025,8 +4025,8 @@
     "slug": "jordan",
     "cityId": 1,
     "point": {
-      "latitude": 35.765583,
-      "longitude": 51.412327
+      "latitude": 35.781065,
+      "longitude": 51.41633
     }
   },
   {
@@ -4035,8 +4035,8 @@
     "slug": "tehran-jolfa",
     "cityId": 1,
     "point": {
-      "latitude": 35.74684,
-      "longitude": 51.436592
+      "latitude": 35.74705,
+      "longitude": 51.443004
     }
   },
   {
@@ -4045,8 +4045,8 @@
     "slug": "jalili",
     "cityId": 1,
     "point": {
-      "latitude": 35.650494,
-      "longitude": 51.362106
+      "latitude": 35.650148,
+      "longitude": 51.362236
     }
   },
   {
@@ -4055,8 +4055,8 @@
     "slug": "jamaran",
     "cityId": 1,
     "point": {
-      "latitude": 35.81823,
-      "longitude": 51.45895
+      "latitude": 35.819853,
+      "longitude": 51.458309
     }
   },
   {
@@ -4065,8 +4065,8 @@
     "slug": "jamalzadeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.697315,
-      "longitude": 51.388508
+      "latitude": 35.69722,
+      "longitude": 51.388284
     }
   },
   {
@@ -4075,8 +4075,8 @@
     "slug": "jomhouri",
     "cityId": 1,
     "point": {
-      "latitude": 35.697258,
-      "longitude": 51.381992
+      "latitude": 35.697035,
+      "longitude": 51.382029
     }
   },
   {
@@ -4085,8 +4085,8 @@
     "slug": "south-janat-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.745792,
-      "longitude": 51.305984
+      "latitude": 35.745981,
+      "longitude": 51.30531
     }
   },
   {
@@ -4095,8 +4095,8 @@
     "slug": "north-janat-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.77209,
-      "longitude": 51.30841
+      "latitude": 35.772227,
+      "longitude": 51.306615
     }
   },
   {
@@ -4105,8 +4105,8 @@
     "slug": "central-janat-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.75906,
-      "longitude": 51.303818
+      "latitude": 35.7571,
+      "longitude": 51.307468
     }
   },
   {
@@ -4115,8 +4115,8 @@
     "slug": "jahad",
     "cityId": 1,
     "point": {
-      "latitude": 35.72464,
-      "longitude": 51.403404
+      "latitude": 35.723316,
+      "longitude": 51.403227
     }
   },
   {
@@ -4125,8 +4125,8 @@
     "slug": "javadiyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.64976,
-      "longitude": 51.39022
+      "latitude": 35.653443,
+      "longitude": 51.392343
     }
   },
   {
@@ -4135,8 +4135,8 @@
     "slug": "javadiyeh-tehran-pars",
     "cityId": 1,
     "point": {
-      "latitude": 35.732334,
-      "longitude": 51.549267
+      "latitude": 35.733452,
+      "longitude": 51.548345
     }
   },
   {
@@ -4145,8 +4145,8 @@
     "slug": "javanmard-e-ghasab",
     "cityId": 1,
     "point": {
-      "latitude": 35.613316,
-      "longitude": 51.425648
+      "latitude": 35.614938,
+      "longitude": 51.426826
     }
   },
   {
@@ -4155,8 +4155,8 @@
     "slug": "jey",
     "cityId": 1,
     "point": {
-      "latitude": 35.67895,
-      "longitude": 51.34921
+      "latitude": 35.675746,
+      "longitude": 51.357003
     }
   },
   {
@@ -4165,8 +4165,8 @@
     "slug": "jeyhoun",
     "cityId": 1,
     "point": {
-      "latitude": 35.69009,
-      "longitude": 51.366905
+      "latitude": 35.690926,
+      "longitude": 51.363857
     }
   },
   {
@@ -4175,8 +4175,8 @@
     "slug": "hafezie",
     "cityId": 1,
     "point": {
-      "latitude": 35.70122,
-      "longitude": 51.495712
+      "latitude": 35.70205,
+      "longitude": 51.496111
     }
   },
   {
@@ -4185,8 +4185,8 @@
     "slug": "hassan-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.68538,
-      "longitude": 51.408707
+      "latitude": 35.686123,
+      "longitude": 51.410157
     }
   },
   {
@@ -4205,8 +4205,8 @@
     "slug": "tehran-hosein-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.77451,
-      "longitude": 51.481434
+      "latitude": 35.778933,
+      "longitude": 51.478723
     }
   },
   {
@@ -4215,8 +4215,8 @@
     "slug": "heshamatiyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.72613,
-      "longitude": 51.449997
+      "latitude": 35.726468,
+      "longitude": 51.450209
     }
   },
   {
@@ -4225,8 +4225,8 @@
     "slug": "hesar-booali",
     "cityId": 1,
     "point": {
-      "latitude": 35.805046,
-      "longitude": 51.468655
+      "latitude": 35.805168,
+      "longitude": 51.468017
     }
   },
   {
@@ -4235,8 +4235,8 @@
     "slug": "tehran-hesarak",
     "cityId": 1,
     "point": {
-      "latitude": 35.78346,
-      "longitude": 51.312172
+      "latitude": 35.784166,
+      "longitude": 51.311054
     }
   },
   {
@@ -4245,8 +4245,8 @@
     "slug": "hamzeh-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.597504,
-      "longitude": 51.42369
+      "latitude": 35.597674,
+      "longitude": 51.424793
     }
   },
   {
@@ -4255,8 +4255,8 @@
     "slug": "hekmat",
     "cityId": 1,
     "point": {
-      "latitude": 35.800762,
-      "longitude": 51.442806
+      "latitude": 35.80106,
+      "longitude": 51.443109
     }
   },
   {
@@ -4265,8 +4265,8 @@
     "slug": "hakimiyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.73933,
-      "longitude": 51.587807
+      "latitude": 35.744795,
+      "longitude": 51.578801
     }
   },
   {
@@ -4275,8 +4275,8 @@
     "slug": "tehran-khaghani",
     "cityId": 1,
     "point": {
-      "latitude": 35.711193,
-      "longitude": 51.428223
+      "latitude": 35.704182,
+      "longitude": 51.427617
     }
   },
   {
@@ -4285,8 +4285,8 @@
     "slug": "khani-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.662865,
-      "longitude": 51.41033
+      "latitude": 35.632836,
+      "longitude": 51.389491
     }
   },
   {
@@ -4295,8 +4295,8 @@
     "slug": "khani-abad-no",
     "cityId": 1,
     "point": {
-      "latitude": 35.625195,
-      "longitude": 51.39237
+      "latitude": 35.616927,
+      "longitude": 51.397433
     }
   },
   {
@@ -4305,8 +4305,8 @@
     "slug": "khavaran",
     "cityId": 1,
     "point": {
-      "latitude": 35.665424,
-      "longitude": 51.453148
+      "latitude": 35.665103,
+      "longitude": 51.452874
     }
   },
   {
@@ -4325,8 +4325,8 @@
     "slug": "khazaneh",
     "cityId": 1,
     "point": {
-      "latitude": 35.638935,
-      "longitude": 51.426044
+      "latitude": 35.640746,
+      "longitude": 51.420492
     }
   },
   {
@@ -4335,8 +4335,8 @@
     "slug": "khalij-e-fars",
     "cityId": 1,
     "point": {
-      "latitude": 35.670258,
-      "longitude": 51.256664
+      "latitude": 35.668802,
+      "longitude": 51.256655
     }
   },
   {
@@ -4355,8 +4355,8 @@
     "slug": "khaje-nezam-molk",
     "cityId": 1,
     "point": {
-      "latitude": 35.71325,
-      "longitude": 51.447914
+      "latitude": 35.713537,
+      "longitude": 51.44785
     }
   },
   {
@@ -4365,8 +4365,8 @@
     "slug": "darabad",
     "cityId": 1,
     "point": {
-      "latitude": 35.81159,
-      "longitude": 51.49072
+      "latitude": 35.811449,
+      "longitude": 51.48956
     }
   },
   {
@@ -4375,8 +4375,8 @@
     "slug": "tehran-university",
     "cityId": 1,
     "point": {
-      "latitude": 35.705254,
-      "longitude": 51.39762
+      "latitude": 35.705267,
+      "longitude": 51.39829
     }
   },
   {
@@ -4385,8 +4385,8 @@
     "slug": "university-of-sharif",
     "cityId": 1,
     "point": {
-      "latitude": 35.705585,
-      "longitude": 51.35292
+      "latitude": 35.705741,
+      "longitude": 51.354147
     }
   },
   {
@@ -4395,8 +4395,8 @@
     "slug": "dabestan",
     "cityId": 1,
     "point": {
-      "latitude": 35.73596,
-      "longitude": 51.45444
+      "latitude": 35.738046,
+      "longitude": 51.452342
     }
   },
   {
@@ -4405,8 +4405,8 @@
     "slug": "darb-dowom",
     "cityId": 1,
     "point": {
-      "latitude": 35.781128,
-      "longitude": 51.441833
+      "latitude": 35.783067,
+      "longitude": 51.438627
     }
   },
   {
@@ -4415,8 +4415,8 @@
     "slug": "darband",
     "cityId": 1,
     "point": {
-      "latitude": 35.81608,
-      "longitude": 51.427116
+      "latitude": 35.813517,
+      "longitude": 51.429482
     }
   },
   {
@@ -4425,8 +4425,8 @@
     "slug": "dardasht",
     "cityId": 1,
     "point": {
-      "latitude": 35.72881,
-      "longitude": 51.506668
+      "latitude": 35.727707,
+      "longitude": 51.507608
     }
   },
   {
@@ -4435,8 +4435,8 @@
     "slug": "darvazeh-shemiran",
     "cityId": 1,
     "point": {
-      "latitude": 35.696373,
-      "longitude": 51.442036
+      "latitude": 35.696095,
+      "longitude": 51.441375
     }
   },
   {
@@ -4445,8 +4445,8 @@
     "slug": "darrous",
     "cityId": 1,
     "point": {
-      "latitude": 35.773624,
-      "longitude": 51.456184
+      "latitude": 35.772735,
+      "longitude": 51.456687
     }
   },
   {
@@ -4455,8 +4455,8 @@
     "slug": "darakeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.806396,
-      "longitude": 51.38392
+      "latitude": 35.804346,
+      "longitude": 51.38271
     }
   },
   {
@@ -4465,8 +4465,8 @@
     "slug": "darya",
     "cityId": 1,
     "point": {
-      "latitude": 35.771034,
-      "longitude": 51.37821
+      "latitude": 35.772187,
+      "longitude": 51.372317
     }
   },
   {
@@ -4475,8 +4475,8 @@
     "slug": "daryan-no",
     "cityId": 1,
     "point": {
-      "latitude": 35.713863,
-      "longitude": 51.35906
+      "latitude": 35.714668,
+      "longitude": 51.362326
     }
   },
   {
@@ -4495,8 +4495,8 @@
     "slug": "dezashib",
     "cityId": 1,
     "point": {
-      "latitude": 35.808712,
-      "longitude": 51.4531
+      "latitude": 35.809106,
+      "longitude": 51.455302
     }
   },
   {
@@ -4505,8 +4505,8 @@
     "slug": "soleymanieh",
     "cityId": 1,
     "point": {
-      "latitude": 35.68102,
-      "longitude": 51.455246
+      "latitude": 35.685133,
+      "longitude": 51.457679
     }
   },
   {
@@ -4515,8 +4515,8 @@
     "slug": "dehqan",
     "cityId": 1,
     "point": {
-      "latitude": 35.695724,
-      "longitude": 51.47666
+      "latitude": 35.694255,
+      "longitude": 51.477902
     }
   },
   {
@@ -4525,8 +4525,8 @@
     "slug": "dehkade-olympic",
     "cityId": 1,
     "point": {
-      "latitude": 35.7641,
-      "longitude": 51.255024
+      "latitude": 35.766851,
+      "longitude": 51.252487
     }
   },
   {
@@ -4535,8 +4535,8 @@
     "slug": "vanak-village",
     "cityId": 1,
     "point": {
-      "latitude": 35.768135,
-      "longitude": 51.39199
+      "latitude": 35.76921,
+      "longitude": 51.392247
     }
   },
   {
@@ -4545,8 +4545,8 @@
     "slug": "doolab",
     "cityId": 1,
     "point": {
-      "latitude": 35.665924,
-      "longitude": 51.4608
+      "latitude": 35.665043,
+      "longitude": 51.461287
     }
   },
   {
@@ -4555,8 +4555,8 @@
     "slug": "dolatkhah",
     "cityId": 1,
     "point": {
-      "latitude": 35.618443,
-      "longitude": 51.342953
+      "latitude": 35.616834,
+      "longitude": 51.343859
     }
   },
   {
@@ -4565,8 +4565,8 @@
     "slug": "dolat-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.62114,
-      "longitude": 51.452793
+      "latitude": 35.619974,
+      "longitude": 51.45144
     }
   },
   {
@@ -4575,8 +4575,8 @@
     "slug": "dr-hoshyar",
     "cityId": 1,
     "point": {
-      "latitude": 35.694195,
-      "longitude": 51.35093
+      "latitude": 35.694385,
+      "longitude": 51.350914
     }
   },
   {
@@ -4585,8 +4585,8 @@
     "slug": "south-deylaman",
     "cityId": 1,
     "point": {
-      "latitude": 35.603333,
-      "longitude": 51.432556
+      "latitude": 35.603102,
+      "longitude": 51.43237
     }
   },
   {
@@ -4595,8 +4595,8 @@
     "slug": "zahed-gilani",
     "cityId": 1,
     "point": {
-      "latitude": 35.694157,
-      "longitude": 51.46017
+      "latitude": 35.694645,
+      "longitude": 51.460364
     }
   },
   {
@@ -4605,8 +4605,8 @@
     "slug": "zarkesh",
     "cityId": 1,
     "point": {
-      "latitude": 35.7161,
-      "longitude": 51.480354
+      "latitude": 35.716276,
+      "longitude": 51.479839
     }
   },
   {
@@ -4615,8 +4615,8 @@
     "slug": "zargandeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.776695,
-      "longitude": 51.432632
+      "latitude": 35.773267,
+      "longitude": 51.432953
     }
   },
   {
@@ -4625,8 +4625,8 @@
     "slug": "zafaraniyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.809017,
-      "longitude": 51.414654
+      "latitude": 35.807681,
+      "longitude": 51.416379
     }
   },
   {
@@ -4635,8 +4635,8 @@
     "slug": "zamzam",
     "cityId": 1,
     "point": {
-      "latitude": 35.647903,
-      "longitude": 51.36774
+      "latitude": 35.648387,
+      "longitude": 51.367811
     }
   },
   {
@@ -4645,8 +4645,8 @@
     "slug": "tehran-zanjan",
     "cityId": 1,
     "point": {
-      "latitude": 35.694675,
-      "longitude": 51.35949
+      "latitude": 35.694866,
+      "longitude": 51.359615
     }
   },
   {
@@ -4655,8 +4655,8 @@
     "slug": "zehtabi",
     "cityId": 1,
     "point": {
-      "latitude": 35.641743,
-      "longitude": 51.36014
+      "latitude": 35.641849,
+      "longitude": 51.36082
     }
   },
   {
@@ -4665,8 +4665,8 @@
     "slug": "shahrak-e-cheshmeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.75225,
-      "longitude": 51.261177
+      "latitude": 35.752391,
+      "longitude": 51.261312
     }
   },
   {
@@ -4685,8 +4685,8 @@
     "slug": "sazman-ab",
     "cityId": 1,
     "point": {
-      "latitude": 35.73956,
-      "longitude": 51.289955
+      "latitude": 35.739031,
+      "longitude": 51.289273
     }
   },
   {
@@ -4695,8 +4695,8 @@
     "slug": "sazamn-barnameh",
     "cityId": 1,
     "point": {
-      "latitude": 35.731377,
-      "longitude": 51.300472
+      "latitude": 35.728314,
+      "longitude": 51.301605
     }
   },
   {
@@ -4705,8 +4705,8 @@
     "slug": "sabalan",
     "cityId": 1,
     "point": {
-      "latitude": 35.724483,
-      "longitude": 51.463333
+      "latitude": 35.718364,
+      "longitude": 51.464412
     }
   },
   {
@@ -4715,8 +4715,8 @@
     "slug": "sattarkhan",
     "cityId": 1,
     "point": {
-      "latitude": 35.723278,
-      "longitude": 51.356926
+      "latitude": 35.724687,
+      "longitude": 51.358503
     }
   },
   {
@@ -4735,8 +4735,8 @@
     "slug": "sar-asiyab-mehr-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.671803,
-      "longitude": 51.329636
+      "latitude": 35.671651,
+      "longitude": 51.329441
     }
   },
   {
@@ -4745,8 +4745,8 @@
     "slug": "sartakht",
     "cityId": 1,
     "point": {
-      "latitude": 35.58938,
-      "longitude": 51.432182
+      "latitude": 35.589124,
+      "longitude": 51.432974
     }
   },
   {
@@ -4755,8 +4755,8 @@
     "slug": "sorkhe-hesar",
     "cityId": 1,
     "point": {
-      "latitude": 35.7236,
-      "longitude": 51.557583
+      "latitude": 35.721189,
+      "longitude": 51.552911
     }
   },
   {
@@ -4765,8 +4765,8 @@
     "slug": "azad-shahr",
     "cityId": 1,
     "point": {
-      "latitude": 35.746273,
-      "longitude": 51.175713
+      "latitude": 35.756719,
+      "longitude": 51.181484
     }
   },
   {
@@ -4775,8 +4775,8 @@
     "slug": "saadat-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.781883,
-      "longitude": 51.3749
+      "latitude": 35.786096,
+      "longitude": 51.378144
     }
   },
   {
@@ -4795,8 +4795,8 @@
     "slug": "salamat",
     "cityId": 1,
     "point": {
-      "latitude": 35.67625,
-      "longitude": 51.383656
+      "latitude": 35.687888,
+      "longitude": 51.356467
     }
   },
   {
@@ -4815,8 +4815,8 @@
     "slug": "soleymani",
     "cityId": 1,
     "point": {
-      "latitude": 35.672226,
-      "longitude": 51.36379
+      "latitude": 35.66692,
+      "longitude": 51.34812
     }
   },
   {
@@ -4825,8 +4825,8 @@
     "slug": "motahari",
     "cityId": 1,
     "point": {
-      "latitude": 35.72147,
-      "longitude": 51.420944
+      "latitude": 35.721097,
+      "longitude": 51.418451
     }
   },
   {
@@ -4835,8 +4835,8 @@
     "slug": "sanglaj",
     "cityId": 1,
     "point": {
-      "latitude": 35.67653,
-      "longitude": 51.41268
+      "latitude": 35.676766,
+      "longitude": 51.412557
     }
   },
   {
@@ -4845,8 +4845,8 @@
     "slug": "north-sohrevardi",
     "cityId": 1,
     "point": {
-      "latitude": 35.7209,
-      "longitude": 51.43482
+      "latitude": 35.718702,
+      "longitude": 51.434091
     }
   },
   {
@@ -4855,8 +4855,8 @@
     "slug": "sohanak",
     "cityId": 1,
     "point": {
-      "latitude": 35.800293,
-      "longitude": 51.53019
+      "latitude": 35.803413,
+      "longitude": 51.528205
     }
   },
   {
@@ -4865,8 +4865,8 @@
     "slug": "sepehr",
     "cityId": 1,
     "point": {
-      "latitude": 35.768726,
-      "longitude": 51.353603
+      "latitude": 35.766736,
+      "longitude": 51.350895
     }
   },
   {
@@ -4875,8 +4875,8 @@
     "slug": "seyed-khandan",
     "cityId": 1,
     "point": {
-      "latitude": 35.748585,
-      "longitude": 51.456993
+      "latitude": 35.741645,
+      "longitude": 51.453154
     }
   },
   {
@@ -4895,8 +4895,8 @@
     "slug": "sizdah-aban",
     "cityId": 1,
     "point": {
-      "latitude": 35.602768,
-      "longitude": 51.412643
+      "latitude": 35.603927,
+      "longitude": 51.412463
     }
   },
   {
@@ -4905,8 +4905,8 @@
     "slug": "shadabad",
     "cityId": 1,
     "point": {
-      "latitude": 35.65688,
-      "longitude": 51.30141
+      "latitude": 35.656423,
+      "longitude": 51.296855
     }
   },
   {
@@ -4915,8 +4915,8 @@
     "slug": "shadman",
     "cityId": 1,
     "point": {
-      "latitude": 35.70762,
-      "longitude": 51.36435
+      "latitude": 35.708102,
+      "longitude": 51.365517
     }
   },
   {
@@ -4925,8 +4925,8 @@
     "slug": "east-shareq",
     "cityId": 1,
     "point": {
-      "latitude": 35.711483,
-      "longitude": 51.4654
+      "latitude": 35.711837,
+      "longitude": 51.466453
     }
   },
   {
@@ -4935,8 +4935,8 @@
     "slug": "tehran-shandiz",
     "cityId": 1,
     "point": {
-      "latitude": 35.657936,
-      "longitude": 51.350235
+      "latitude": 35.657878,
+      "longitude": 51.352665
     }
   },
   {
@@ -4945,8 +4945,8 @@
     "slug": "shahed",
     "cityId": 1,
     "point": {
-      "latitude": 35.673138,
-      "longitude": 51.47699
+      "latitude": 35.673888,
+      "longitude": 51.477497
     }
   },
   {
@@ -4965,8 +4965,8 @@
     "slug": "shabiri",
     "cityId": 1,
     "point": {
-      "latitude": 35.675198,
-      "longitude": 51.356686
+      "latitude": 35.672564,
+      "longitude": 51.355413
     }
   },
   {
@@ -4985,8 +4985,8 @@
     "slug": "sharifabad",
     "cityId": 1,
     "point": {
-      "latitude": 35.4279,
-      "longitude": 51.786552
+      "latitude": 35.422537,
+      "longitude": 51.790239
     }
   },
   {
@@ -4995,8 +4995,8 @@
     "slug": "shams-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.748993,
-      "longitude": 51.478504
+      "latitude": 35.747995,
+      "longitude": 51.477036
     }
   },
   {
@@ -5005,8 +5005,8 @@
     "slug": "shamshiri",
     "cityId": 1,
     "point": {
-      "latitude": 35.6705,
-      "longitude": 51.34245
+      "latitude": 35.672291,
+      "longitude": 51.339887
     }
   },
   {
@@ -5015,8 +5015,8 @@
     "slug": "shemiran-no",
     "cityId": 1,
     "point": {
-      "latitude": 35.750946,
-      "longitude": 51.49504
+      "latitude": 35.753313,
+      "longitude": 51.499645
     }
   },
   {
@@ -5025,8 +5025,8 @@
     "slug": "shahadat",
     "cityId": 1,
     "point": {
-      "latitude": 35.613422,
-      "longitude": 51.44801
+      "latitude": 35.613444,
+      "longitude": 51.448754
     }
   },
   {
@@ -5035,8 +5035,8 @@
     "slug": "shahr-e-ziba",
     "cityId": 1,
     "point": {
-      "latitude": 35.748688,
-      "longitude": 51.291924
+      "latitude": 35.747833,
+      "longitude": 51.291355
     }
   },
   {
@@ -5045,8 +5045,8 @@
     "slug": "sharara",
     "cityId": 1,
     "point": {
-      "latitude": 35.71979,
-      "longitude": 51.37151
+      "latitude": 35.717269,
+      "longitude": 51.373917
     }
   },
   {
@@ -5055,8 +5055,8 @@
     "slug": "south-shahran",
     "cityId": 1,
     "point": {
-      "latitude": 35.758667,
-      "longitude": 51.290768
+      "latitude": 35.758831,
+      "longitude": 51.290951
     }
   },
   {
@@ -5065,8 +5065,8 @@
     "slug": "north-shahran",
     "cityId": 1,
     "point": {
-      "latitude": 35.77473,
-      "longitude": 51.285713
+      "latitude": 35.773359,
+      "longitude": 51.28825
     }
   },
   {
@@ -5075,8 +5075,8 @@
     "slug": "shahrak-e-azadi",
     "cityId": 1,
     "point": {
-      "latitude": 35.709427,
-      "longitude": 51.273167
+      "latitude": 35.711533,
+      "longitude": 51.273739
     }
   },
   {
@@ -5085,8 +5085,8 @@
     "slug": "shahrak-e-aseman",
     "cityId": 1,
     "point": {
-      "latitude": 35.68056,
-      "longitude": 51.265194
+      "latitude": 35.682275,
+      "longitude": 51.262179
     }
   },
   {
@@ -5095,8 +5095,8 @@
     "slug": "shahrak-e-apadana",
     "cityId": 1,
     "point": {
-      "latitude": 35.70683,
-      "longitude": 51.328655
+      "latitude": 35.711528,
+      "longitude": 51.324899
     }
   },
   {
@@ -5115,8 +5115,8 @@
     "slug": "shaharak-e-esteqlal",
     "cityId": 1,
     "point": {
-      "latitude": 35.70288,
-      "longitude": 51.22858
+      "latitude": 35.696844,
+      "longitude": 51.243727
     }
   },
   {
@@ -5125,8 +5125,8 @@
     "slug": "shahrak-e-emamkhomeyni",
     "cityId": 1,
     "point": {
-      "latitude": 35.662846,
-      "longitude": 51.314087
+      "latitude": 35.66249,
+      "longitude": 51.313806
     }
   },
   {
@@ -5135,8 +5135,8 @@
     "slug": "shahrak-e-omid",
     "cityId": 1,
     "point": {
-      "latitude": 35.7664,
-      "longitude": 51.53567
+      "latitude": 35.762184,
+      "longitude": 51.532123
     }
   },
   {
@@ -5145,8 +5145,8 @@
     "slug": "shahrak-e-amiralmomenin",
     "cityId": 1,
     "point": {
-      "latitude": 35.662,
-      "longitude": 51.51331
+      "latitude": 35.661418,
+      "longitude": 51.510244
     }
   },
   {
@@ -5155,8 +5155,8 @@
     "slug": "shahrak-e-ansar",
     "cityId": 1,
     "point": {
-      "latitude": 35.710754,
-      "longitude": 51.259327
+      "latitude": 35.708158,
+      "longitude": 51.259142
     }
   },
   {
@@ -5175,8 +5175,8 @@
     "slug": "shahrak-daneshgah-tehran",
     "cityId": 1,
     "point": {
-      "latitude": 35.708584,
-      "longitude": 51.197624
+      "latitude": 35.709069,
+      "longitude": 51.199046
     }
   },
   {
@@ -5195,8 +5195,8 @@
     "slug": "shahrak-e-darya",
     "cityId": 1,
     "point": {
-      "latitude": 35.685604,
-      "longitude": 51.238903
+      "latitude": 35.684665,
+      "longitude": 51.239824
     }
   },
   {
@@ -5205,8 +5205,8 @@
     "slug": "west-shahrak-e-golestan",
     "cityId": 1,
     "point": {
-      "latitude": 35.75313,
-      "longitude": 51.23481
+      "latitude": 35.748511,
+      "longitude": 51.247544
     }
   },
   {
@@ -5215,8 +5215,8 @@
     "slug": "shahrak-e-vilashahr",
     "cityId": 1,
     "point": {
-      "latitude": 35.726795,
-      "longitude": 51.17758
+      "latitude": 35.729993,
+      "longitude": 51.166462
     }
   },
   {
@@ -5225,8 +5225,8 @@
     "slug": "shaharak-e-shariyati",
     "cityId": 1,
     "point": {
-      "latitude": 35.624733,
-      "longitude": 51.376423
+      "latitude": 35.628811,
+      "longitude": 51.378537
     }
   },
   {
@@ -5245,8 +5245,8 @@
     "slug": "azadi-sport-complex",
     "cityId": 1,
     "point": {
-      "latitude": 35.727753,
-      "longitude": 51.267174
+      "latitude": 35.730238,
+      "longitude": 51.250426
     }
   },
   {
@@ -5265,8 +5265,8 @@
     "slug": "shahrak-e-ghazali",
     "cityId": 1,
     "point": {
-      "latitude": 35.731323,
-      "longitude": 51.162712
+      "latitude": 35.732284,
+      "longitude": 51.164526
     }
   },
   {
@@ -5285,8 +5285,8 @@
     "slug": "shahrak-farhangian",
     "cityId": 1,
     "point": {
-      "latitude": 35.7092,
-      "longitude": 51.285786
+      "latitude": 35.710126,
+      "longitude": 51.282846
     }
   },
   {
@@ -5295,8 +5295,8 @@
     "slug": "shahrak-e-mahalati",
     "cityId": 1,
     "point": {
-      "latitude": 35.80488,
-      "longitude": 51.519085
+      "latitude": 35.803596,
+      "longitude": 51.516578
     }
   },
   {
@@ -5305,8 +5305,8 @@
     "slug": "shaharak-e-moslemin",
     "cityId": 1,
     "point": {
-      "latitude": 35.648476,
-      "longitude": 51.32238
+      "latitude": 35.645382,
+      "longitude": 51.312306
     }
   },
   {
@@ -5315,8 +5315,8 @@
     "slug": "shahrak-naft",
     "cityId": 1,
     "point": {
-      "latitude": 35.809345,
-      "longitude": 51.505573
+      "latitude": 35.81079,
+      "longitude": 51.502603
     }
   },
   {
@@ -5335,8 +5335,8 @@
     "slug": "shahrak-valfajr",
     "cityId": 1,
     "point": {
-      "latitude": 35.746147,
-      "longitude": 51.39053
+      "latitude": 35.749086,
+      "longitude": 51.393969
     }
   },
   {
@@ -5345,8 +5345,8 @@
     "slug": "shahrak-e-vali-e-asr",
     "cityId": 1,
     "point": {
-      "latitude": 35.64499,
-      "longitude": 51.343887
+      "latitude": 35.630559,
+      "longitude": 51.395993
     }
   },
   {
@@ -5355,8 +5355,8 @@
     "slug": "shahrak-pasdaran",
     "cityId": 1,
     "point": {
-      "latitude": 35.695168,
-      "longitude": 51.262928
+      "latitude": 35.695091,
+      "longitude": 51.262695
     }
   },
   {
@@ -5365,8 +5365,8 @@
     "slug": "shahrak-e-parvaz",
     "cityId": 1,
     "point": {
-      "latitude": 35.724777,
-      "longitude": 51.30628
+      "latitude": 35.726474,
+      "longitude": 51.307082
     }
   },
   {
@@ -5375,8 +5375,8 @@
     "slug": "shahrak-e-jandarmeri",
     "cityId": 1,
     "point": {
-      "latitude": 35.739113,
-      "longitude": 51.358753
+      "latitude": 35.737146,
+      "longitude": 51.353668
     }
   },
   {
@@ -5385,8 +5385,8 @@
     "slug": "shahrak-e-koohsar",
     "cityId": 1,
     "point": {
-      "latitude": 35.781746,
-      "longitude": 51.33294
+      "latitude": 35.782035,
+      "longitude": 51.332737
     }
   },
   {
@@ -5405,8 +5405,8 @@
     "slug": "shahrak-golha",
     "cityId": 1,
     "point": {
-      "latitude": 35.803802,
-      "longitude": 51.497787
+      "latitude": 35.804269,
+      "longitude": 51.498048
     }
   },
   {
@@ -5425,8 +5425,8 @@
     "slug": "shahid-asadi",
     "cityId": 1,
     "point": {
-      "latitude": 35.701523,
-      "longitude": 51.455486
+      "latitude": 35.701961,
+      "longitude": 51.454846
     }
   },
   {
@@ -5435,8 +5435,8 @@
     "slug": "shahid-borujerdi",
     "cityId": 1,
     "point": {
-      "latitude": 35.637558,
-      "longitude": 51.468773
+      "latitude": 35.639657,
+      "longitude": 51.470852
     }
   },
   {
@@ -5455,8 +5455,8 @@
     "slug": "eslam-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.634003,
-      "longitude": 51.327827
+      "latitude": 35.632779,
+      "longitude": 51.329365
     }
   },
   {
@@ -5465,8 +5465,8 @@
     "slug": "shoosh",
     "cityId": 1,
     "point": {
-      "latitude": 35.652172,
-      "longitude": 51.440628
+      "latitude": 35.658469,
+      "longitude": 51.439214
     }
   },
   {
@@ -5475,8 +5475,8 @@
     "slug": "shokoofeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.68404,
-      "longitude": 51.448647
+      "latitude": 35.684468,
+      "longitude": 51.449
     }
   },
   {
@@ -5485,8 +5485,8 @@
     "slug": "shian",
     "cityId": 1,
     "point": {
-      "latitude": 35.76552,
-      "longitude": 51.50049
+      "latitude": 35.773698,
+      "longitude": 51.495972
     }
   },
   {
@@ -5495,8 +5495,8 @@
     "slug": "sheykh-hadi",
     "cityId": 1,
     "point": {
-      "latitude": 35.69147,
-      "longitude": 51.401955
+      "latitude": 35.693907,
+      "longitude": 51.407766
     }
   },
   {
@@ -5515,8 +5515,8 @@
     "slug": "shiva",
     "cityId": 1,
     "point": {
-      "latitude": 35.68004,
-      "longitude": 51.46926
+      "latitude": 35.680541,
+      "longitude": 51.468815
     }
   },
   {
@@ -5525,8 +5525,8 @@
     "slug": "saheb-al-zaman",
     "cityId": 1,
     "point": {
-      "latitude": 35.67388,
-      "longitude": 51.467834
+      "latitude": 35.663972,
+      "longitude": 51.465349
     }
   },
   {
@@ -5535,8 +5535,8 @@
     "slug": "sadeghiyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.719387,
-      "longitude": 51.342903
+      "latitude": 35.721147,
+      "longitude": 51.345169
     }
   },
   {
@@ -5545,8 +5545,8 @@
     "slug": "east-saleh-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.6039,
-      "longitude": 51.395336
+      "latitude": 35.606898,
+      "longitude": 51.396376
     }
   },
   {
@@ -5555,8 +5555,8 @@
     "slug": "sad-dastgah",
     "cityId": 1,
     "point": {
-      "latitude": 35.68922,
-      "longitude": 51.47253
+      "latitude": 35.689488,
+      "longitude": 51.474636
     }
   },
   {
@@ -5565,8 +5565,8 @@
     "slug": "sheykh-al-raeis",
     "cityId": 1,
     "point": {
-      "latitude": 35.6945,
-      "longitude": 51.45207
+      "latitude": 35.694789,
+      "longitude": 51.452155
     }
   },
   {
@@ -5575,8 +5575,8 @@
     "slug": "safaiye",
     "cityId": 1,
     "point": {
-      "latitude": 35.604965,
-      "longitude": 51.45008
+      "latitude": 35.606801,
+      "longitude": 51.446197
     }
   },
   {
@@ -5585,8 +5585,8 @@
     "slug": "tarasht",
     "cityId": 1,
     "point": {
-      "latitude": 35.706665,
-      "longitude": 51.34296
+      "latitude": 35.706373,
+      "longitude": 51.343239
     }
   },
   {
@@ -5605,8 +5605,8 @@
     "slug": "tayeb",
     "cityId": 1,
     "point": {
-      "latitude": 35.66023,
-      "longitude": 51.450222
+      "latitude": 35.660378,
+      "longitude": 51.450344
     }
   },
   {
@@ -5625,8 +5625,8 @@
     "slug": "zahir-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.596375,
-      "longitude": 51.449974
+      "latitude": 35.597025,
+      "longitude": 51.44965
     }
   },
   {
@@ -5635,8 +5635,8 @@
     "slug": "aref",
     "cityId": 1,
     "point": {
-      "latitude": 35.673824,
-      "longitude": 51.45875
+      "latitude": 35.680003,
+      "longitude": 51.45244
     }
   },
   {
@@ -5665,8 +5665,8 @@
     "slug": "abdol-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.630436,
-      "longitude": 51.36584
+      "latitude": 35.635897,
+      "longitude": 51.364516
     }
   },
   {
@@ -5675,8 +5675,8 @@
     "slug": "south-ali-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.62682,
-      "longitude": 51.425335
+      "latitude": 35.629067,
+      "longitude": 51.422525
     }
   },
   {
@@ -5685,8 +5685,8 @@
     "slug": "north-karegar",
     "cityId": 1,
     "point": {
-      "latitude": 35.71895,
-      "longitude": 51.38887
+      "latitude": 35.715151,
+      "longitude": 51.392102
     }
   },
   {
@@ -5695,8 +5695,8 @@
     "slug": "fath",
     "cityId": 1,
     "point": {
-      "latitude": 35.677116,
-      "longitude": 51.300945
+      "latitude": 35.669019,
+      "longitude": 51.322831
     }
   },
   {
@@ -5705,8 +5705,8 @@
     "slug": "fadak",
     "cityId": 1,
     "point": {
-      "latitude": 35.72777,
-      "longitude": 51.481144
+      "latitude": 35.728378,
+      "longitude": 51.480511
     }
   },
   {
@@ -5715,8 +5715,8 @@
     "slug": "farahzad",
     "cityId": 1,
     "point": {
-      "latitude": 35.789047,
-      "longitude": 51.34448
+      "latitude": 35.785978,
+      "longitude": 51.346037
     }
   },
   {
@@ -5725,8 +5725,8 @@
     "slug": "ferdowsi",
     "cityId": 1,
     "point": {
-      "latitude": 35.693672,
-      "longitude": 51.418297
+      "latitude": 35.693621,
+      "longitude": 51.418135
     }
   },
   {
@@ -5735,8 +5735,8 @@
     "slug": "farmaniyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.79588,
-      "longitude": 51.471874
+      "latitude": 35.807031,
+      "longitude": 51.4495
     }
   },
   {
@@ -5745,8 +5745,8 @@
     "slug": "mehrabad-airport",
     "cityId": 1,
     "point": {
-      "latitude": 35.68934,
-      "longitude": 51.302444
+      "latitude": 35.688075,
+      "longitude": 51.313628
     }
   },
   {
@@ -5755,8 +5755,8 @@
     "slug": "fallah",
     "cityId": 1,
     "point": {
-      "latitude": 35.659267,
-      "longitude": 51.367393
+      "latitude": 35.654284,
+      "longitude": 51.364761
     }
   },
   {
@@ -5765,8 +5765,8 @@
     "slug": "firoozabadi",
     "cityId": 1,
     "point": {
-      "latitude": 35.59539,
-      "longitude": 51.433235
+      "latitude": 35.595576,
+      "longitude": 51.433205
     }
   },
   {
@@ -5785,8 +5785,8 @@
     "slug": "qoba",
     "cityId": 1,
     "point": {
-      "latitude": 35.76101,
-      "longitude": 51.44923
+      "latitude": 35.760126,
+      "longitude": 51.449263
     }
   },
   {
@@ -5795,8 +5795,8 @@
     "slug": "qezel-qaleh",
     "cityId": 1,
     "point": {
-      "latitude": 35.728806,
-      "longitude": 51.393524
+      "latitude": 35.72799,
+      "longitude": 51.395812
     }
   },
   {
@@ -5805,8 +5805,8 @@
     "slug": "qasr-e-firoozeh-yek",
     "cityId": 1,
     "point": {
-      "latitude": 35.67763,
-      "longitude": 51.505795
+      "latitude": 35.671823,
+      "longitude": 51.49672
     }
   },
   {
@@ -5815,8 +5815,8 @@
     "slug": "qasr-e-firooze-do",
     "cityId": 1,
     "point": {
-      "latitude": 35.6516,
-      "longitude": 51.503876
+      "latitude": 35.651683,
+      "longitude": 51.503203
     }
   },
   {
@@ -5825,8 +5825,8 @@
     "slug": "qalamestan",
     "cityId": 1,
     "point": {
-      "latitude": 35.67161,
-      "longitude": 51.397663
+      "latitude": 35.671174,
+      "longitude": 51.398035
     }
   },
   {
@@ -5835,8 +5835,8 @@
     "slug": "gholhak",
     "cityId": 1,
     "point": {
-      "latitude": 35.773624,
-      "longitude": 51.444397
+      "latitude": 35.773177,
+      "longitude": 51.444212
     }
   },
   {
@@ -5845,8 +5845,8 @@
     "slug": "ghanat-kosar",
     "cityId": 1,
     "point": {
-      "latitude": 35.75571,
-      "longitude": 51.5296
+      "latitude": 35.758087,
+      "longitude": 51.530355
     }
   },
   {
@@ -5855,8 +5855,8 @@
     "slug": "qiam",
     "cityId": 1,
     "point": {
-      "latitude": 35.670135,
-      "longitude": 51.441494
+      "latitude": 35.669978,
+      "longitude": 51.441138
     }
   },
   {
@@ -5865,8 +5865,8 @@
     "slug": "qiamdash",
     "cityId": 1,
     "point": {
-      "latitude": 35.524456,
-      "longitude": 51.65067
+      "latitude": 35.523756,
+      "longitude": 51.651003
     }
   },
   {
@@ -5875,8 +5875,8 @@
     "slug": "qeytariyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.790344,
-      "longitude": 51.44359
+      "latitude": 35.791361,
+      "longitude": 51.442687
     }
   },
   {
@@ -5885,8 +5885,8 @@
     "slug": "tehran-lashkar",
     "cityId": 1,
     "point": {
-      "latitude": 35.72747,
-      "longitude": 51.4657
+      "latitude": 35.727436,
+      "longitude": 51.465822
     }
   },
   {
@@ -5895,8 +5895,8 @@
     "slug": "lavizan",
     "cityId": 1,
     "point": {
-      "latitude": 35.77224,
-      "longitude": 51.51327
+      "latitude": 35.777055,
+      "longitude": 51.50215
     }
   },
   {
@@ -5925,8 +5925,8 @@
     "slug": "majidiyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.735565,
-      "longitude": 51.466454
+      "latitude": 35.735714,
+      "longitude": 51.465604
     }
   },
   {
@@ -5935,8 +5935,8 @@
     "slug": "mahmoodiyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.795753,
-      "longitude": 51.412777
+      "latitude": 35.796416,
+      "longitude": 51.412695
     }
   },
   {
@@ -5945,8 +5945,8 @@
     "slug": "makhsous",
     "cityId": 1,
     "point": {
-      "latitude": 35.678146,
-      "longitude": 51.389603
+      "latitude": 35.678178,
+      "longitude": 51.389256
     }
   },
   {
@@ -5955,8 +5955,8 @@
     "slug": "sarsabz",
     "cityId": 1,
     "point": {
-      "latitude": 35.72764,
-      "longitude": 51.49703
+      "latitude": 35.727724,
+      "longitude": 51.496844
     }
   },
   {
@@ -5965,8 +5965,8 @@
     "slug": "morad-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.78469,
-      "longitude": 51.32637
+      "latitude": 35.785465,
+      "longitude": 51.326001
     }
   },
   {
@@ -5975,7 +5975,7 @@
     "slug": "marzdaran",
     "cityId": 1,
     "point": {
-      "latitude": 35.739033,
+      "latitude": 35.73271,
       "longitude": 51.34062
     }
   },
@@ -5985,8 +5985,8 @@
     "slug": "masoudieh",
     "cityId": 1,
     "point": {
-      "latitude": 35.632595,
-      "longitude": 51.498425
+      "latitude": 35.631177,
+      "longitude": 51.49439
     }
   },
   {
@@ -5995,8 +5995,8 @@
     "slug": "mesgar-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.62776,
-      "longitude": 51.516502
+      "latitude": 35.626789,
+      "longitude": 51.514024
     }
   },
   {
@@ -6005,8 +6005,8 @@
     "slug": "moshiriyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.625053,
-      "longitude": 51.47763
+      "latitude": 35.624493,
+      "longitude": 51.479675
     }
   },
   {
@@ -6015,8 +6015,8 @@
     "slug": "moqadam",
     "cityId": 1,
     "point": {
-      "latitude": 35.656246,
-      "longitude": 51.3745
+      "latitude": 35.656298,
+      "longitude": 51.374727
     }
   },
   {
@@ -6025,8 +6025,8 @@
     "slug": "malek-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.62153,
-      "longitude": 51.434456
+      "latitude": 35.620187,
+      "longitude": 51.429534
     }
   },
   {
@@ -6035,8 +6035,8 @@
     "slug": "mansouriyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.60918,
-      "longitude": 51.43764
+      "latitude": 35.608906,
+      "longitude": 51.437082
     }
   },
   {
@@ -6045,8 +6045,8 @@
     "slug": "moniriyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.684074,
-      "longitude": 51.40128
+      "latitude": 35.684072,
+      "longitude": 51.401634
     }
   },
   {
@@ -6055,8 +6055,8 @@
     "slug": "south-mehrabad",
     "cityId": 1,
     "point": {
-      "latitude": 35.676933,
-      "longitude": 51.33802
+      "latitude": 35.677532,
+      "longitude": 51.338118
     }
   },
   {
@@ -6065,8 +6065,8 @@
     "slug": "molavi",
     "cityId": 1,
     "point": {
-      "latitude": 35.66423,
-      "longitude": 51.42459
+      "latitude": 35.669239,
+      "longitude": 51.428823
     }
   },
   {
@@ -6075,8 +6075,8 @@
     "slug": "enqelab",
     "cityId": 1,
     "point": {
-      "latitude": 35.69842,
-      "longitude": 51.402332
+      "latitude": 35.700982,
+      "longitude": 51.392804
     }
   },
   {
@@ -6085,8 +6085,8 @@
     "slug": "hor-square",
     "cityId": 1,
     "point": {
-      "latitude": 35.687157,
-      "longitude": 51.388138
+      "latitude": 35.690813,
+      "longitude": 51.388346
     }
   },
   {
@@ -6095,8 +6095,8 @@
     "slug": "valiasr",
     "cityId": 1,
     "point": {
-      "latitude": 35.706383,
-      "longitude": 51.408028
+      "latitude": 35.711222,
+      "longitude": 51.40723
     }
   },
   {
@@ -6105,8 +6105,8 @@
     "slug": "mina",
     "cityId": 1,
     "point": {
-      "latitude": 35.672882,
-      "longitude": 51.45163
+      "latitude": 35.672561,
+      "longitude": 51.450507
     }
   },
   {
@@ -6115,8 +6115,8 @@
     "slug": "minabi",
     "cityId": 1,
     "point": {
-      "latitude": 35.652096,
-      "longitude": 51.456764
+      "latitude": 35.655378,
+      "longitude": 51.459929
     }
   },
   {
@@ -6125,8 +6125,8 @@
     "slug": "south-narmak",
     "cityId": 1,
     "point": {
-      "latitude": 35.717785,
-      "longitude": 51.490887
+      "latitude": 35.717898,
+      "longitude": 51.490567
     }
   },
   {
@@ -6135,8 +6135,8 @@
     "slug": "nazi-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.64138,
-      "longitude": 51.405453
+      "latitude": 35.641538,
+      "longitude": 51.402494
     }
   },
   {
@@ -6145,8 +6145,8 @@
     "slug": "nabi-akram",
     "cityId": 1,
     "point": {
-      "latitude": 35.682953,
-      "longitude": 51.476208
+      "latitude": 35.682598,
+      "longitude": 51.476239
     }
   },
   {
@@ -6155,8 +6155,8 @@
     "slug": "nejatollahi",
     "cityId": 1,
     "point": {
-      "latitude": 35.708202,
-      "longitude": 51.415264
+      "latitude": 35.710135,
+      "longitude": 51.415034
     }
   },
   {
@@ -6165,8 +6165,8 @@
     "slug": "nosrat",
     "cityId": 1,
     "point": {
-      "latitude": 35.706745,
-      "longitude": 51.38434
+      "latitude": 35.705482,
+      "longitude": 51.386932
     }
   },
   {
@@ -6175,8 +6175,8 @@
     "slug": "nezam-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.707832,
-      "longitude": 51.455956
+      "latitude": 35.707056,
+      "longitude": 51.453342
     }
   },
   {
@@ -6185,8 +6185,8 @@
     "slug": "nemat-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.62986,
-      "longitude": 51.35257
+      "latitude": 35.630414,
+      "longitude": 51.352649
     }
   },
   {
@@ -6195,8 +6195,8 @@
     "slug": "shahid-navab-safavi",
     "cityId": 1,
     "point": {
-      "latitude": 35.67862,
-      "longitude": 51.380466
+      "latitude": 35.65817,
+      "longitude": 51.382791
     }
   },
   {
@@ -6205,8 +6205,8 @@
     "slug": "niavaran",
     "cityId": 1,
     "point": {
-      "latitude": 35.817665,
-      "longitude": 51.469242
+      "latitude": 35.819314,
+      "longitude": 51.470448
     }
   },
   {
@@ -6215,8 +6215,8 @@
     "slug": "niroo-havayi",
     "cityId": 1,
     "point": {
-      "latitude": 35.700806,
-      "longitude": 51.474377
+      "latitude": 35.700648,
+      "longitude": 51.487177
     }
   },
   {
@@ -6225,8 +6225,8 @@
     "slug": "niloufar",
     "cityId": 1,
     "point": {
-      "latitude": 35.73617,
-      "longitude": 51.43405
+      "latitude": 35.735176,
+      "longitude": 51.433192
     }
   },
   {
@@ -6235,8 +6235,8 @@
     "slug": "hashemi",
     "cityId": 1,
     "point": {
-      "latitude": 35.684628,
-      "longitude": 51.359585
+      "latitude": 35.684696,
+      "longitude": 51.359394
     }
   },
   {
@@ -6245,8 +6245,8 @@
     "slug": "hashem-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.64364,
-      "longitude": 51.471718
+      "latitude": 35.643977,
+      "longitude": 51.472913
     }
   },
   {
@@ -6255,8 +6255,8 @@
     "slug": "heravi",
     "cityId": 1,
     "point": {
-      "latitude": 35.76387,
-      "longitude": 51.474365
+      "latitude": 35.771238,
+      "longitude": 51.478965
     }
   },
   {
@@ -6275,8 +6275,8 @@
     "slug": "haft-hoz",
     "cityId": 1,
     "point": {
-      "latitude": 35.728413,
-      "longitude": 51.489872
+      "latitude": 35.728407,
+      "longitude": 51.489418
     }
   },
   {
@@ -6285,8 +6285,8 @@
     "slug": "haftchenar",
     "cityId": 1,
     "point": {
-      "latitude": 35.676014,
-      "longitude": 51.37015
+      "latitude": 35.675202,
+      "longitude": 51.369059
     }
   },
   {
@@ -6295,8 +6295,8 @@
     "slug": "havanirooz",
     "cityId": 1,
     "point": {
-      "latitude": 35.740215,
-      "longitude": 51.24215
+      "latitude": 35.744185,
+      "longitude": 51.242928
     }
   },
   {
@@ -6305,8 +6305,8 @@
     "slug": "vahidiyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.71442,
-      "longitude": 51.47088
+      "latitude": 35.71502,
+      "longitude": 51.470756
     }
   },
   {
@@ -6315,8 +6315,8 @@
     "slug": "vardavard",
     "cityId": 1,
     "point": {
-      "latitude": 35.737667,
-      "longitude": 51.131897
+      "latitude": 35.736939,
+      "longitude": 51.125994
     }
   },
   {
@@ -6325,8 +6325,8 @@
     "slug": "vasfenard",
     "cityId": 1,
     "point": {
-      "latitude": 35.646812,
-      "longitude": 51.35506
+      "latitude": 35.646678,
+      "longitude": 51.355076
     }
   },
   {
@@ -6335,8 +6335,8 @@
     "slug": "velenjak",
     "cityId": 1,
     "point": {
-      "latitude": 35.805008,
-      "longitude": 51.40098
+      "latitude": 35.806665,
+      "longitude": 51.401393
     }
   },
   {
@@ -6345,8 +6345,8 @@
     "slug": "vanak",
     "cityId": 1,
     "point": {
-      "latitude": 35.756386,
-      "longitude": 51.39823
+      "latitude": 35.764663,
+      "longitude": 51.405861
     }
   },
   {
@@ -6355,8 +6355,8 @@
     "slug": "baqerkhan",
     "cityId": 1,
     "point": {
-      "latitude": 35.716763,
-      "longitude": 51.37618
+      "latitude": 35.720572,
+      "longitude": 51.374361
     }
   },
   {
@@ -6365,8 +6365,8 @@
     "slug": "pasdaran",
     "cityId": 1,
     "point": {
-      "latitude": 35.772717,
-      "longitude": 51.468
+      "latitude": 35.775322,
+      "longitude": 51.464248
     }
   },
   {
@@ -6375,8 +6375,8 @@
     "slug": "pamenar",
     "cityId": 1,
     "point": {
-      "latitude": 35.68142,
-      "longitude": 51.424812
+      "latitude": 35.681252,
+      "longitude": 51.424649
     }
   },
   {
@@ -6385,8 +6385,8 @@
     "slug": "parastar",
     "cityId": 1,
     "point": {
-      "latitude": 35.688297,
-      "longitude": 51.485924
+      "latitude": 35.688358,
+      "longitude": 51.483788
     }
   },
   {
@@ -6395,8 +6395,8 @@
     "slug": "parvaz",
     "cityId": 1,
     "point": {
-      "latitude": 35.789352,
-      "longitude": 51.3541
+      "latitude": 35.790082,
+      "longitude": 51.353669
     }
   },
   {
@@ -6405,8 +6405,8 @@
     "slug": "tehran-police",
     "cityId": 1,
     "point": {
-      "latitude": 35.713795,
-      "longitude": 51.441837
+      "latitude": 35.721221,
+      "longitude": 51.445093
     }
   },
   {
@@ -6415,8 +6415,8 @@
     "slug": "poonak",
     "cityId": 1,
     "point": {
-      "latitude": 35.762077,
-      "longitude": 51.331444
+      "latitude": 35.764527,
+      "longitude": 51.333203
     }
   },
   {
@@ -6425,8 +6425,8 @@
     "slug": "pirouzi",
     "cityId": 1,
     "point": {
-      "latitude": 35.69542,
-      "longitude": 51.486427
+      "latitude": 35.696734,
+      "longitude": 51.485836
     }
   },
   {
@@ -6435,8 +6435,8 @@
     "slug": "charsad-dastgah",
     "cityId": 1,
     "point": {
-      "latitude": 35.686466,
-      "longitude": 51.46149
+      "latitude": 35.688393,
+      "longitude": 51.457136
     }
   },
   {
@@ -6445,8 +6445,8 @@
     "slug": "chitgar",
     "cityId": 1,
     "point": {
-      "latitude": 35.718536,
-      "longitude": 51.162716
+      "latitude": 35.719813,
+      "longitude": 51.17247
     }
   },
   {
@@ -6455,8 +6455,8 @@
     "slug": "chizar",
     "cityId": 1,
     "point": {
-      "latitude": 35.798313,
-      "longitude": 51.455593
+      "latitude": 35.796984,
+      "longitude": 51.455239
     }
   },
   {
@@ -6475,8 +6475,8 @@
     "slug": "kashanak",
     "cityId": 1,
     "point": {
-      "latitude": 35.81564,
-      "longitude": 51.479343
+      "latitude": 35.815068,
+      "longitude": 51.481515
     }
   },
   {
@@ -6495,8 +6495,8 @@
     "slug": "kamraniyeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.806644,
-      "longitude": 51.46268
+      "latitude": 35.80141,
+      "longitude": 51.461356
     }
   },
   {
@@ -6505,8 +6505,8 @@
     "slug": "tehran-kerman",
     "cityId": 1,
     "point": {
-      "latitude": 35.732655,
-      "longitude": 51.47384
+      "latitude": 35.733026,
+      "longitude": 51.47393
     }
   },
   {
@@ -6525,8 +6525,8 @@
     "slug": "kan",
     "cityId": 1,
     "point": {
-      "latitude": 35.758373,
-      "longitude": 51.278584
+      "latitude": 35.763216,
+      "longitude": 51.27905
     }
   },
   {
@@ -6535,8 +6535,8 @@
     "slug": "kosar",
     "cityId": 1,
     "point": {
-      "latitude": 35.663284,
-      "longitude": 51.438545
+      "latitude": 35.663714,
+      "longitude": 51.438234
     }
   },
   {
@@ -6545,8 +6545,8 @@
     "slug": "kuhak",
     "cityId": 1,
     "point": {
-      "latitude": 35.726765,
-      "longitude": 51.2347
+      "latitude": 35.733207,
+      "longitude": 51.244093
     }
   },
   {
@@ -6555,8 +6555,8 @@
     "slug": "kooy-e-bimeh",
     "cityId": 1,
     "point": {
-      "latitude": 35.705322,
-      "longitude": 51.318638
+      "latitude": 35.705375,
+      "longitude": 51.318189
     }
   },
   {
@@ -6565,8 +6565,8 @@
     "slug": "kuy-faraz",
     "cityId": 1,
     "point": {
-      "latitude": 35.796703,
-      "longitude": 51.371002
+      "latitude": 35.792372,
+      "longitude": 51.372512
     }
   },
   {
@@ -6615,8 +6615,8 @@
     "slug": "gandi",
     "cityId": 1,
     "point": {
-      "latitude": 35.749237,
-      "longitude": 51.416668
+      "latitude": 35.749706,
+      "longitude": 51.412657
     }
   },
   {
@@ -6625,8 +6625,8 @@
     "slug": "tehran-gorgan",
     "cityId": 1,
     "point": {
-      "latitude": 35.709583,
-      "longitude": 51.450798
+      "latitude": 35.711539,
+      "longitude": 51.452865
     }
   },
   {
@@ -6635,8 +6635,8 @@
     "slug": "golab-dareh",
     "cityId": 1,
     "point": {
-      "latitude": 35.819225,
-      "longitude": 51.439796
+      "latitude": 35.81912,
+      "longitude": 51.439482
     }
   },
   {
@@ -6645,8 +6645,8 @@
     "slug": "golchin",
     "cityId": 1,
     "point": {
-      "latitude": 35.653954,
-      "longitude": 51.36718
+      "latitude": 35.653584,
+      "longitude": 51.367209
     }
   },
   {
@@ -6655,8 +6655,8 @@
     "slug": "gomrok",
     "cityId": 1,
     "point": {
-      "latitude": 35.665306,
-      "longitude": 51.392696
+      "latitude": 35.66596,
+      "longitude": 51.395443
     }
   },
   {
@@ -6665,8 +6665,8 @@
     "slug": "gisha",
     "cityId": 1,
     "point": {
-      "latitude": 35.738556,
-      "longitude": 51.37743
+      "latitude": 35.735846,
+      "longitude": 51.376377
     }
   },
   {
@@ -6695,8 +6695,8 @@
     "slug": "yousef-abad",
     "cityId": 1,
     "point": {
-      "latitude": 35.73621,
-      "longitude": 51.40563
+      "latitude": 35.73466,
+      "longitude": 51.404566
     }
   },
   {
@@ -6705,8 +6705,8 @@
     "slug": "abkuh",
     "cityId": 3,
     "point": {
-      "latitude": 36.305153,
-      "longitude": 59.57921
+      "latitude": 36.309288,
+      "longitude": 59.569498
     }
   },
   {
@@ -6715,8 +6715,8 @@
     "slug": "azadshahr",
     "cityId": 3,
     "point": {
-      "latitude": 36.331425,
-      "longitude": 59.537254
+      "latitude": 36.331129,
+      "longitude": 59.539952
     }
   },
   {
@@ -6725,8 +6725,8 @@
     "slug": "ayatollah-khamenei",
     "cityId": 3,
     "point": {
-      "latitude": 36.286144,
-      "longitude": 59.607662
+      "latitude": 36.286955,
+      "longitude": 59.607053
     }
   },
   {
@@ -6735,8 +6735,8 @@
     "slug": "ayatollah-ebadi",
     "cityId": 3,
     "point": {
-      "latitude": 36.3096,
-      "longitude": 59.607265
+      "latitude": 36.312913,
+      "longitude": 59.615336
     }
   },
   {
@@ -6745,8 +6745,8 @@
     "slug": "abouzar-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.306553,
-      "longitude": 59.65303
+      "latitude": 36.307621,
+      "longitude": 59.651771
     }
   },
   {
@@ -6755,8 +6755,8 @@
     "slug": "aboutaleb",
     "cityId": 3,
     "point": {
-      "latitude": 36.32835,
-      "longitude": 59.592907
+      "latitude": 36.32006,
+      "longitude": 59.58961
     }
   },
   {
@@ -6765,8 +6765,8 @@
     "slug": "ahmadabad",
     "cityId": 3,
     "point": {
-      "latitude": 36.291218,
-      "longitude": 59.56879
+      "latitude": 36.297885,
+      "longitude": 59.57092
     }
   },
   {
@@ -6775,8 +6775,8 @@
     "slug": "ershad",
     "cityId": 3,
     "point": {
-      "latitude": 36.31717,
-      "longitude": 59.57027
+      "latitude": 36.317095,
+      "longitude": 59.570706
     }
   },
   {
@@ -6785,8 +6785,8 @@
     "slug": "arvand",
     "cityId": 3,
     "point": {
-      "latitude": 36.26441,
-      "longitude": 59.68424
+      "latitude": 36.264311,
+      "longitude": 59.682305
     }
   },
   {
@@ -6795,8 +6795,8 @@
     "slug": "eqbal",
     "cityId": 3,
     "point": {
-      "latitude": 36.334167,
-      "longitude": 59.468433
+      "latitude": 36.333381,
+      "longitude": 59.469767
     }
   },
   {
@@ -6805,8 +6805,8 @@
     "slug": "elahiyehblvd",
     "cityId": 3,
     "point": {
-      "latitude": 36.374702,
-      "longitude": 59.47151
+      "latitude": 36.374434,
+      "longitude": 59.477346
     }
   },
   {
@@ -6815,8 +6815,8 @@
     "slug": "emamkhomeini",
     "cityId": 3,
     "point": {
-      "latitude": 36.276695,
-      "longitude": 59.58495
+      "latitude": 36.273324,
+      "longitude": 59.588578
     }
   },
   {
@@ -6825,8 +6825,8 @@
     "slug": "emamreza",
     "cityId": 3,
     "point": {
-      "latitude": 36.274784,
-      "longitude": 59.59693
+      "latitude": 36.272675,
+      "longitude": 59.599339
     }
   },
   {
@@ -6835,8 +6835,8 @@
     "slug": "amirabad-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.264523,
-      "longitude": 59.659676
+      "latitude": 36.262993,
+      "longitude": 59.656774
     }
   },
   {
@@ -6845,8 +6845,8 @@
     "slug": "amiriyeh-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.385372,
-      "longitude": 59.49168
+      "latitude": 36.388003,
+      "longitude": 59.486847
     }
   },
   {
@@ -6855,8 +6855,8 @@
     "slug": "ansar-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.263317,
-      "longitude": 59.690666
+      "latitude": 36.264267,
+      "longitude": 59.690115
     }
   },
   {
@@ -6865,8 +6865,8 @@
     "slug": "enqelab-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.228077,
-      "longitude": 59.61936
+      "latitude": 36.230341,
+      "longitude": 59.618661
     }
   },
   {
@@ -6875,8 +6875,8 @@
     "slug": "isar",
     "cityId": 3,
     "point": {
-      "latitude": 36.294907,
-      "longitude": 59.636913
+      "latitude": 36.29562,
+      "longitude": 59.64042
     }
   },
   {
@@ -6885,8 +6885,8 @@
     "slug": "isargaran",
     "cityId": 3,
     "point": {
-      "latitude": 36.330883,
-      "longitude": 59.610867
+      "latitude": 36.330469,
+      "longitude": 59.610518
     }
   },
   {
@@ -6895,8 +6895,8 @@
     "slug": "iman",
     "cityId": 3,
     "point": {
-      "latitude": 36.258083,
-      "longitude": 59.584515
+      "latitude": 36.25171,
+      "longitude": 59.592864
     }
   },
   {
@@ -6905,8 +6905,8 @@
     "slug": "ivan",
     "cityId": 3,
     "point": {
-      "latitude": 36.206326,
-      "longitude": 59.646038
+      "latitude": 36.200213,
+      "longitude": 59.651376
     }
   },
   {
@@ -6915,8 +6915,8 @@
     "slug": "malek-abad-garden",
     "cityId": 3,
     "point": {
-      "latitude": 36.30182,
-      "longitude": 59.549973
+      "latitude": 36.301568,
+      "longitude": 59.553054
     }
   },
   {
@@ -6925,8 +6925,8 @@
     "slug": "bahonar-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.2479,
-      "longitude": 59.714878
+      "latitude": 36.249851,
+      "longitude": 59.716074
     }
   },
   {
@@ -6935,8 +6935,8 @@
     "slug": "balal",
     "cityId": 3,
     "point": {
-      "latitude": 36.326508,
-      "longitude": 59.63363
+      "latitude": 36.328429,
+      "longitude": 59.628854
     }
   },
   {
@@ -6975,8 +6975,8 @@
     "slug": "beheshti-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.297104,
-      "longitude": 59.58138
+      "latitude": 36.280243,
+      "longitude": 59.572055
     }
   },
   {
@@ -6985,8 +6985,8 @@
     "slug": "bahman",
     "cityId": 3,
     "point": {
-      "latitude": 36.342663,
-      "longitude": 59.619957
+      "latitude": 36.3451,
+      "longitude": 59.622062
     }
   },
   {
@@ -7005,8 +7005,8 @@
     "slug": "telgerd",
     "cityId": 3,
     "point": {
-      "latitude": 36.295986,
-      "longitude": 59.655117
+      "latitude": 36.299857,
+      "longitude": 59.657779
     }
   },
   {
@@ -7015,8 +7015,8 @@
     "slug": "samen",
     "cityId": 3,
     "point": {
-      "latitude": 36.286724,
-      "longitude": 59.67201
+      "latitude": 36.28628,
+      "longitude": 59.672284
     }
   },
   {
@@ -7025,8 +7025,8 @@
     "slug": "janbaz",
     "cityId": 3,
     "point": {
-      "latitude": 36.334564,
-      "longitude": 59.56687
+      "latitude": 36.331745,
+      "longitude": 59.560936
     }
   },
   {
@@ -7035,8 +7035,8 @@
     "slug": "jannat",
     "cityId": 3,
     "point": {
-      "latitude": 36.29026,
-      "longitude": 59.59646
+      "latitude": 36.290924,
+      "longitude": 59.596421
     }
   },
   {
@@ -7045,8 +7045,8 @@
     "slug": "hojjat",
     "cityId": 3,
     "point": {
-      "latitude": 36.359352,
-      "longitude": 59.561386
+      "latitude": 36.363043,
+      "longitude": 59.559528
     }
   },
   {
@@ -7055,8 +7055,8 @@
     "slug": "holyshrine",
     "cityId": 3,
     "point": {
-      "latitude": 36.28788,
-      "longitude": 59.61546
+      "latitude": 36.288054,
+      "longitude": 59.615717
     }
   },
   {
@@ -7065,8 +7065,8 @@
     "slug": "hoseynabad",
     "cityId": 3,
     "point": {
-      "latitude": 36.282097,
-      "longitude": 59.649128
+      "latitude": 36.284991,
+      "longitude": 59.648327
     }
   },
   {
@@ -7075,8 +7075,8 @@
     "slug": "khaje-rabi",
     "cityId": 3,
     "point": {
-      "latitude": 36.34258,
-      "longitude": 59.63546
+      "latitude": 36.339483,
+      "longitude": 59.628017
     }
   },
   {
@@ -7085,8 +7085,8 @@
     "slug": "danesh",
     "cityId": 3,
     "point": {
-      "latitude": 36.282497,
-      "longitude": 59.605045
+      "latitude": 36.282682,
+      "longitude": 59.604961
     }
   },
   {
@@ -7095,8 +7095,8 @@
     "slug": "daneshjoo",
     "cityId": 3,
     "point": {
-      "latitude": 36.336254,
-      "longitude": 59.506527
+      "latitude": 36.331709,
+      "longitude": 59.503664
     }
   },
   {
@@ -7105,8 +7105,8 @@
     "slug": "ferdowsi-university-of-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.3081,
-      "longitude": 59.52771
+      "latitude": 36.309648,
+      "longitude": 59.529373
     }
   },
   {
@@ -7115,8 +7115,8 @@
     "slug": "kuy-e-daravey",
     "cityId": 3,
     "point": {
-      "latitude": 36.324776,
-      "longitude": 59.647186
+      "latitude": 36.321404,
+      "longitude": 59.644642
     }
   },
   {
@@ -7125,8 +7125,8 @@
     "slug": "dehnavi",
     "cityId": 3,
     "point": {
-      "latitude": 36.258915,
-      "longitude": 59.67178
+      "latitude": 36.259708,
+      "longitude": 59.670656
     }
   },
   {
@@ -7135,8 +7135,8 @@
     "slug": "rahahan",
     "cityId": 3,
     "point": {
-      "latitude": 36.305088,
-      "longitude": 59.620056
+      "latitude": 36.305791,
+      "longitude": 59.622541
     }
   },
   {
@@ -7145,8 +7145,8 @@
     "slug": "rahnamaei",
     "cityId": 3,
     "point": {
-      "latitude": 36.302128,
-      "longitude": 59.57013
+      "latitude": 36.30172,
+      "longitude": 59.570237
     }
   },
   {
@@ -7155,8 +7155,8 @@
     "slug": "robat-e-Toroq",
     "cityId": 3,
     "point": {
-      "latitude": 36.196262,
-      "longitude": 59.62222
+      "latitude": 36.193677,
+      "longitude": 59.622779
     }
   },
   {
@@ -7165,8 +7165,8 @@
     "slug": "resalat-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.31037,
-      "longitude": 59.642498
+      "latitude": 36.312705,
+      "longitude": 59.643037
     }
   },
   {
@@ -7175,8 +7175,8 @@
     "slug": "rezashahr",
     "cityId": 3,
     "point": {
-      "latitude": 36.286007,
-      "longitude": 59.530514
+      "latitude": 36.291786,
+      "longitude": 59.541023
     }
   },
   {
@@ -7185,8 +7185,8 @@
     "slug": "rezaieyeh",
     "cityId": 3,
     "point": {
-      "latitude": 36.28367,
-      "longitude": 59.632885
+      "latitude": 36.285822,
+      "longitude": 59.634369
     }
   },
   {
@@ -7195,8 +7195,8 @@
     "slug": "sattari",
     "cityId": 3,
     "point": {
-      "latitude": 36.340508,
-      "longitude": 59.48152
+      "latitude": 36.341755,
+      "longitude": 59.482846
     }
   },
   {
@@ -7205,8 +7205,8 @@
     "slug": "sajadieh",
     "cityId": 3,
     "point": {
-      "latitude": 36.28652,
-      "longitude": 59.639324
+      "latitude": 36.286254,
+      "longitude": 59.639368
     }
   },
   {
@@ -7215,8 +7215,8 @@
     "slug": "sadi",
     "cityId": 3,
     "point": {
-      "latitude": 36.294205,
-      "longitude": 59.604336
+      "latitude": 36.294522,
+      "longitude": 59.601422
     }
   },
   {
@@ -7225,8 +7225,8 @@
     "slug": "salam",
     "cityId": 3,
     "point": {
-      "latitude": 36.278652,
-      "longitude": 59.602516
+      "latitude": 36.278509,
+      "longitude": 59.602708
     }
   },
   {
@@ -7245,8 +7245,8 @@
     "slug": "sanabad",
     "cityId": 3,
     "point": {
-      "latitude": 36.297863,
-      "longitude": 59.591217
+      "latitude": 36.298453,
+      "longitude": 59.59086
     }
   },
   {
@@ -7255,8 +7255,8 @@
     "slug": "sepad",
     "cityId": 3,
     "point": {
-      "latitude": 36.35458,
-      "longitude": 59.60989
+      "latitude": 36.34749,
+      "longitude": 59.593781
     }
   },
   {
@@ -7265,8 +7265,8 @@
     "slug": "Kuy-e-Seyyedi",
     "cityId": 3,
     "point": {
-      "latitude": 36.24191,
-      "longitude": 59.611706
+      "latitude": 36.243197,
+      "longitude": 59.610654
     }
   },
   {
@@ -7275,8 +7275,8 @@
     "slug": "sis-abad",
     "cityId": 3,
     "point": {
-      "latitude": 36.33849,
-      "longitude": 59.652985
+      "latitude": 36.337663,
+      "longitude": 59.653929
     }
   },
   {
@@ -7285,8 +7285,8 @@
     "slug": "shafa",
     "cityId": 3,
     "point": {
-      "latitude": 36.324993,
-      "longitude": 59.616276
+      "latitude": 36.327219,
+      "longitude": 59.611806
     }
   },
   {
@@ -7295,8 +7295,8 @@
     "slug": "shahrara-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.321888,
-      "longitude": 59.467056
+      "latitude": 36.323034,
+      "longitude": 59.467969
     }
   },
   {
@@ -7305,8 +7305,8 @@
     "slug": "shahrak-e-abuzar",
     "cityId": 3,
     "point": {
-      "latitude": 36.210285,
-      "longitude": 59.61265
+      "latitude": 36.213975,
+      "longitude": 59.619454
     }
   },
   {
@@ -7315,8 +7315,8 @@
     "slug": "rajaee",
     "cityId": 3,
     "point": {
-      "latitude": 36.270096,
-      "longitude": 59.687237
+      "latitude": 36.264316,
+      "longitude": 59.673678
     }
   },
   {
@@ -7325,8 +7325,8 @@
     "slug": "Shahrak-e-Shirin",
     "cityId": 3,
     "point": {
-      "latitude": 36.256523,
-      "longitude": 59.65341
+      "latitude": 36.253895,
+      "longitude": 59.654603
     }
   },
   {
@@ -7335,8 +7335,8 @@
     "slug": "Shahrak-e-Taleqani",
     "cityId": 3,
     "point": {
-      "latitude": 36.27236,
-      "longitude": 59.54503
+      "latitude": 36.277904,
+      "longitude": 59.545049
     }
   },
   {
@@ -7345,8 +7345,8 @@
     "slug": "shahid-avini-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.2965,
-      "longitude": 59.670467
+      "latitude": 36.297902,
+      "longitude": 59.667542
     }
   },
   {
@@ -7355,8 +7355,8 @@
     "slug": "shahid-qorbani",
     "cityId": 3,
     "point": {
-      "latitude": 36.316315,
-      "longitude": 59.679443
+      "latitude": 36.320632,
+      "longitude": 59.679054
     }
   },
   {
@@ -7375,8 +7375,8 @@
     "slug": "shahid-maqoul",
     "cityId": 3,
     "point": {
-      "latitude": 36.260597,
-      "longitude": 59.66355
+      "latitude": 36.259795,
+      "longitude": 59.666276
     }
   },
   {
@@ -7385,8 +7385,8 @@
     "slug": "shahid-honarvar",
     "cityId": 3,
     "point": {
-      "latitude": 36.32416,
-      "longitude": 59.60569
+      "latitude": 36.323268,
+      "longitude": 59.606949
     }
   },
   {
@@ -7395,8 +7395,8 @@
     "slug": "shiroudi",
     "cityId": 3,
     "point": {
-      "latitude": 36.270233,
-      "longitude": 59.6311
+      "latitude": 36.270859,
+      "longitude": 59.630163
     }
   },
   {
@@ -7415,8 +7415,8 @@
     "slug": "sayyadshirazi",
     "cityId": 3,
     "point": {
-      "latitude": 36.322025,
-      "longitude": 59.478577
+      "latitude": 36.324665,
+      "longitude": 59.481786
     }
   },
   {
@@ -7425,8 +7425,8 @@
     "slug": "tabarsi",
     "cityId": 3,
     "point": {
-      "latitude": 36.291496,
-      "longitude": 59.62599
+      "latitude": 36.293968,
+      "longitude": 59.619652
     }
   },
   {
@@ -7435,8 +7435,8 @@
     "slug": "north-tabars",
     "cityId": 3,
     "point": {
-      "latitude": 36.325115,
-      "longitude": 59.663895
+      "latitude": 36.327106,
+      "longitude": 59.668486
     }
   },
   {
@@ -7445,8 +7445,8 @@
     "slug": "toroq",
     "cityId": 3,
     "point": {
-      "latitude": 36.211506,
-      "longitude": 59.666893
+      "latitude": 36.209298,
+      "longitude": 59.664834
     }
   },
   {
@@ -7455,8 +7455,8 @@
     "slug": "amel",
     "cityId": 3,
     "point": {
-      "latitude": 36.305893,
-      "longitude": 59.60024
+      "latitude": 36.309298,
+      "longitude": 59.596195
     }
   },
   {
@@ -7475,8 +7475,8 @@
     "slug": "abdolmotalleb",
     "cityId": 3,
     "point": {
-      "latitude": 36.331585,
-      "longitude": 59.585064
+      "latitude": 36.331454,
+      "longitude": 59.587021
     }
   },
   {
@@ -7485,8 +7485,8 @@
     "slug": "asgariyeh",
     "cityId": 3,
     "point": {
-      "latitude": 36.220295,
-      "longitude": 59.637745
+      "latitude": 36.233266,
+      "longitude": 59.628628
     }
   },
   {
@@ -7495,8 +7495,8 @@
     "slug": "onsori",
     "cityId": 3,
     "point": {
-      "latitude": 36.275795,
-      "longitude": 59.610855
+      "latitude": 36.275616,
+      "longitude": 59.611022
     }
   },
   {
@@ -7505,8 +7505,8 @@
     "slug": "eidgah",
     "cityId": 3,
     "point": {
-      "latitude": 36.281807,
-      "longitude": 59.618
+      "latitude": 36.282553,
+      "longitude": 59.616494
     }
   },
   {
@@ -7515,8 +7515,8 @@
     "slug": "fareqoltahsilan",
     "cityId": 3,
     "point": {
-      "latitude": 36.34372,
-      "longitude": 59.46821
+      "latitude": 36.342127,
+      "longitude": 59.469423
     }
   },
   {
@@ -7525,8 +7525,8 @@
     "slug": "fatemiye",
     "cityId": 3,
     "point": {
-      "latitude": 36.3107,
-      "longitude": 59.62873
+      "latitude": 36.314537,
+      "longitude": 59.625946
     }
   },
   {
@@ -7535,8 +7535,8 @@
     "slug": "fadak-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.34616,
-      "longitude": 59.57388
+      "latitude": 36.347278,
+      "longitude": 59.572914
     }
   },
   {
@@ -7555,8 +7555,8 @@
     "slug": "farhang",
     "cityId": 3,
     "point": {
-      "latitude": 36.327362,
-      "longitude": 59.51875
+      "latitude": 36.326709,
+      "longitude": 59.5184
     }
   },
   {
@@ -7565,8 +7565,8 @@
     "slug": "mashhad-hashemi-nejad-international-airport",
     "cityId": 3,
     "point": {
-      "latitude": 36.238457,
-      "longitude": 59.64259
+      "latitude": 36.231254,
+      "longitude": 59.65476
     }
   },
   {
@@ -7575,8 +7575,8 @@
     "slug": "felestin",
     "cityId": 3,
     "point": {
-      "latitude": 36.30809,
-      "longitude": 59.562786
+      "latitude": 36.307102,
+      "longitude": 59.562281
     }
   },
   {
@@ -7605,8 +7605,8 @@
     "slug": "ghasemabad",
     "cityId": 3,
     "point": {
-      "latitude": 36.358883,
-      "longitude": 59.51094
+      "latitude": 36.360129,
+      "longitude": 59.514238
     }
   },
   {
@@ -7625,8 +7625,8 @@
     "slug": "majd",
     "cityId": 3,
     "point": {
-      "latitude": 36.315895,
-      "longitude": 59.589798
+      "latitude": 36.312845,
+      "longitude": 59.589734
     }
   },
   {
@@ -7775,8 +7775,8 @@
     "slug": "mohammadabad",
     "cityId": 3,
     "point": {
-      "latitude": 36.26246,
-      "longitude": 59.63649
+      "latitude": 36.261954,
+      "longitude": 59.63847
     }
   },
   {
@@ -7785,8 +7785,8 @@
     "slug": "kuy-e-agha-mostafa-khomeini",
     "cityId": 3,
     "point": {
-      "latitude": 36.2583,
-      "longitude": 59.640045
+      "latitude": 36.257498,
+      "longitude": 59.636777
     }
   },
   {
@@ -7795,8 +7795,8 @@
     "slug": "mosalla",
     "cityId": 3,
     "point": {
-      "latitude": 36.27891,
-      "longitude": 59.62851
+      "latitude": 36.2757,
+      "longitude": 59.629708
     }
   },
   {
@@ -7805,8 +7805,8 @@
     "slug": "southmotahhari",
     "cityId": 3,
     "point": {
-      "latitude": 36.3034,
-      "longitude": 59.594833
+      "latitude": 36.303852,
+      "longitude": 59.594743
     }
   },
   {
@@ -7815,8 +7815,8 @@
     "slug": "moqadam-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.262604,
-      "longitude": 59.60952
+      "latitude": 36.261871,
+      "longitude": 59.609789
     }
   },
   {
@@ -7825,8 +7825,8 @@
     "slug": "mahdiabad",
     "cityId": 3,
     "point": {
-      "latitude": 36.36581,
-      "longitude": 59.553333
+      "latitude": 36.367224,
+      "longitude": 59.551263
     }
   },
   {
@@ -7835,8 +7835,8 @@
     "slug": "mehrabad",
     "cityId": 3,
     "point": {
-      "latitude": 36.27939,
-      "longitude": 59.66234
+      "latitude": 36.280295,
+      "longitude": 59.661451
     }
   },
   {
@@ -7845,8 +7845,8 @@
     "slug": "mousavighoochani",
     "cityId": 3,
     "point": {
-      "latitude": 36.32334,
-      "longitude": 59.580685
+      "latitude": 36.33186,
+      "longitude": 59.594479
     }
   },
   {
@@ -7855,8 +7855,8 @@
     "slug": "mooud",
     "cityId": 3,
     "point": {
-      "latitude": 36.26828,
-      "longitude": 59.67968
+      "latitude": 36.266179,
+      "longitude": 59.679
     }
   },
   {
@@ -7875,8 +7875,8 @@
     "slug": "noghan",
     "cityId": 3,
     "point": {
-      "latitude": 36.29556,
-      "longitude": 59.622635
+      "latitude": 36.293477,
+      "longitude": 59.618756
     }
   },
   {
@@ -7885,8 +7885,8 @@
     "slug": "nofellowshatow",
     "cityId": 3,
     "point": {
-      "latitude": 36.29375,
-      "longitude": 59.54879
+      "latitude": 36.294099,
+      "longitude": 59.548689
     }
   },
   {
@@ -7895,8 +7895,8 @@
     "slug": "hashemieh",
     "cityId": 3,
     "point": {
-      "latitude": 36.31664,
-      "longitude": 59.50956
+      "latitude": 36.320856,
+      "longitude": 59.509447
     }
   },
   {
@@ -7905,8 +7905,8 @@
     "slug": "shahrak-e-hashmenizhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.298553,
-      "longitude": 59.613354
+      "latitude": 36.299156,
+      "longitude": 59.608094
     }
   },
   {
@@ -7935,8 +7935,8 @@
     "slug": "vakilabad",
     "cityId": 3,
     "point": {
-      "latitude": 36.334473,
-      "longitude": 59.46606
+      "latitude": 36.344591,
+      "longitude": 59.454336
     }
   },
   {
@@ -7945,8 +7945,8 @@
     "slug": "pardis-mashhad",
     "cityId": 3,
     "point": {
-      "latitude": 36.339367,
-      "longitude": 59.592194
+      "latitude": 36.339044,
+      "longitude": 59.594107
     }
   },
   {
@@ -7955,8 +7955,8 @@
     "slug": "parvin-etesami",
     "cityId": 3,
     "point": {
-      "latitude": 36.254265,
-      "longitude": 59.617115
+      "latitude": 36.258601,
+      "longitude": 59.613683
     }
   },
   {
@@ -7975,8 +7975,8 @@
     "slug": "poursina",
     "cityId": 3,
     "point": {
-      "latitude": 36.273132,
-      "longitude": 59.671673
+      "latitude": 36.273151,
+      "longitude": 59.675009
     }
   },
   {
@@ -7985,8 +7985,8 @@
     "slug": "charbagh",
     "cityId": 3,
     "point": {
-      "latitude": 36.289597,
-      "longitude": 59.610504
+      "latitude": 36.290915,
+      "longitude": 59.609628
     }
   },
   {
@@ -7995,8 +7995,8 @@
     "slug": "chahnou",
     "cityId": 3,
     "point": {
-      "latitude": 36.275917,
-      "longitude": 59.6238
+      "latitude": 36.275729,
+      "longitude": 59.624788
     }
   },
   {
@@ -8005,8 +8005,8 @@
     "slug": "karmandan-e-aval",
     "cityId": 3,
     "point": {
-      "latitude": 36.27532,
-      "longitude": 59.634983
+      "latitude": 36.277121,
+      "longitude": 59.632545
     }
   },
   {
@@ -8015,8 +8015,8 @@
     "slug": "karmandan-e-dovom",
     "cityId": 3,
     "point": {
-      "latitude": 36.26848,
-      "longitude": 59.647217
+      "latitude": 36.267849,
+      "longitude": 59.644861
     }
   },
   {
@@ -8025,8 +8025,8 @@
     "slug": "kuy-e-karagaran",
     "cityId": 3,
     "point": {
-      "latitude": 36.26318,
-      "longitude": 59.6242
+      "latitude": 36.264259,
+      "longitude": 59.624863
     }
   },
   {
@@ -8055,8 +8055,8 @@
     "slug": "kolahdouz",
     "cityId": 3,
     "point": {
-      "latitude": 36.310436,
-      "longitude": 59.58505
+      "latitude": 36.308399,
+      "longitude": 59.583707
     }
   },
   {
@@ -8065,8 +8065,8 @@
     "slug": "koushesh",
     "cityId": 3,
     "point": {
-      "latitude": 36.264412,
-      "longitude": 59.601135
+      "latitude": 36.264743,
+      "longitude": 59.60289
     }
   },
   {
@@ -8105,8 +8105,8 @@
     "slug": "kuy-e-police",
     "cityId": 3,
     "point": {
-      "latitude": 36.25369,
-      "longitude": 59.609035
+      "latitude": 36.255111,
+      "longitude": 59.603243
     }
   },
   {
@@ -8115,8 +8115,8 @@
     "slug": "eastgaz",
     "cityId": 3,
     "point": {
-      "latitude": 36.319942,
-      "longitude": 59.63017
+      "latitude": 36.319569,
+      "longitude": 59.63057
     }
   },
   {
@@ -8125,8 +8125,8 @@
     "slug": "golshour",
     "cityId": 3,
     "point": {
-      "latitude": 36.296535,
-      "longitude": 59.64753
+      "latitude": 36.295274,
+      "longitude": 59.647433
     }
   },
   {
@@ -8135,8 +8135,8 @@
     "slug": "goharshad",
     "cityId": 3,
     "point": {
-      "latitude": 36.314888,
-      "longitude": 59.57929
+      "latitude": 36.312679,
+      "longitude": 59.57845
     }
   },
   {
@@ -8165,8 +8165,8 @@
     "slug": "abjavar",
     "cityId": 6,
     "point": {
-      "latitude": 29.570553,
-      "longitude": 52.57549
+      "latitude": 29.571404,
+      "longitude": 52.582208
     }
   },
   {
@@ -8175,8 +8175,8 @@
     "slug": "abyari",
     "cityId": 6,
     "point": {
-      "latitude": 29.610695,
-      "longitude": 52.510162
+      "latitude": 29.612025,
+      "longitude": 52.51025
     }
   },
   {
@@ -8195,8 +8195,8 @@
     "slug": "abunasr",
     "cityId": 6,
     "point": {
-      "latitude": 29.597466,
-      "longitude": 52.5927
+      "latitude": 29.580101,
+      "longitude": 52.623568
     }
   },
   {
@@ -8205,8 +8205,8 @@
     "slug": "abiverdi",
     "cityId": 6,
     "point": {
-      "latitude": 29.63867,
-      "longitude": 52.512142
+      "latitude": 29.638501,
+      "longitude": 52.513854
     }
   },
   {
@@ -8215,8 +8215,8 @@
     "slug": "ahmad-abad",
     "cityId": 6,
     "point": {
-      "latitude": 29.5961,
-      "longitude": 52.46179
+      "latitude": 29.596482,
+      "longitude": 52.462434
     }
   },
   {
@@ -8225,8 +8225,8 @@
     "slug": "ahmadi",
     "cityId": 6,
     "point": {
-      "latitude": 29.609335,
-      "longitude": 52.54406
+      "latitude": 29.612238,
+      "longitude": 52.544342
     }
   },
   {
@@ -8235,8 +8235,8 @@
     "slug": "eram-shiraz",
     "cityId": 6,
     "point": {
-      "latitude": 29.632504,
-      "longitude": 52.528965
+      "latitude": 29.633569,
+      "longitude": 52.529755
     }
   },
   {
@@ -8255,8 +8255,8 @@
     "slug": "eslahnejad",
     "cityId": 6,
     "point": {
-      "latitude": 29.61112,
-      "longitude": 52.517525
+      "latitude": 29.611726,
+      "longitude": 52.517803
     }
   },
   {
@@ -8265,8 +8265,8 @@
     "slug": "atlasi",
     "cityId": 6,
     "point": {
-      "latitude": 29.627287,
-      "longitude": 52.546246
+      "latitude": 29.630324,
+      "longitude": 52.555332
     }
   },
   {
@@ -8275,8 +8275,8 @@
     "slug": "emam-hosein",
     "cityId": 6,
     "point": {
-      "latitude": 29.592995,
-      "longitude": 52.532703
+      "latitude": 29.591884,
+      "longitude": 52.534628
     }
   },
   {
@@ -8295,8 +8295,8 @@
     "slug": "bagh-e-takht",
     "cityId": 6,
     "point": {
-      "latitude": 29.6334,
-      "longitude": 52.54629
+      "latitude": 29.631405,
+      "longitude": 52.543402
     }
   },
   {
@@ -8325,8 +8325,8 @@
     "slug": "besat",
     "cityId": 6,
     "point": {
-      "latitude": 29.618067,
-      "longitude": 52.50298
+      "latitude": 29.617994,
+      "longitude": 52.503362
     }
   },
   {
@@ -8335,8 +8335,8 @@
     "slug": "bonakdaran",
     "cityId": 6,
     "point": {
-      "latitude": 29.57115,
-      "longitude": 52.566685
+      "latitude": 29.57089,
+      "longitude": 52.565234
     }
   },
   {
@@ -8345,8 +8345,8 @@
     "slug": "tachara",
     "cityId": 6,
     "point": {
-      "latitude": 29.692463,
-      "longitude": 52.467335
+      "latitude": 29.691259,
+      "longitude": 52.465167
     }
   },
   {
@@ -8365,8 +8365,8 @@
     "slug": "barbari-terminal",
     "cityId": 6,
     "point": {
-      "latitude": 29.603462,
-      "longitude": 52.47722
+      "latitude": 29.608984,
+      "longitude": 52.478873
     }
   },
   {
@@ -8375,8 +8375,8 @@
     "slug": "torkan",
     "cityId": 6,
     "point": {
-      "latitude": 29.563284,
-      "longitude": 52.631134
+      "latitude": 29.562082,
+      "longitude": 52.628063
     }
   },
   {
@@ -8405,8 +8405,8 @@
     "slug": "tondgooyan",
     "cityId": 6,
     "point": {
-      "latitude": 29.591942,
-      "longitude": 52.513058
+      "latitude": 29.592062,
+      "longitude": 52.512739
     }
   },
   {
@@ -8415,8 +8415,8 @@
     "slug": "tappeh-telviziyoun",
     "cityId": 6,
     "point": {
-      "latitude": 29.637383,
-      "longitude": 52.536457
+      "latitude": 29.643491,
+      "longitude": 52.52924
     }
   },
   {
@@ -8435,8 +8435,8 @@
     "slug": "jomhouriblvd",
     "cityId": 6,
     "point": {
-      "latitude": 29.63913,
-      "longitude": 52.54338
+      "latitude": 29.641071,
+      "longitude": 52.538279
     }
   },
   {
@@ -8445,8 +8445,8 @@
     "slug": "javadiyeh-shiraz",
     "cityId": 6,
     "point": {
-      "latitude": 29.704826,
-      "longitude": 52.492992
+      "latitude": 29.705015,
+      "longitude": 52.488856
     }
   },
   {
@@ -8455,8 +8455,8 @@
     "slug": "hafeziyeh",
     "cityId": 6,
     "point": {
-      "latitude": 29.627586,
-      "longitude": 52.557167
+      "latitude": 29.627768,
+      "longitude": 52.558701
     }
   },
   {
@@ -8475,8 +8475,8 @@
     "slug": "kholbarin",
     "cityId": 6,
     "point": {
-      "latitude": 29.622791,
-      "longitude": 52.51206
+      "latitude": 29.622866,
+      "longitude": 52.512648
     }
   },
   {
@@ -8485,8 +8485,8 @@
     "slug": "khalili",
     "cityId": 6,
     "point": {
-      "latitude": 29.627602,
-      "longitude": 52.512905
+      "latitude": 29.630334,
+      "longitude": 52.513142
     }
   },
   {
@@ -8505,8 +8505,8 @@
     "slug": "dabbagh-khaneh",
     "cityId": 6,
     "point": {
-      "latitude": 29.598484,
-      "longitude": 52.53801
+      "latitude": 29.598098,
+      "longitude": 52.539364
     }
   },
   {
@@ -8515,8 +8515,8 @@
     "slug": "darvazeh-isfahan",
     "cityId": 6,
     "point": {
-      "latitude": 29.61987,
-      "longitude": 52.55255
+      "latitude": 29.61999,
+      "longitude": 52.552156
     }
   },
   {
@@ -8525,8 +8525,8 @@
     "slug": "darvazeh-kazeroon",
     "cityId": 6,
     "point": {
-      "latitude": 29.610088,
-      "longitude": 52.525208
+      "latitude": 29.609058,
+      "longitude": 52.532301
     }
   },
   {
@@ -8535,8 +8535,8 @@
     "slug": "derki",
     "cityId": 6,
     "point": {
-      "latitude": 29.601639,
-      "longitude": 52.507484
+      "latitude": 29.60223,
+      "longitude": 52.507954
     }
   },
   {
@@ -8545,8 +8545,8 @@
     "slug": "dastkhezr",
     "cityId": 6,
     "point": {
-      "latitude": 29.578451,
-      "longitude": 52.63574
+      "latitude": 29.578043,
+      "longitude": 52.635837
     }
   },
   {
@@ -8555,8 +8555,8 @@
     "slug": "dasht-chenaran",
     "cityId": 6,
     "point": {
-      "latitude": 29.569569,
-      "longitude": 52.580956
+      "latitude": 29.56798,
+      "longitude": 52.575881
     }
   },
   {
@@ -8575,8 +8575,8 @@
     "slug": "dokuhak",
     "cityId": 6,
     "point": {
-      "latitude": 29.79044,
-      "longitude": 52.41412
+      "latitude": 29.795256,
+      "longitude": 52.411051
     }
   },
   {
@@ -8585,8 +8585,8 @@
     "slug": "dinakan",
     "cityId": 6,
     "point": {
-      "latitude": 29.69897,
-      "longitude": 52.474255
+      "latitude": 29.698044,
+      "longitude": 52.474565
     }
   },
   {
@@ -8595,8 +8595,8 @@
     "slug": "rahmat-abad",
     "cityId": 6,
     "point": {
-      "latitude": 29.634308,
-      "longitude": 52.507965
+      "latitude": 29.624392,
+      "longitude": 52.513382
     }
   },
   {
@@ -8605,8 +8605,8 @@
     "slug": "rezvan",
     "cityId": 6,
     "point": {
-      "latitude": 29.579771,
-      "longitude": 52.484993
+      "latitude": 29.579829,
+      "longitude": 52.485683
     }
   },
   {
@@ -8615,8 +8615,8 @@
     "slug": "shahrakeroknabad",
     "cityId": 6,
     "point": {
-      "latitude": 29.68178,
-      "longitude": 52.547443
+      "latitude": 29.68123,
+      "longitude": 52.55074
     }
   },
   {
@@ -8625,8 +8625,8 @@
     "slug": "rishmak",
     "cityId": 6,
     "point": {
-      "latitude": 29.607664,
-      "longitude": 52.490894
+      "latitude": 29.608928,
+      "longitude": 52.487891
     }
   },
   {
@@ -8635,8 +8635,8 @@
     "slug": "zerehi",
     "cityId": 6,
     "point": {
-      "latitude": 29.614166,
-      "longitude": 52.489017
+      "latitude": 29.613909,
+      "longitude": 52.496324
     }
   },
   {
@@ -8645,8 +8645,8 @@
     "slug": "zargari",
     "cityId": 6,
     "point": {
-      "latitude": 29.635319,
-      "longitude": 52.500244
+      "latitude": 29.634107,
+      "longitude": 52.499912
     }
   },
   {
@@ -8655,8 +8655,8 @@
     "slug": "zand",
     "cityId": 6,
     "point": {
-      "latitude": 29.621872,
-      "longitude": 52.53754
+      "latitude": 29.616968,
+      "longitude": 52.532587
     }
   },
   {
@@ -8665,8 +8665,8 @@
     "slug": "zibashahr",
     "cityId": 6,
     "point": {
-      "latitude": 29.660955,
-      "longitude": 52.561737
+      "latitude": 29.666108,
+      "longitude": 52.559858
     }
   },
   {
@@ -8675,8 +8675,8 @@
     "slug": "saman",
     "cityId": 6,
     "point": {
-      "latitude": 29.555967,
-      "longitude": 52.518528
+      "latitude": 29.556642,
+      "longitude": 52.522951
     }
   },
   {
@@ -8695,8 +8695,8 @@
     "slug": "sattarkhan-shiraz",
     "cityId": 6,
     "point": {
-      "latitude": 29.62478,
-      "longitude": 52.49623
+      "latitude": 29.621863,
+      "longitude": 52.497889
     }
   },
   {
@@ -8705,8 +8705,8 @@
     "slug": "banihashemi",
     "cityId": 6,
     "point": {
-      "latitude": 29.57911,
-      "longitude": 52.535854
+      "latitude": 29.579985,
+      "longitude": 52.539271
     }
   },
   {
@@ -8715,8 +8715,8 @@
     "slug": "sar-bagh",
     "cityId": 6,
     "point": {
-      "latitude": 29.611328,
-      "longitude": 52.538376
+      "latitude": 29.611242,
+      "longitude": 52.538397
     }
   },
   {
@@ -8725,8 +8725,8 @@
     "slug": "saadiyeh",
     "cityId": 6,
     "point": {
-      "latitude": 29.621954,
-      "longitude": 52.589252
+      "latitude": 29.614112,
+      "longitude": 52.569919
     }
   },
   {
@@ -8735,8 +8735,8 @@
     "slug": "sahl-abad",
     "cityId": 6,
     "point": {
-      "latitude": 29.55639,
-      "longitude": 52.61494
+      "latitude": 29.557556,
+      "longitude": 52.615585
     }
   },
   {
@@ -8745,8 +8745,8 @@
     "slug": "siloo",
     "cityId": 6,
     "point": {
-      "latitude": 29.62655,
-      "longitude": 52.552753
+      "latitude": 29.626981,
+      "longitude": 52.554449
     }
   },
   {
@@ -8755,8 +8755,8 @@
     "slug": "sadicinema",
     "cityId": 6,
     "point": {
-      "latitude": 29.621988,
-      "longitude": 52.52455
+      "latitude": 29.619356,
+      "longitude": 52.521
     }
   },
   {
@@ -8765,8 +8765,8 @@
     "slug": "shah-gholi-beigi",
     "cityId": 6,
     "point": {
-      "latitude": 29.59708,
-      "longitude": 52.48213
+      "latitude": 29.596857,
+      "longitude": 52.480145
     }
   },
   {
@@ -8775,8 +8775,8 @@
     "slug": "sharif-abad",
     "cityId": 6,
     "point": {
-      "latitude": 29.570995,
-      "longitude": 52.615803
+      "latitude": 29.572207,
+      "longitude": 52.609577
     }
   },
   {
@@ -8785,8 +8785,8 @@
     "slug": "arian-town",
     "cityId": 6,
     "point": {
-      "latitude": 29.718206,
-      "longitude": 52.459743
+      "latitude": 29.718205,
+      "longitude": 52.464376
     }
   },
   {
@@ -8805,8 +8805,8 @@
     "slug": "fergaz",
     "cityId": 6,
     "point": {
-      "latitude": 29.590271,
-      "longitude": 52.499367
+      "latitude": 29.58331,
+      "longitude": 52.503619
     }
   },
   {
@@ -8825,8 +8825,8 @@
     "slug": "shahrak-isar",
     "cityId": 6,
     "point": {
-      "latitude": 29.61975,
-      "longitude": 52.478073
+      "latitude": 29.618722,
+      "longitude": 52.479115
     }
   },
   {
@@ -8835,8 +8835,8 @@
     "slug": "shahrak-bahonar",
     "cityId": 6,
     "point": {
-      "latitude": 29.694218,
-      "longitude": 52.458492
+      "latitude": 29.693626,
+      "longitude": 52.458054
     }
   },
   {
@@ -8845,8 +8845,8 @@
     "slug": "shahrak-bargh",
     "cityId": 6,
     "point": {
-      "latitude": 29.561768,
-      "longitude": 52.50844
+      "latitude": 29.561121,
+      "longitude": 52.509649
     }
   },
   {
@@ -8855,8 +8855,8 @@
     "slug": "bezin-town",
     "cityId": 6,
     "point": {
-      "latitude": 29.743002,
-      "longitude": 52.428272
+      "latitude": 29.745051,
+      "longitude": 52.425663
     }
   },
   {
@@ -8895,8 +8895,8 @@
     "slug": "shahrak-daraie",
     "cityId": 6,
     "point": {
-      "latitude": 29.564674,
-      "longitude": 52.503197
+      "latitude": 29.564629,
+      "longitude": 52.503877
     }
   },
   {
@@ -8925,8 +8925,8 @@
     "slug": "sharak-e-sadi",
     "cityId": 6,
     "point": {
-      "latitude": 29.6276,
-      "longitude": 52.584972
+      "latitude": 29.628701,
+      "longitude": 52.585287
     }
   },
   {
@@ -8955,8 +8955,8 @@
     "slug": "shahrak-erfan",
     "cityId": 6,
     "point": {
-      "latitude": 29.691122,
-      "longitude": 52.455654
+      "latitude": 29.691296,
+      "longitude": 52.455318
     }
   },
   {
@@ -8965,8 +8965,8 @@
     "slug": "fajr-town",
     "cityId": 6,
     "point": {
-      "latitude": 29.797495,
-      "longitude": 52.407192
+      "latitude": 29.797593,
+      "longitude": 52.405517
     }
   },
   {
@@ -8975,8 +8975,8 @@
     "slug": "qasre-qomsheh",
     "cityId": 6,
     "point": {
-      "latitude": 29.775278,
-      "longitude": 52.443104
+      "latitude": 29.775739,
+      "longitude": 52.443194
     }
   },
   {
@@ -8985,8 +8985,8 @@
     "slug": "shahrak-e-mokhaberat",
     "cityId": 6,
     "point": {
-      "latitude": 29.612171,
-      "longitude": 52.46418
+      "latitude": 29.61205,
+      "longitude": 52.463837
     }
   },
   {
@@ -8995,8 +8995,8 @@
     "slug": "shahrak-modares",
     "cityId": 6,
     "point": {
-      "latitude": 29.568811,
-      "longitude": 52.511604
+      "latitude": 29.569333,
+      "longitude": 52.511752
     }
   },
   {
@@ -9005,8 +9005,8 @@
     "slug": "shahrak-mahdiabad",
     "cityId": 6,
     "point": {
-      "latitude": 29.563515,
-      "longitude": 52.52608
+      "latitude": 29.564923,
+      "longitude": 52.525951
     }
   },
   {
@@ -9035,8 +9035,8 @@
     "slug": "shahrak-nirou-entezamie",
     "cityId": 6,
     "point": {
-      "latitude": 29.584787,
-      "longitude": 52.60476
+      "latitude": 29.582687,
+      "longitude": 52.607137
     }
   },
   {
@@ -9045,8 +9045,8 @@
     "slug": "valfajr",
     "cityId": 6,
     "point": {
-      "latitude": 29.60518,
-      "longitude": 52.45655
+      "latitude": 29.607267,
+      "longitude": 52.457914
     }
   },
   {
@@ -9065,8 +9065,8 @@
     "slug": "pardis-town",
     "cityId": 6,
     "point": {
-      "latitude": 29.707727,
-      "longitude": 52.47938
+      "latitude": 29.706776,
+      "longitude": 52.480483
     }
   },
   {
@@ -9075,8 +9075,8 @@
     "slug": "parvaztown",
     "cityId": 6,
     "point": {
-      "latitude": 29.587181,
-      "longitude": 52.587345
+      "latitude": 29.5854,
+      "longitude": 52.58636
     }
   },
   {
@@ -9095,8 +9095,8 @@
     "slug": "golestan",
     "cityId": 6,
     "point": {
-      "latitude": 29.752756,
-      "longitude": 52.413418
+      "latitude": 29.755883,
+      "longitude": 52.420835
     }
   },
   {
@@ -9105,8 +9105,8 @@
     "slug": "north-shahrak-golestan",
     "cityId": 6,
     "point": {
-      "latitude": 29.764261,
-      "longitude": 52.422764
+      "latitude": 29.755208,
+      "longitude": 52.428479
     }
   },
   {
@@ -9115,8 +9115,8 @@
     "slug": "shahrak-golha-shiraz",
     "cityId": 6,
     "point": {
-      "latitude": 29.54959,
-      "longitude": 52.553238
+      "latitude": 29.552628,
+      "longitude": 52.551899
     }
   },
   {
@@ -9125,8 +9125,8 @@
     "slug": "shahid-amiri",
     "cityId": 6,
     "point": {
-      "latitude": 29.611504,
-      "longitude": 52.458572
+      "latitude": 29.61158,
+      "longitude": 52.45586
     }
   },
   {
@@ -9135,8 +9135,8 @@
     "slug": "sheikh-ali-choupan",
     "cityId": 6,
     "point": {
-      "latitude": 29.578442,
-      "longitude": 52.553226
+      "latitude": 29.578384,
+      "longitude": 52.553573
     }
   },
   {
@@ -9145,8 +9145,8 @@
     "slug": "shishehgari",
     "cityId": 6,
     "point": {
-      "latitude": 29.594685,
-      "longitude": 52.551098
+      "latitude": 29.594879,
+      "longitude": 52.549238
     }
   },
   {
@@ -9155,8 +9155,8 @@
     "slug": "saheb-al-zaman-shiraz",
     "cityId": 6,
     "point": {
-      "latitude": 29.59031,
-      "longitude": 52.538803
+      "latitude": 29.590312,
+      "longitude": 52.539439
     }
   },
   {
@@ -9175,8 +9175,8 @@
     "slug": "edalatblvd",
     "cityId": 6,
     "point": {
-      "latitude": 29.577778,
-      "longitude": 52.504303
+      "latitude": 29.579765,
+      "longitude": 52.510786
     }
   },
   {
@@ -9185,8 +9185,8 @@
     "slug": "afifabad",
     "cityId": 6,
     "point": {
-      "latitude": 29.628698,
-      "longitude": 52.5052
+      "latitude": 29.624955,
+      "longitude": 52.503758
     }
   },
   {
@@ -9195,8 +9195,8 @@
     "slug": "ali-abad-shiraz",
     "cityId": 6,
     "point": {
-      "latitude": 29.575796,
-      "longitude": 52.67245
+      "latitude": 29.575905,
+      "longitude": 52.671743
     }
   },
   {
@@ -9205,8 +9205,8 @@
     "slug": "farzanegan",
     "cityId": 6,
     "point": {
-      "latitude": 29.585455,
-      "longitude": 52.475967
+      "latitude": 29.584073,
+      "longitude": 52.478473
     }
   },
   {
@@ -9215,8 +9215,8 @@
     "slug": "farhangshahr",
     "cityId": 6,
     "point": {
-      "latitude": 29.653887,
-      "longitude": 52.456326
+      "latitude": 29.669708,
+      "longitude": 52.452936
     }
   },
   {
@@ -9225,8 +9225,8 @@
     "slug": "farhangian-shiraz",
     "cityId": 6,
     "point": {
-      "latitude": 29.589985,
-      "longitude": 52.4693
+      "latitude": 29.582048,
+      "longitude": 52.49252
     }
   },
   {
@@ -9235,8 +9235,8 @@
     "slug": "fazl-abad",
     "cityId": 6,
     "point": {
-      "latitude": 29.578539,
-      "longitude": 52.577053
+      "latitude": 29.578832,
+      "longitude": 52.577004
     }
   },
   {
@@ -9245,8 +9245,8 @@
     "slug": "fazilatblvd",
     "cityId": 6,
     "point": {
-      "latitude": 29.596678,
-      "longitude": 52.575417
+      "latitude": 29.598947,
+      "longitude": 52.568743
     }
   },
   {
@@ -9255,8 +9255,8 @@
     "slug": "eastghoddusi",
     "cityId": 6,
     "point": {
-      "latitude": 29.625301,
-      "longitude": 52.483456
+      "latitude": 29.625724,
+      "longitude": 52.486463
     }
   },
   {
@@ -9265,8 +9265,8 @@
     "slug": "westghoddusi",
     "cityId": 6,
     "point": {
-      "latitude": 29.63343,
-      "longitude": 52.47541
+      "latitude": 29.637001,
+      "longitude": 52.476998
     }
   },
   {
@@ -9275,8 +9275,8 @@
     "slug": "qasrdasht",
     "cityId": 6,
     "point": {
-      "latitude": 29.647839,
-      "longitude": 52.494152
+      "latitude": 29.648004,
+      "longitude": 52.495336
     }
   },
   {
@@ -9285,8 +9285,8 @@
     "slug": "ghaleh-shahzadeh-bagom",
     "cityId": 6,
     "point": {
-      "latitude": 29.583729,
-      "longitude": 52.56096
+      "latitude": 29.58346,
+      "longitude": 52.562284
     }
   },
   {
@@ -9305,8 +9305,8 @@
     "slug": "ghale-no",
     "cityId": 6,
     "point": {
-      "latitude": 29.55907,
-      "longitude": 52.639816
+      "latitude": 29.559567,
+      "longitude": 52.6402
     }
   },
   {
@@ -9315,8 +9315,8 @@
     "slug": "laleh",
     "cityId": 6,
     "point": {
-      "latitude": 29.599552,
-      "longitude": 52.517117
+      "latitude": 29.60022,
+      "longitude": 52.518329
     }
   },
   {
@@ -9325,8 +9325,8 @@
     "slug": "lab-e-ab",
     "cityId": 6,
     "point": {
-      "latitude": 29.603037,
-      "longitude": 52.54434
+      "latitude": 29.603592,
+      "longitude": 52.543284
     }
   },
   {
@@ -9335,8 +9335,8 @@
     "slug": "lashkari",
     "cityId": 6,
     "point": {
-      "latitude": 29.584301,
-      "longitude": 52.528713
+      "latitude": 29.585764,
+      "longitude": 52.530849
     }
   },
   {
@@ -9345,8 +9345,8 @@
     "slug": "mah-firouzan",
     "cityId": 6,
     "point": {
-      "latitude": 29.569536,
-      "longitude": 52.661636
+      "latitude": 29.569965,
+      "longitude": 52.661153
     }
   },
   {
@@ -9355,8 +9355,8 @@
     "slug": "mehrab",
     "cityId": 6,
     "point": {
-      "latitude": 29.564127,
-      "longitude": 52.570286
+      "latitude": 29.565581,
+      "longitude": 52.572541
     }
   },
   {
@@ -9405,8 +9405,8 @@
     "slug": "mohammadiyeh-shiraz",
     "cityId": 6,
     "point": {
-      "latitude": 29.613264,
-      "longitude": 52.43875
+      "latitude": 29.610775,
+      "longitude": 52.438259
     }
   },
   {
@@ -9415,8 +9415,8 @@
     "slug": "mahmoudieh",
     "cityId": 6,
     "point": {
-      "latitude": 29.672583,
-      "longitude": 52.49197
+      "latitude": 29.670607,
+      "longitude": 52.490895
     }
   },
   {
@@ -9425,8 +9425,8 @@
     "slug": "moslem",
     "cityId": 6,
     "point": {
-      "latitude": 29.583902,
-      "longitude": 52.538746
+      "latitude": 29.58484,
+      "longitude": 52.538338
     }
   },
   {
@@ -9435,8 +9435,8 @@
     "slug": "west-moshir",
     "cityId": 6,
     "point": {
-      "latitude": 29.617453,
-      "longitude": 52.51798
+      "latitude": 29.618056,
+      "longitude": 52.519703
     }
   },
   {
@@ -9445,8 +9445,8 @@
     "slug": "moaliabad",
     "cityId": 6,
     "point": {
-      "latitude": 29.678267,
-      "longitude": 52.466824
+      "latitude": 29.681286,
+      "longitude": 52.471476
     }
   },
   {
@@ -9455,8 +9455,8 @@
     "slug": "maqar",
     "cityId": 6,
     "point": {
-      "latitude": 29.589802,
-      "longitude": 52.55073
+      "latitude": 29.587042,
+      "longitude": 52.549581
     }
   },
   {
@@ -9465,8 +9465,8 @@
     "slug": "mollasadra",
     "cityId": 6,
     "point": {
-      "latitude": 29.628979,
-      "longitude": 52.517776
+      "latitude": 29.62972,
+      "longitude": 52.516558
     }
   },
   {
@@ -9495,8 +9495,8 @@
     "slug": "mahdiyeh",
     "cityId": 6,
     "point": {
-      "latitude": 29.619972,
-      "longitude": 52.44469
+      "latitude": 29.623198,
+      "longitude": 52.447271
     }
   },
   {
@@ -9505,8 +9505,8 @@
     "slug": "mahdi-abad",
     "cityId": 6,
     "point": {
-      "latitude": 29.643583,
-      "longitude": 52.482697
+      "latitude": 29.644601,
+      "longitude": 52.488037
     }
   },
   {
@@ -9515,8 +9515,8 @@
     "slug": "mianrood",
     "cityId": 6,
     "point": {
-      "latitude": 29.567284,
-      "longitude": 52.48901
+      "latitude": 29.565544,
+      "longitude": 52.491689
     }
   },
   {
@@ -9525,8 +9525,8 @@
     "slug": "shah-square",
     "cityId": 6,
     "point": {
-      "latitude": 29.613512,
-      "longitude": 52.53891
+      "latitude": 29.614911,
+      "longitude": 52.539307
     }
   },
   {
@@ -9535,8 +9535,8 @@
     "slug": "narenjestan",
     "cityId": 6,
     "point": {
-      "latitude": 29.62991,
-      "longitude": 52.595905
+      "latitude": 29.625189,
+      "longitude": 52.586926
     }
   },
   {
@@ -9545,8 +9545,8 @@
     "slug": "neshat-shiraz",
     "cityId": 6,
     "point": {
-      "latitude": 29.628504,
-      "longitude": 52.527405
+      "latitude": 29.627574,
+      "longitude": 52.52832
     }
   },
   {
@@ -9555,8 +9555,8 @@
     "slug": "nasr-abad",
     "cityId": 6,
     "point": {
-      "latitude": 29.582987,
-      "longitude": 52.64579
+      "latitude": 29.58122,
+      "longitude": 52.636871
     }
   },
   {
@@ -9575,8 +9575,8 @@
     "slug": "haft-tanan",
     "cityId": 6,
     "point": {
-      "latitude": 29.623009,
-      "longitude": 52.565544
+      "latitude": 29.627662,
+      "longitude": 52.566469
     }
   },
   {
@@ -9585,8 +9585,8 @@
     "slug": "hoveyzeh",
     "cityId": 6,
     "point": {
-      "latitude": 29.600206,
-      "longitude": 52.469215
+      "latitude": 29.599087,
+      "longitude": 52.47003
     }
   },
   {
@@ -9595,8 +9595,8 @@
     "slug": "modarresblvd",
     "cityId": 6,
     "point": {
-      "latitude": 29.582047,
-      "longitude": 52.582375
+      "latitude": 29.580034,
+      "longitude": 52.581252
     }
   },
   {
@@ -9605,8 +9605,8 @@
     "slug": "vazir-abad",
     "cityId": 6,
     "point": {
-      "latitude": 29.539377,
-      "longitude": 52.616825
+      "latitude": 29.536704,
+      "longitude": 52.62258
     }
   },
   {
@@ -9615,8 +9615,8 @@
     "slug": "vesal",
     "cityId": 6,
     "point": {
-      "latitude": 29.614866,
-      "longitude": 52.53111
+      "latitude": 29.615413,
+      "longitude": 52.530966
     }
   },
   {
@@ -9625,8 +9625,8 @@
     "slug": "kimia-villa-complex",
     "cityId": 6,
     "point": {
-      "latitude": 29.611547,
-      "longitude": 52.620705
+      "latitude": 29.625837,
+      "longitude": 52.635447
     }
   },
   {
@@ -9635,8 +9635,8 @@
     "slug": "azadisq",
     "cityId": 6,
     "point": {
-      "latitude": 29.628775,
-      "longitude": 52.539257
+      "latitude": 29.629526,
+      "longitude": 52.539586
     }
   },
   {
@@ -9645,8 +9645,8 @@
     "slug": "rahmatblvd",
     "cityId": 6,
     "point": {
-      "latitude": 29.589289,
-      "longitude": 52.52726
+      "latitude": 29.589402,
+      "longitude": 52.528885
     }
   },
   {
@@ -9675,8 +9675,8 @@
     "slug": "pdonak",
     "cityId": 6,
     "point": {
-      "latitude": 29.576506,
-      "longitude": 52.59576
+      "latitude": 29.576928,
+      "longitude": 52.601423
     }
   },
   {
@@ -9695,8 +9695,8 @@
     "slug": "chencheneh",
     "cityId": 6,
     "point": {
-      "latitude": 29.635757,
-      "longitude": 52.53222
+      "latitude": 29.637644,
+      "longitude": 52.5366
     }
   },
   {
@@ -9715,8 +9715,8 @@
     "slug": "karandish",
     "cityId": 6,
     "point": {
-      "latitude": 29.616982,
-      "longitude": 52.561665
+      "latitude": 29.613696,
+      "longitude": 52.561022
     }
   },
   {
@@ -9725,8 +9725,8 @@
     "slug": "kaftarak",
     "cityId": 6,
     "point": {
-      "latitude": 29.575941,
-      "longitude": 52.694733
+      "latitude": 29.576,
+      "longitude": 52.696781
     }
   },
   {
@@ -9735,8 +9735,8 @@
     "slug": "koozehgari",
     "cityId": 6,
     "point": {
-      "latitude": 29.583916,
-      "longitude": 52.553894
+      "latitude": 29.585687,
+      "longitude": 52.551127
     }
   },
   {
@@ -9755,8 +9755,8 @@
     "slug": "kuyezahra",
     "cityId": 6,
     "point": {
-      "latitude": 29.58742,
-      "longitude": 52.56855
+      "latitude": 29.591166,
+      "longitude": 52.56722
     }
   },
   {
@@ -9805,8 +9805,8 @@
     "slug": "kian-shahr-shiraz",
     "cityId": 6,
     "point": {
-      "latitude": 29.589813,
-      "longitude": 52.57846
+      "latitude": 29.590065,
+      "longitude": 52.580309
     }
   },
   {
@@ -9825,8 +9825,8 @@
     "slug": "goldashthafez",
     "cityId": 6,
     "point": {
-      "latitude": 29.733107,
-      "longitude": 52.431255
+      "latitude": 29.734167,
+      "longitude": 52.438386
     }
   },
   {
@@ -9845,8 +9845,8 @@
     "slug": "goldasht-moaliabad",
     "cityId": 6,
     "point": {
-      "latitude": 29.685047,
-      "longitude": 52.458027
+      "latitude": 29.68589,
+      "longitude": 52.462635
     }
   },
   {
@@ -9855,8 +9855,8 @@
     "slug": "golshan",
     "cityId": 6,
     "point": {
-      "latitude": 29.62701,
-      "longitude": 52.465363
+      "latitude": 29.62249,
+      "longitude": 52.465167
     }
   },
   {
@@ -9865,8 +9865,8 @@
     "slug": "golkoub",
     "cityId": 6,
     "point": {
-      "latitude": 29.602745,
-      "longitude": 52.53231
+      "latitude": 29.603182,
+      "longitude": 52.532823
     }
   },
   {
@@ -9875,8 +9875,8 @@
     "slug": "god-araban",
     "cityId": 6,
     "point": {
-      "latitude": 29.6126,
-      "longitude": 52.547344
+      "latitude": 29.611633,
+      "longitude": 52.549388
     }
   },
   {
@@ -9885,8 +9885,8 @@
     "slug": "gouyom",
     "cityId": 6,
     "point": {
-      "latitude": 29.823124,
-      "longitude": 52.39635
+      "latitude": 29.823901,
+      "longitude": 52.393455
     }
   },
   {
@@ -9905,8 +9905,8 @@
     "slug": "azadegan-qom",
     "cityId": 8,
     "point": {
-      "latitude": 34.672512,
-      "longitude": 50.890697
+      "latitude": 34.672084,
+      "longitude": 50.89049
     }
   },
   {
@@ -9915,8 +9915,8 @@
     "slug": "emam",
     "cityId": 8,
     "point": {
-      "latitude": 34.667164,
-      "longitude": 50.875237
+      "latitude": 34.654991,
+      "longitude": 50.878696
     }
   },
   {
@@ -9935,8 +9935,8 @@
     "slug": "ensejam",
     "cityId": 8,
     "point": {
-      "latitude": 34.60471,
-      "longitude": 50.886208
+      "latitude": 34.608141,
+      "longitude": 50.878299
     }
   },
   {
@@ -9945,8 +9945,8 @@
     "slug": "ansar",
     "cityId": 8,
     "point": {
-      "latitude": 34.676083,
-      "longitude": 50.882168
+      "latitude": 34.675323,
+      "longitude": 50.884675
     }
   },
   {
@@ -9955,8 +9955,8 @@
     "slug": "enqelab-ghom",
     "cityId": 8,
     "point": {
-      "latitude": 34.636833,
-      "longitude": 50.88867
+      "latitude": 34.635373,
+      "longitude": 50.890603
     }
   },
   {
@@ -9965,8 +9965,8 @@
     "slug": "bajak",
     "cityId": 8,
     "point": {
-      "latitude": 34.65459,
-      "longitude": 50.8982
+      "latitude": 34.6496,
+      "longitude": 50.890619
     }
   },
   {
@@ -9975,8 +9975,8 @@
     "slug": "amin",
     "cityId": 8,
     "point": {
-      "latitude": 34.622154,
-      "longitude": 50.84989
+      "latitude": 34.633485,
+      "longitude": 50.867554
     }
   },
   {
@@ -10005,8 +10005,8 @@
     "slug": "bonyad",
     "cityId": 8,
     "point": {
-      "latitude": 34.59893,
-      "longitude": 50.86409
+      "latitude": 34.594427,
+      "longitude": 50.876841
     }
   },
   {
@@ -10025,8 +10025,8 @@
     "slug": "jomhoori",
     "cityId": 8,
     "point": {
-      "latitude": 34.62283,
-      "longitude": 50.87131
+      "latitude": 34.619939,
+      "longitude": 50.875336
     }
   },
   {
@@ -10045,8 +10045,8 @@
     "slug": "danial",
     "cityId": 8,
     "point": {
-      "latitude": 34.61072,
-      "longitude": 50.872684
+      "latitude": 34.609958,
+      "longitude": 50.873856
     }
   },
   {
@@ -10055,8 +10055,8 @@
     "slug": "dourshahr",
     "cityId": 8,
     "point": {
-      "latitude": 34.629726,
-      "longitude": 50.871655
+      "latitude": 34.629643,
+      "longitude": 50.870486
     }
   },
   {
@@ -10065,8 +10065,8 @@
     "slug": "zanbilabad",
     "cityId": 8,
     "point": {
-      "latitude": 34.61575,
-      "longitude": 50.858643
+      "latitude": 34.612408,
+      "longitude": 50.866026
     }
   },
   {
@@ -10075,8 +10075,8 @@
     "slug": "Salarieh",
     "cityId": 8,
     "point": {
-      "latitude": 34.615612,
-      "longitude": 50.847645
+      "latitude": 34.611588,
+      "longitude": 50.847125
     }
   },
   {
@@ -10085,8 +10085,8 @@
     "slug": "somayyeh",
     "cityId": 8,
     "point": {
-      "latitude": 34.62936,
-      "longitude": 50.881012
+      "latitude": 34.629869,
+      "longitude": 50.879934
     }
   },
   {
@@ -10095,8 +10095,8 @@
     "slug": "qods",
     "cityId": 8,
     "point": {
-      "latitude": 34.59801,
-      "longitude": 50.84245
+      "latitude": 34.597462,
+      "longitude": 50.841904
     }
   },
   {
@@ -10115,8 +10115,8 @@
     "slug": "safaeieh",
     "cityId": 8,
     "point": {
-      "latitude": 34.636368,
-      "longitude": 50.872086
+      "latitude": 34.636156,
+      "longitude": 50.872127
     }
   },
   {
@@ -10125,8 +10125,8 @@
     "slug": "safashahr",
     "cityId": 8,
     "point": {
-      "latitude": 34.60664,
-      "longitude": 50.845238
+      "latitude": 34.608845,
+      "longitude": 50.838166
     }
   },
   {
@@ -10135,8 +10135,8 @@
     "slug": "attaran",
     "cityId": 8,
     "point": {
-      "latitude": 34.62174,
-      "longitude": 50.86671
+      "latitude": 34.62243,
+      "longitude": 50.868554
     }
   },
   {
@@ -10145,8 +10145,8 @@
     "slug": "ammareyaser",
     "cityId": 8,
     "point": {
-      "latitude": 34.650482,
-      "longitude": 50.902084
+      "latitude": 34.650032,
+      "longitude": 50.903896
     }
   },
   {
@@ -10165,8 +10165,8 @@
     "slug": "haftetir-ghom",
     "cityId": 8,
     "point": {
-      "latitude": 34.65927,
-      "longitude": 50.88657
+      "latitude": 34.658226,
+      "longitude": 50.886066
     }
   },
   {
@@ -10175,8 +10175,8 @@
     "slug": "honarestan-ghom",
     "cityId": 8,
     "point": {
-      "latitude": 34.62952,
-      "longitude": 50.89231
+      "latitude": 34.627996,
+      "longitude": 50.887824
     }
   },
   {
@@ -10185,8 +10185,8 @@
     "slug": "pardisan-ghom",
     "cityId": 8,
     "point": {
-      "latitude": 34.555195,
-      "longitude": 50.809322
+      "latitude": 34.558462,
+      "longitude": 50.810798
     }
   },
   {
@@ -10195,8 +10195,8 @@
     "slug": "police",
     "cityId": 8,
     "point": {
-      "latitude": 34.625984,
-      "longitude": 50.90734
+      "latitude": 34.626021,
+      "longitude": 50.907482
     }
   },
   {
@@ -10205,8 +10205,8 @@
     "slug": "payamenoor",
     "cityId": 8,
     "point": {
-      "latitude": 34.651707,
-      "longitude": 50.91314
+      "latitude": 34.651689,
+      "longitude": 50.913171
     }
   },
   {
@@ -10215,8 +10215,8 @@
     "slug": "kalhori",
     "cityId": 8,
     "point": {
-      "latitude": 34.616505,
-      "longitude": 50.906647
+      "latitude": 34.612777,
+      "longitude": 50.908723
     }
   },
   {
@@ -10225,8 +10225,8 @@
     "slug": "keyvanfar",
     "cityId": 8,
     "point": {
-      "latitude": 34.65743,
-      "longitude": 50.88501
+      "latitude": 34.657481,
+      "longitude": 50.884517
     }
   },
   {
@@ -10235,8 +10235,8 @@
     "slug": "golzar",
     "cityId": 8,
     "point": {
-      "latitude": 34.63099,
-      "longitude": 50.89716
+      "latitude": 34.628775,
+      "longitude": 50.896027
     }
   },
   {
@@ -10245,8 +10245,8 @@
     "slug": "yazdanshahr",
     "cityId": 8,
     "point": {
-      "latitude": 34.6176,
-      "longitude": 50.880054
+      "latitude": 34.61536,
+      "longitude": 50.88243
     }
   },
   {
@@ -10255,8 +10255,8 @@
     "slug": "rasht-azadegan",
     "cityId": 12,
     "point": {
-      "latitude": 37.29133,
-      "longitude": 49.579544
+      "latitude": 37.291422,
+      "longitude": 49.582131
     }
   },
   {
@@ -10265,8 +10265,8 @@
     "slug": "ostad-saraa",
     "cityId": 12,
     "point": {
-      "latitude": 37.281425,
-      "longitude": 49.57859
+      "latitude": 37.28089,
+      "longitude": 49.579078
     }
   },
   {
@@ -10275,8 +10275,8 @@
     "slug": "esteghamat",
     "cityId": 12,
     "point": {
-      "latitude": 37.26498,
-      "longitude": 49.564674
+      "latitude": 37.262596,
+      "longitude": 49.565752
     }
   },
   {
@@ -10285,8 +10285,8 @@
     "slug": "esmaeil-abad",
     "cityId": 12,
     "point": {
-      "latitude": 37.300186,
-      "longitude": 49.60813
+      "latitude": 37.300925,
+      "longitude": 49.611941
     }
   },
   {
@@ -10295,8 +10295,8 @@
     "slug": "rasht-emam-hossein",
     "cityId": 12,
     "point": {
-      "latitude": 37.275723,
-      "longitude": 49.616817
+      "latitude": 37.25973,
+      "longitude": 49.617968
     }
   },
   {
@@ -10305,8 +10305,8 @@
     "slug": "amin-zarb",
     "cityId": 12,
     "point": {
-      "latitude": 37.285477,
-      "longitude": 49.597263
+      "latitude": 37.284438,
+      "longitude": 49.595605
     }
   },
   {
@@ -10315,8 +10315,8 @@
     "slug": "ansari",
     "cityId": 12,
     "point": {
-      "latitude": 37.298363,
-      "longitude": 49.601025
+      "latitude": 37.292574,
+      "longitude": 49.601482
     }
   },
   {
@@ -10325,8 +10325,8 @@
     "slug": "rasht-bazaar",
     "cityId": 12,
     "point": {
-      "latitude": 37.280273,
-      "longitude": 49.58663
+      "latitude": 37.265968,
+      "longitude": 49.573714
     }
   },
   {
@@ -10335,8 +10335,8 @@
     "slug": "bagher-abad",
     "cityId": 12,
     "point": {
-      "latitude": 37.28904,
-      "longitude": 49.58641
+      "latitude": 37.285437,
+      "longitude": 49.587281
     }
   },
   {
@@ -10345,8 +10345,8 @@
     "slug": "gilan-blvd",
     "cityId": 12,
     "point": {
-      "latitude": 37.30633,
-      "longitude": 49.5916
+      "latitude": 37.311466,
+      "longitude": 49.579675
     }
   },
   {
@@ -10355,8 +10355,8 @@
     "slug": "bousaar",
     "cityId": 12,
     "point": {
-      "latitude": 37.29431,
-      "longitude": 49.585236
+      "latitude": 37.294401,
+      "longitude": 49.585611
     }
   },
   {
@@ -10365,8 +10365,8 @@
     "slug": "takhti",
     "cityId": 12,
     "point": {
-      "latitude": 37.28652,
-      "longitude": 49.59049
+      "latitude": 37.285507,
+      "longitude": 49.590065
     }
   },
   {
@@ -10375,8 +10375,8 @@
     "slug": "toushiba",
     "cityId": 12,
     "point": {
-      "latitude": 37.262917,
-      "longitude": 49.603355
+      "latitude": 37.259695,
+      "longitude": 49.602955
     }
   },
   {
@@ -10385,8 +10385,8 @@
     "slug": "haaji-abad",
     "cityId": 12,
     "point": {
-      "latitude": 37.27535,
-      "longitude": 49.591183
+      "latitude": 37.275282,
+      "longitude": 49.590998
     }
   },
   {
@@ -10395,8 +10395,8 @@
     "slug": "hafez-abad",
     "cityId": 12,
     "point": {
-      "latitude": 37.277145,
-      "longitude": 49.55503
+      "latitude": 37.275582,
+      "longitude": 49.55279
     }
   },
   {
@@ -10405,8 +10405,8 @@
     "slug": "hosein-abad",
     "cityId": 12,
     "point": {
-      "latitude": 37.284874,
-      "longitude": 49.578968
+      "latitude": 37.28696,
+      "longitude": 49.576736
     }
   },
   {
@@ -10415,8 +10415,8 @@
     "slug": "hamidiyan",
     "cityId": 12,
     "point": {
-      "latitude": 37.270245,
-      "longitude": 49.5524
+      "latitude": 37.26893,
+      "longitude": 49.551276
     }
   },
   {
@@ -10425,8 +10425,8 @@
     "slug": "diyanati",
     "cityId": 12,
     "point": {
-      "latitude": 37.292213,
-      "longitude": 49.60913
+      "latitude": 37.29282,
+      "longitude": 49.614705
     }
   },
   {
@@ -10435,8 +10435,8 @@
     "slug": "raazi",
     "cityId": 12,
     "point": {
-      "latitude": 37.26783,
-      "longitude": 49.56977
+      "latitude": 37.268707,
+      "longitude": 49.569913
     }
   },
   {
@@ -10445,8 +10445,8 @@
     "slug": "rasht-resalat",
     "cityId": 12,
     "point": {
-      "latitude": 37.276024,
-      "longitude": 49.60403
+      "latitude": 37.27736,
+      "longitude": 49.607972
     }
   },
   {
@@ -10455,8 +10455,8 @@
     "slug": "rasht-rashtian",
     "cityId": 12,
     "point": {
-      "latitude": 37.283775,
-      "longitude": 49.564358
+      "latitude": 37.28279,
+      "longitude": 49.562842
     }
   },
   {
@@ -10465,8 +10465,8 @@
     "slug": "roudbari",
     "cityId": 12,
     "point": {
-      "latitude": 37.267063,
-      "longitude": 49.57912
+      "latitude": 37.267406,
+      "longitude": 49.579521
     }
   },
   {
@@ -10475,8 +10475,8 @@
     "slug": "saghari-sazaan",
     "cityId": 12,
     "point": {
-      "latitude": 37.27728,
-      "longitude": 49.597187
+      "latitude": 37.276754,
+      "longitude": 49.598128
     }
   },
   {
@@ -10485,8 +10485,8 @@
     "slug": "saam",
     "cityId": 12,
     "point": {
-      "latitude": 37.274254,
-      "longitude": 49.575405
+      "latitude": 37.275335,
+      "longitude": 49.571577
     }
   },
   {
@@ -10495,8 +10495,8 @@
     "slug": "saadi",
     "cityId": 12,
     "point": {
-      "latitude": 37.28555,
-      "longitude": 49.583893
+      "latitude": 37.28647,
+      "longitude": 49.58377
     }
   },
   {
@@ -10505,8 +10505,8 @@
     "slug": "soleyman-daraab",
     "cityId": 12,
     "point": {
-      "latitude": 37.261765,
-      "longitude": 49.569496
+      "latitude": 37.259338,
+      "longitude": 49.571053
     }
   },
   {
@@ -10525,8 +10525,8 @@
     "slug": "shalkou",
     "cityId": 12,
     "point": {
-      "latitude": 37.29184,
-      "longitude": 49.60069
+      "latitude": 37.310955,
+      "longitude": 49.627992
     }
   },
   {
@@ -10535,8 +10535,8 @@
     "slug": "shohada",
     "cityId": 12,
     "point": {
-      "latitude": 37.285835,
-      "longitude": 49.611324
+      "latitude": 37.297554,
+      "longitude": 49.58141
     }
   },
   {
@@ -10555,8 +10555,8 @@
     "slug": "ali-abad",
     "cityId": 12,
     "point": {
-      "latitude": 37.28319,
-      "longitude": 49.56963
+      "latitude": 37.284456,
+      "longitude": 49.570678
     }
   },
   {
@@ -10575,8 +10575,8 @@
     "slug": "rasht-felestin",
     "cityId": 12,
     "point": {
-      "latitude": 37.28009,
-      "longitude": 49.612453
+      "latitude": 37.28145,
+      "longitude": 49.61175
     }
   },
   {
@@ -10585,8 +10585,8 @@
     "slug": "ghasemiyeh",
     "cityId": 12,
     "point": {
-      "latitude": 37.268124,
-      "longitude": 49.57528
+      "latitude": 37.264204,
+      "longitude": 49.573847
     }
   },
   {
@@ -10595,8 +10595,8 @@
     "slug": "gholipour",
     "cityId": 12,
     "point": {
-      "latitude": 37.299015,
-      "longitude": 49.58101
+      "latitude": 37.286051,
+      "longitude": 49.588159
     }
   },
   {
@@ -10605,8 +10605,8 @@
     "slug": "lakani",
     "cityId": 12,
     "point": {
-      "latitude": 37.273247,
-      "longitude": 49.579735
+      "latitude": 37.273088,
+      "longitude": 49.579469
     }
   },
   {
@@ -10615,8 +10615,8 @@
     "slug": "rasht-motahari",
     "cityId": 12,
     "point": {
-      "latitude": 37.275715,
-      "longitude": 49.59372
+      "latitude": 37.273587,
+      "longitude": 49.595028
     }
   },
   {
@@ -10625,8 +10625,8 @@
     "slug": "moalem",
     "cityId": 12,
     "point": {
-      "latitude": 37.28689,
-      "longitude": 49.574585
+      "latitude": 37.284461,
+      "longitude": 49.577437
     }
   },
   {
@@ -10635,8 +10635,8 @@
     "slug": "maaloolin",
     "cityId": 12,
     "point": {
-      "latitude": 37.258026,
-      "longitude": 49.564926
+      "latitude": 37.260151,
+      "longitude": 49.562016
     }
   },
   {
@@ -10645,8 +10645,8 @@
     "slug": "mofateh",
     "cityId": 12,
     "point": {
-      "latitude": 37.263245,
-      "longitude": 49.556896
+      "latitude": 37.263747,
+      "longitude": 49.563612
     }
   },
   {
@@ -10655,8 +10655,8 @@
     "slug": "manzariyeh",
     "cityId": 12,
     "point": {
-      "latitude": 37.263397,
-      "longitude": 49.593052
+      "latitude": 37.262065,
+      "longitude": 49.593166
     }
   },
   {
@@ -10665,8 +10665,8 @@
     "slug": "nazari",
     "cityId": 12,
     "point": {
-      "latitude": 37.258385,
-      "longitude": 49.573986
+      "latitude": 37.26031,
+      "longitude": 49.574699
     }
   },
   {
@@ -10675,8 +10675,8 @@
     "slug": "navaab",
     "cityId": 12,
     "point": {
-      "latitude": 37.294674,
-      "longitude": 49.587612
+      "latitude": 37.286954,
+      "longitude": 49.617781
     }
   },
   {
@@ -10685,8 +10685,8 @@
     "slug": "niroo-daryaee",
     "cityId": 12,
     "point": {
-      "latitude": 37.267704,
-      "longitude": 49.614784
+      "latitude": 37.268345,
+      "longitude": 49.621466
     }
   },
   {
@@ -10705,8 +10705,8 @@
     "slug": "park-e-shahr",
     "cityId": 12,
     "point": {
-      "latitude": 37.267445,
-      "longitude": 49.584915
+      "latitude": 37.267555,
+      "longitude": 49.584687
     }
   },
   {
@@ -10725,8 +10725,8 @@
     "slug": "pol-e-aragh",
     "cityId": 12,
     "point": {
-      "latitude": 37.27123,
-      "longitude": 49.601337
+      "latitude": 37.27086,
+      "longitude": 49.602613
     }
   },
   {
@@ -10735,8 +10735,8 @@
     "slug": "rasht-poursina",
     "cityId": 12,
     "point": {
-      "latitude": 37.269924,
-      "longitude": 49.591053
+      "latitude": 37.26961,
+      "longitude": 49.590959
     }
   },
   {
@@ -10745,8 +10745,8 @@
     "slug": "pirsaraa",
     "cityId": 12,
     "point": {
-      "latitude": 37.276196,
-      "longitude": 49.574974
+      "latitude": 37.275931,
+      "longitude": 49.575745
     }
   },
   {
@@ -10755,8 +10755,8 @@
     "slug": "pir-kola-chay",
     "cityId": 12,
     "point": {
-      "latitude": 37.26394,
-      "longitude": 49.628136
+      "latitude": 37.268224,
+      "longitude": 49.626564
     }
   },
   {
@@ -10765,8 +10765,8 @@
     "slug": "cheleh-khaneh",
     "cityId": 12,
     "point": {
-      "latitude": 37.272884,
-      "longitude": 49.585876
+      "latitude": 37.271656,
+      "longitude": 49.587907
     }
   },
   {
@@ -10775,8 +10775,8 @@
     "slug": "chomaar-saraa",
     "cityId": 12,
     "point": {
-      "latitude": 37.275,
-      "longitude": 49.585
+      "latitude": 37.273973,
+      "longitude": 49.568474
     }
   },
   {
@@ -10795,8 +10795,8 @@
     "slug": "kouye-hoseini",
     "cityId": 12,
     "point": {
-      "latitude": 37.29801,
-      "longitude": 49.572865
+      "latitude": 37.298458,
+      "longitude": 49.579743
     }
   },
   {
@@ -10815,8 +10815,8 @@
     "slug": "golbagh-namaz",
     "cityId": 12,
     "point": {
-      "latitude": 37.298138,
-      "longitude": 49.595455
+      "latitude": 37.295759,
+      "longitude": 49.594967
     }
   },
   {
@@ -10825,8 +10825,8 @@
     "slug": "golsaar",
     "cityId": 12,
     "point": {
-      "latitude": 37.30633,
-      "longitude": 49.5916
+      "latitude": 37.301592,
+      "longitude": 49.593157
     }
   },
   {
@@ -10835,8 +10835,8 @@
     "slug": "yakhsaazi",
     "cityId": 12,
     "point": {
-      "latitude": 37.281616,
-      "longitude": 49.55812
+      "latitude": 37.2798,
+      "longitude": 49.557605
     }
   }
 ]
