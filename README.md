@@ -1,16 +1,23 @@
-# Iran Geography Data - Neighborhoods
+# Iran Geography Data
 
-This repository contains detailed geographical data for neighborhoods across Iran in JSON format. The data can be used for a variety of purposes, such as geospatial analysis, location-based services, or demographic studies.
+This repository contains provinces, cities and neighborhoods of Iran in JSON format, each with a center point. The data can be used for a variety of purposes, such as geospatial analysis, location-based services, or demographic studies.
 
 ## File Overview
 
-### neighborhoods.json
-The `neighborhoods.json` file includes structured data representing neighborhoods in Iran. Each entry contains information about a specific neighborhood, such as its name, city, province, and geographical boundaries (if applicable).
+| File | Records | Fields |
+|------|---------|--------|
+| `provinces.json` | 31 provinces | `id`, `name`, `slug`, `parent`, `point` |
+| `city.json` | 385 cities | `id`, `name`, `slug`, `parent` (province `id`), `isProvince`, `point` |
+| `neighborhoods.json` | 1084 neighborhoods | `value` (id), `display` (name), `slug`, `cityId` (city `id`), `point` |
+
+`point` is `{ "latitude": number, "longitude": number }`. Names are in Persian. City ids are unique inside `city.json`.
+
+Neighborhoods are available for eight cities: Tehran (339), Isfahan (200), Shiraz (173), Mashhad (146), Karaj (86), Rasht (59), Tabriz (45) and Qom (36).
 
 ## Features
-- **Comprehensive Data**: Covers neighborhoods in multiple cities and provinces of Iran.
+- **Three levels**: province, city and neighborhood, linked by `parent` and `cityId`.
 - **JSON Format**: Easy-to-use, human-readable, and compatible with most programming languages and tools.
-- **Geographical Information**: May include boundaries or coordinates for spatial analysis.
+- **Geographical Information**: A center point for every record. Boundaries are not included.
 
 ## Usage
 
@@ -37,38 +44,33 @@ cd Iran-geography-data
 ```python
 import json
 
-# Load the data
-with open('neighborhoods.json', 'r', encoding='utf-8') as file:
-    neighborhoods = json.load(file)
+def load(name):
+    with open(name, 'r', encoding='utf-8') as file:
+        return json.load(file)
 
-# Example: Print all neighborhoods in a specific city
-city_name = "Tehran"
+cities = load('city.json')
+neighborhoods = load('neighborhoods.json')
+
+# Example: Print all neighborhoods of a city
+city = next(c for c in cities if c['slug'] == 'tehran')
 for neighborhood in neighborhoods:
-    if neighborhood['city'] == city_name:
-        print(neighborhood)
+    if neighborhood['cityId'] == city['id']:
+        print(neighborhood['display'])
 ```
 
 #### JavaScript Example
 ```javascript
-const fs = require('fs');
+const provinces = require('./provinces.json');
+const cities = require('./city.json');
 
-// Load the data
-fs.readFile('neighborhoods.json', 'utf8', (err, data) => {
-    if (err) {
-        console.error(err);
-        return;
-    }
-    const neighborhoods = JSON.parse(data);
-
-    // Example: Filter neighborhoods by province
-    const provinceName = "Tehran Province";
-    const filtered = neighborhoods.filter(n => n.province === provinceName);
-    console.log(filtered);
-});
+// Example: Filter cities by province
+const province = provinces.find(p => p.slug === 'tehran-province');
+const filtered = cities.filter(c => c.parent === province.id);
+console.log(filtered.map(c => c.name));
 ```
 
 ### GIS Software
-You can convert `neighborhoods.json` into GeoJSON format (if not already in GeoJSON format) for direct use in GIS applications such as QGIS or ArcGIS.
+The files are plain JSON, not GeoJSON. Convert each record's `point` to a GeoJSON `Point` feature for use in GIS applications such as QGIS or ArcGIS.
 
 ## Contributing
 Contributions to enhance the data or add new features are welcome! Please follow these steps:
